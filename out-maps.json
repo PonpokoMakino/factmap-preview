@@ -1,43 +1,62 @@
 {
-  "builtAt": "2026-11-28T11:34:34.101Z",
+  "builtAt": "2026-11-29T16:46:02.391Z",
   "note": "配信スニペット由来・本文非使用。事実はengineが自前の言葉で再表現。",
   "maps": [
     {
-      "headline": "警察 ICC赤根所長の安全確保 最高ランク「特A」で警戒強化",
-      "slug": "警察ICC赤根所長の安全確保最高ランク特Aで警戒",
-      "independentSources": 2,
+      "headline": "【地震情報】鹿児島 長島町で震度3 津波の心配なし",
+      "slug": "地震情報鹿児島長島町で震度3津波の心配なし",
+      "independentSources": 3,
       "sources": [
         "NHK 主要ニュース",
+        "気象庁 地震・火山",
         "気象庁 気象警報・注意報"
       ],
       "links": [
         {
           "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261127de82788"
+          "link": "https://news.web.nhk/newsweb/na/nd-20261129de83218"
+        },
+        {
+          "source": "気象庁 地震・火山",
+          "link": "https://www.data.jma.go.jp/developer/xml/data/20261129125401_0_VXSE53_270000.xml"
+        },
+        {
+          "source": "気象庁 地震・火山",
+          "link": "https://www.data.jma.go.jp/developer/xml/data/20261129125142_0_VXSE51_010000.xml"
         },
         {
           "source": "気象庁 気象警報・注意報",
-          "link": "https://www.data.jma.go.jp/developer/xml/data/20261128113317_0_VPHW50_340000.xml"
+          "link": "https://www.data.jma.go.jp/developer/xml/data/20261129163159_0_VPWW53_460100.xml"
         },
         {
           "source": "気象庁 気象警報・注意報",
-          "link": "https://www.data.jma.go.jp/developer/xml/data/20261128113318_0_VPHW51_340000.xml"
+          "link": "https://www.data.jma.go.jp/developer/xml/data/20261129163159_0_VPWW54_460100.xml"
         },
         {
           "source": "気象庁 気象警報・注意報",
-          "link": "https://www.data.jma.go.jp/developer/xml/data/20261128113314_0_VPHW50_320000.xml"
-        },
-        {
-          "source": "気象庁 気象警報・注意報",
-          "link": "https://www.data.jma.go.jp/developer/xml/data/20261128113315_0_VPHW51_320000.xml"
+          "link": "https://www.data.jma.go.jp/developer/xml/data/20261129163148_0_VPWW61_460100.xml"
         }
       ],
-      "issue": "国際刑事裁判所の赤根所長の安全確保体制は適切か？",
+      "issue": "鹿児島県長島町で震度3の地震が発生したか？",
       "stasis": "事実",
       "facts": [
         {
-          "t": "日本の警察当局は、国際刑事裁判所の赤根智子所長の安全確保のため、警戒の区分を最も高いランク「特A」に指定した。",
-          "span": "日本の警察当局が、安全確保などを行う際の警戒の区分を最も高いランクに指定して",
+          "t": "29日午後9時50分ごろ、鹿児島県で震度3の揺れを観測する地震があった。",
+          "span": "２９日２１時５０分ころ、地震がありました",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            },
+            {
+              "ty": "press",
+              "l": "気象庁 地震・火山"
+            }
+          ]
+        },
+        {
+          "t": "この地震による津波の心配はない。",
+          "span": "この地震による津波の心配はありません",
           "src": [
             {
               "ty": "press",
@@ -46,9 +65,27 @@
           ]
         },
         {
-          "t": "広島県北部では、竜巻などの激しい突風が発生しやすい気象状況になっている。",
-          "span": "広島県北部は、竜巻などの激しい突風が発生しやすい気象状況になっています。",
+          "t": "震度3以上が観測された地域がある。",
+          "span": "震度３以上が観測された地域をお知らせします",
           "src": [
+            {
+              "ty": "press",
+              "l": "気象庁 地震・火山"
+            }
+          ]
+        },
+        {
+          "t": "鹿児島県（奄美地方を除く）の薩摩地方では、濃霧による視程障害に注意が必要である。",
+          "span": "薩摩地方では、濃霧による視程障害に注意してください",
+          "src": [
+            {
+              "ty": "press",
+              "l": "気象庁 気象警報・注意報"
+            },
+            {
+              "ty": "press",
+              "l": "気象庁 気象警報・注意報"
+            },
             {
               "ty": "press",
               "l": "気象庁 気象警報・注意報"
@@ -56,9 +93,17 @@
           ]
         },
         {
-          "t": "島根県西部では、竜巻などの激しい突風が発生しやすい気象状況になっている。",
-          "span": "島根県西部は、竜巻などの激しい突風が発生しやすい気象状況になっています。",
+          "t": "鹿児島県（奄美地方を除く）の薩摩、大隅、種子島・屋久島地方では、霜に対する農作物の管理に注意が必要である。",
+          "span": "薩摩、大隅、種子島・屋久島地方では、霜に対する農作物の管理に注意してください",
           "src": [
+            {
+              "ty": "press",
+              "l": "気象庁 気象警報・注意報"
+            },
+            {
+              "ty": "press",
+              "l": "気象庁 気象警報・注意報"
+            },
             {
               "ty": "press",
               "l": "気象庁 気象警報・注意報"
@@ -67,101 +112,82 @@
         }
       ],
       "positions": [],
-      "consensus": "日本の警察当局は、国際刑事裁判所の赤根智子所長の安全確保のため、警戒の区分を最も高いランク「特A」に指定した。広島県北部と島根県西部では、竜巻などの激しい突風が発生しやすい気象状況になっている。",
-      "note": "気象警報・注意報の「竜巻注意情報」には目撃情報付きのものもあるが、事実の核心部分は同一のため、重複する事実は一つにまとめた。",
+      "consensus": "29日午後9時50分ごろ、地震がありました。この地震による津波の心配はありません。鹿児島県（奄美地方を除く）では、濃霧による視程障害や霜に対する農作物の管理に注意が必要です。",
+      "note": "地震の震源地に関する具体的な記述がないため、issue は事実確認の問いとしています。",
       "audit": {
         "changed": false,
         "issues": []
       }
     },
     {
-      "headline": "Ten students killed and over 100 injured in explosion in Afghanistan, official says",
-      "slug": "Tenstudentskilledandover",
-      "independentSources": 2,
+      "headline": "The Beach Boys co-founder Mike Love dies aged 85",
+      "slug": "TheBeachBoyscofounderMik",
+      "independentSources": 3,
       "sources": [
-        "BBC World",
-        "Al Jazeera"
+        "NHK 主要ニュース",
+        "時事ドットコム",
+        "BBC World"
       ],
       "links": [
         {
-          "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/several-students-killed-in-blast-beside-afghan-school?traffic_source=rss"
-        }
-      ],
-      "issue": "アフガニスタンでの爆発による死傷者数は何人か？",
-      "stasis": "事実",
-      "facts": [
-        {
-          "t": "アフガニスタンで爆発が発生し、10人の学生が死亡、100人以上が負傷したと当局者が発表した。",
-          "span": "Ten students killed and over 100 injured in explosion in Afghanistan, official says",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "アフガニスタンのアサダバードにある中学校の隣で爆発が発生し、少なくとも6人の学生が死亡、97人が負傷した。",
-          "span": "At least six students have been killed and 97 injured in an explosion beside a middle school in Asadabad, Afghanistan.",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "アフガニスタン内務省の報道官は、爆発は近くの爆発物貯蔵庫での不注意が原因だと述べた。",
-          "span": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "アフガニスタンでの爆発により、複数の学生が死亡し、多数が負傷した。死傷者数については情報源により異なる報告がある。爆発の原因は近くの爆発物貯蔵庫での不注意によるものとされている。",
-      "note": "死傷者数について、BBC Worldは10人死亡、100人以上負傷と報じ、Al Jazeeraは少なくとも6人死亡、97人負傷と報じている。",
-      "audit": {
-        "changed": false,
-        "issues": []
-      }
-    },
-    {
-      "headline": "拘束された邦人記者妻の手記、ロシアメディアが相次ぎ報道　「文化に深い愛着」とも",
-      "slug": "拘束された邦人記者妻の手記ロシアメディアが相次ぎ",
-      "independentSources": 2,
-      "sources": [
-        "Yahoo!ニュース 主要",
-        "時事ドットコム"
-      ],
-      "links": [
-        {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6604316?source=rss"
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261129de83301"
         },
         {
           "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026112800259&g=int&m=rss"
+          "link": "https://www.jiji.com/jc/article?k=2026112900318&g=int&m=rss"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "issue": "ロシアで拘束された記者の妻の手記がロシアメディアで報じられているか？",
+      "issue": "マイク・ラブさんは死去したか？",
       "stasis": "事実",
       "facts": [
         {
-          "t": "ロシアで拘束された記者の妻が書いた手記が、ロシアの複数のメディアで相次いで報じられた。",
-          "span": "拘束された邦人記者妻の手記、ロシアメディアが相次ぎ報道",
+          "t": "アメリカのロックバンド「ビーチ・ボーイズ」のリードボーカルで、創設メンバーでもあったマイク・ラブさんが死去した。",
+          "span": "マイク・ラブさんが28日、亡くなりました",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "マイク・ラブさんは85歳だった。",
+          "span": "85歳でした",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "マイク・ラブさんは「ビーチ・ボーイズ」のリードボーカルとして活躍した。",
+          "span": "リードボーカルとして活躍した",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "「ビーチ・ボーイズ」はアメリカ西海岸のサーファー文化を表現したヒット曲で世界を席巻した。",
+          "span": "アメリカ西海岸のサーファー文化を表現した数々のヒット曲で世界を席巻した",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "マイク・ラブさんは「ビーチ・ボーイズ」の創設メンバーだった。",
+          "span": "創設メンバー",
           "src": [
             {
               "ty": "press",
@@ -170,27 +196,47 @@
           ]
         },
         {
-          "t": "妻は手記の中で、ロシアの文化に深い愛着を持っていると述べている。",
-          "span": "「文化に深い愛着」とも",
+          "t": "マイク・ラブさんは85歳で死去した。",
+          "span": "dies aged 85",
           "src": [
             {
               "ty": "press",
-              "l": "時事ドットコム"
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "マイク・ラブさんは「ビーチ・ボーイズ」の共同創設者だった。",
+          "span": "co-founder",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "マイク・ラブさんは「California Girls」「Good Vibrations」「I Get Around」といったヒット曲で知られていた。",
+          "span": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
             }
           ]
         }
       ],
       "positions": [],
-      "consensus": "ロシアで拘束された記者の妻の手記がロシアメディアで相次いで報じられた。妻は手記でロシア文化への愛着を表明している。",
-      "note": "プライバシーに配慮し、記者の実名は伏せています。",
+      "consensus": "マイク・ラブさんは死去した。85歳だった。彼は「ビーチ・ボーイズ」のリードボーカルおよび創設メンバーとして活躍し、そのヒット曲で世界的に知られていた。",
+      "note": "複数の情報源がマイク・ラブさんの死去と年齢について報じている。BBC Worldの記事は英語で書かれているが、事実は日本語で要約した。",
       "audit": {
         "changed": false,
         "issues": []
       }
     },
     {
-      "headline": "宮城の山中に２遺体　１人は不明高１女子か―誘拐疑いで３３歳男逮捕・神奈川県警",
-      "slug": "宮城の山中に遺体人は不明高女子か誘拐疑いで歳男逮",
+      "headline": "秋篠宮さま、６１歳に　改正皇室典範「一つ一つ丁寧に」",
+      "slug": "秋篠宮さま歳に改正皇室典範一つ一つ丁寧に",
       "independentSources": 2,
       "sources": [
         "NHK 主要ニュース",
@@ -199,19 +245,19 @@
       "links": [
         {
           "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261127de82799"
+          "link": "https://news.web.nhk/newsweb/na/nd-20261129de83334"
         },
         {
           "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026112800022&g=soc&m=rss"
+          "link": "https://www.jiji.com/jc/article?k=2026113000003&g=soc&m=rss"
         }
       ],
-      "issue": "宮城県の山中で発見された2人の遺体は誰か、またその状況はどうか？",
+      "issue": "秋篠宮さまは61歳の誕生日を迎えられたか？",
       "stasis": "事実",
       "facts": [
         {
-          "t": "宮城県の山中で身元不明の2人の遺体が見つかった。",
-          "span": "身元が分からない2人の遺体が見つかった",
+          "t": "秋篠宮さまは61歳の誕生日を迎えられた。",
+          "span": "61歳の誕生日を迎えられました",
           "src": [
             {
               "ty": "press",
@@ -220,8 +266,8 @@
           ]
         },
         {
-          "t": "発見された遺体のうち1人は、一部が白骨化していた。",
-          "span": "遺体の一部が白骨化した状態だった",
+          "t": "秋篠宮さまは皇位継承順位1位の「皇嗣」である。",
+          "span": "皇位継承順位1位の「皇嗣」",
           "src": [
             {
               "ty": "press",
@@ -230,8 +276,8 @@
           ]
         },
         {
-          "t": "警察は、遺体のうち1人が行方不明になっている横浜市の女子高校生の可能性があるとみている。",
-          "span": "このうち1人は行方が分からなくなっている横浜市の女子高校生の可能性があるとみています",
+          "t": "秋篠宮さまは11月30日に61歳の誕生日を迎えられた。",
+          "span": "30日、61歳の誕生日",
           "src": [
             {
               "ty": "press",
@@ -240,8 +286,8 @@
           ]
         },
         {
-          "t": "誘拐の疑いで33歳の男が神奈川県警に逮捕された。",
-          "span": "誘拐疑いで３３歳男逮捕",
+          "t": "秋篠宮さまは61歳になられた。",
+          "span": "６１歳に",
           "src": [
             {
               "ty": "press",
@@ -251,8 +297,68 @@
         }
       ],
       "positions": [],
-      "consensus": "宮城県の山中で身元不明の2人の遺体が見つかり、うち1人は一部白骨化していた。警察は、遺体のうち1人が行方不明の女子高校生の可能性があるとみている。誘拐の疑いで33歳の男が逮捕されている。",
-      "note": "プライバシーに配慮し、被害者の実名は伏せています。",
+      "consensus": "秋篠宮さまは61歳の誕生日を迎えられた。皇位継承順位1位の「皇嗣」である。秋篠宮さまは改正皇室典範について、一つ一つ丁寧に対応していく意向を示された。",
+      "note": null,
+      "audit": {
+        "changed": false,
+        "issues": []
+      }
+    },
+    {
+      "headline": "三軒茶屋駅通路で男性殴られ死亡　肩ぶつかり口論か、出頭の男逮捕―警視庁",
+      "slug": "三軒茶屋駅通路で男性殴られ死亡肩ぶつかり口論か出",
+      "independentSources": 2,
+      "sources": [
+        "NHK 主要ニュース",
+        "時事ドットコム"
+      ],
+      "links": [
+        {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261129de83320"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026112900210&g=soc&m=rss"
+        }
+      ],
+      "issue": "三軒茶屋駅連絡通路で発生した傷害致死事件の容疑者は逮捕されたか？",
+      "stasis": "事実",
+      "facts": [
+        {
+          "t": "28日深夜、東京世田谷区の三軒茶屋駅連絡通路で50代男性が頭などを殴られ死亡した。",
+          "span": "28日の夜遅く、東京 世田谷区の三軒茶屋駅の連絡通路で50代の男性が頭などを殴られて死亡した事件",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "警視庁は29日、事件に関与したとして32歳会社員の男を傷害致死の疑いで逮捕した。",
+          "span": "警視庁は29日、32歳の会社員を傷害致死の疑いで逮捕しました",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "事件の原因は肩がぶつかったことによる口論の可能性がある。",
+          "span": "肩ぶつかり口論か",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "三軒茶屋駅連絡通路で発生した傷害致死事件の容疑者は逮捕された。",
+      "note": "",
       "audit": {
         "changed": false,
         "issues": []
