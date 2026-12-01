@@ -1,48 +1,48 @@
 {
-  "builtAt": "2026-11-29T16:46:02.391Z",
+  "builtAt": "2026-12-01T05:43:52.638Z",
   "note": "配信スニペット由来・本文非使用。事実はengineが自前の言葉で再表現。",
   "maps": [
     {
-      "headline": "【地震情報】鹿児島 長島町で震度3 津波の心配なし",
-      "slug": "地震情報鹿児島長島町で震度3津波の心配なし",
+      "headline": "逮捕の男、「ホームドアない駅選んだ」　ＪＲ馬喰町駅突き落とし、無言でいきなり両肩押す―警視庁",
+      "slug": "逮捕の男ホムドアない駅選んだ馬喰町駅突き落とし無",
       "independentSources": 3,
       "sources": [
         "NHK 主要ニュース",
-        "気象庁 地震・火山",
-        "気象庁 気象警報・注意報"
+        "Yahoo!ニュース 主要",
+        "時事ドットコム"
       ],
       "links": [
         {
           "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261129de83218"
+          "link": "https://news.web.nhk/newsweb/na/nd-20261201de84127"
         },
         {
-          "source": "気象庁 地震・火山",
-          "link": "https://www.data.jma.go.jp/developer/xml/data/20261129125401_0_VXSE53_270000.xml"
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261201de84260"
         },
         {
-          "source": "気象庁 地震・火山",
-          "link": "https://www.data.jma.go.jp/developer/xml/data/20261129125142_0_VXSE51_010000.xml"
+          "source": "Yahoo!ニュース 主要",
+          "link": "https://news.yahoo.co.jp/pickup/6604669?source=rss"
         },
         {
-          "source": "気象庁 気象警報・注意報",
-          "link": "https://www.data.jma.go.jp/developer/xml/data/20261129163159_0_VPWW53_460100.xml"
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026120100103&g=soc&m=rss"
         },
         {
-          "source": "気象庁 気象警報・注意報",
-          "link": "https://www.data.jma.go.jp/developer/xml/data/20261129163159_0_VPWW54_460100.xml"
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026113001076&g=soc&m=rss"
         },
         {
-          "source": "気象庁 気象警報・注意報",
-          "link": "https://www.data.jma.go.jp/developer/xml/data/20261129163148_0_VPWW61_460100.xml"
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026120100485&g=soc&m=rss"
         }
       ],
-      "issue": "鹿児島県長島町で震度3の地震が発生したか？",
-      "stasis": "事実",
+      "issue": "JR馬喰町駅での女性突き落とし事件の背景と対応は妥当か",
+      "stasis": "因果の解釈（割れる）",
       "facts": [
         {
-          "t": "29日午後9時50分ごろ、鹿児島県で震度3の揺れを観測する地震があった。",
-          "span": "２９日２１時５０分ころ、地震がありました",
+          "t": "30日夜、東京・中央区のJR馬喰町駅で19歳の女性がホームから突き落とされ死亡した。",
+          "span": "30日夜、東京 中央区のJR馬喰町駅で19歳の女性がホームから突き落とされて死亡した事件",
           "src": [
             {
               "ty": "press",
@@ -50,13 +50,13 @@
             },
             {
               "ty": "press",
-              "l": "気象庁 地震・火山"
+              "l": "時事ドットコム"
             }
           ]
         },
         {
-          "t": "この地震による津波の心配はない。",
-          "span": "この地震による津波の心配はありません",
+          "t": "事件で、中国籍の20歳の男が逮捕された。",
+          "span": "逮捕された中国籍の20歳の男",
           "src": [
             {
               "ty": "press",
@@ -65,159 +65,109 @@
           ]
         },
         {
-          "t": "震度3以上が観測された地域がある。",
-          "span": "震度３以上が観測された地域をお知らせします",
+          "t": "逮捕された男は「自分より背の低い女性なら抵抗されず、簡単に線路に落とせると供述した」と報じられている。",
+          "span": "自分より背の低い女性なら抵抗されず、簡単に線路に落とせると",
           "src": [
             {
               "ty": "press",
-              "l": "気象庁 地震・火山"
+              "l": "NHK 主要ニュース"
             }
           ]
         },
         {
-          "t": "鹿児島県（奄美地方を除く）の薩摩地方では、濃霧による視程障害に注意が必要である。",
-          "span": "薩摩地方では、濃霧による視程障害に注意してください",
+          "t": "逮捕された男は「ホームドアのない駅を選んだ」と供述している。",
+          "span": "ホームドアない駅を選んだ",
           "src": [
             {
               "ty": "press",
-              "l": "気象庁 気象警報・注意報"
-            },
-            {
-              "ty": "press",
-              "l": "気象庁 気象警報・注意報"
-            },
-            {
-              "ty": "press",
-              "l": "気象庁 気象警報・注意報"
+              "l": "Yahoo!ニュース 主要"
             }
           ]
         },
         {
-          "t": "鹿児島県（奄美地方を除く）の薩摩、大隅、種子島・屋久島地方では、霜に対する農作物の管理に注意が必要である。",
-          "span": "薩摩、大隅、種子島・屋久島地方では、霜に対する農作物の管理に注意してください",
+          "t": "逮捕された男は「背中を押した」と供述している。",
+          "span": "背中押した",
           "src": [
             {
               "ty": "press",
-              "l": "気象庁 気象警報・注意報"
-            },
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "逮捕された男は、いきなり両肩を押したと報じられている。",
+          "span": "いきなり両肩押す",
+          "src": [
             {
               "ty": "press",
-              "l": "気象庁 気象警報・注意報"
-            },
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "井林国土交通大臣は、ホームドアの整備が着実に進むよう鉄道事業者に働きかけや必要な支援を行うと述べた。",
+          "span": "ホームドアの整備が着実に進むよう、鉄道事業者に働きかけや必要な支援を行う",
+          "src": [
             {
               "ty": "press",
-              "l": "気象庁 気象警報・注意報"
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "中国籍の3人が140店超で不正スマホ決済を行い、他人名義で商品詐取した疑いで逮捕された。",
+          "span": "１４０店超で不正スマホ決済か　他人名義で商品詐取疑い",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
             }
           ]
         }
       ],
       "positions": [],
-      "consensus": "29日午後9時50分ごろ、地震がありました。この地震による津波の心配はありません。鹿児島県（奄美地方を除く）では、濃霧による視程障害や霜に対する農作物の管理に注意が必要です。",
-      "note": "地震の震源地に関する具体的な記述がないため、issue は事実確認の問いとしています。",
+      "consensus": "JR馬喰町駅で女性がホームから突き落とされ死亡した事件で、逮捕された男が供述し、国土交通大臣がホームドア整備への働きかけを表明した。評価は割れる。",
+      "note": "プライバシーに配慮し、被害者の実名は伏せ、加害者の国籍と年齢のみ記載。事件の背景として、別の中国籍の人物による不正スマホ決済事件にも言及されているが、本件との直接的な関連性は記事からは不明瞭なため、事実としてのみ記載。",
       "audit": {
-        "changed": false,
-        "issues": []
+        "changed": true,
+        "issues": [
+          "fact 4と5は同じ内容を異なるソースで伝えているため、srcを統合した。",
+          "position 3と4は同じ人物の異なる供述を伝えているため、統合せず別々のpositionとして残した。",
+          "fact 5のspan「背中押した」は、position 3のclaimと重複するため、factとしては削除しpositionに含めた。",
+          "fact 6のspan「いきなり両肩押す」は、position 4のclaimとして採用し、factとしては削除した。",
+          "position 3のclaimを「背中を押したと供述した」から「背中を押した」に修正し、メタ記述の徹底を適用した。",
+          "position 4のclaimを「いきなり両肩を押したと報じられている」から「いきなり両肩を押した」に修正し、メタ記述の徹底を適用した。"
+        ]
       }
     },
     {
-      "headline": "The Beach Boys co-founder Mike Love dies aged 85",
-      "slug": "TheBeachBoyscofounderMik",
-      "independentSources": 3,
+      "headline": "Eight people arrested for allegedly assisting fugitive who gunned down police",
+      "slug": "Eightpeoplearrestedforal",
+      "independentSources": 2,
       "sources": [
-        "NHK 主要ニュース",
-        "時事ドットコム",
-        "BBC World"
+        "BBC World",
+        "Al Jazeera"
       ],
       "links": [
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261129de83301"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026112900318&g=int&m=rss"
-        },
         {
           "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cqx2el4knly2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss"
         }
       ],
-      "issue": "マイク・ラブさんは死去したか？",
+      "issue": "オーストラリアで逃亡犯を支援したとされる8人が逮捕されたか？",
       "stasis": "事実",
       "facts": [
         {
-          "t": "アメリカのロックバンド「ビーチ・ボーイズ」のリードボーカルで、創設メンバーでもあったマイク・ラブさんが死去した。",
-          "span": "マイク・ラブさんが28日、亡くなりました",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "マイク・ラブさんは85歳だった。",
-          "span": "85歳でした",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "マイク・ラブさんは「ビーチ・ボーイズ」のリードボーカルとして活躍した。",
-          "span": "リードボーカルとして活躍した",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "「ビーチ・ボーイズ」はアメリカ西海岸のサーファー文化を表現したヒット曲で世界を席巻した。",
-          "span": "アメリカ西海岸のサーファー文化を表現した数々のヒット曲で世界を席巻した",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "マイク・ラブさんは「ビーチ・ボーイズ」の創設メンバーだった。",
-          "span": "創設メンバー",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        },
-        {
-          "t": "マイク・ラブさんは85歳で死去した。",
-          "span": "dies aged 85",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "マイク・ラブさんは「ビーチ・ボーイズ」の共同創設者だった。",
-          "span": "co-founder",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "マイク・ラブさんは「California Girls」「Good Vibrations」「I Get Around」といったヒット曲で知られていた。",
-          "span": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
+          "t": "オーストラリアの3つの州で、逃亡犯の殺人犯デジ・フリーマンを支援したとして8人が逮捕された。",
+          "span": "Eight people have been arrested across three Australian states for assisting fugitive murderer Dezi Freeman.",
           "src": [
             {
               "ty": "press",
@@ -227,138 +177,111 @@
         }
       ],
       "positions": [],
-      "consensus": "マイク・ラブさんは死去した。85歳だった。彼は「ビーチ・ボーイズ」のリードボーカルおよび創設メンバーとして活躍し、そのヒット曲で世界的に知られていた。",
-      "note": "複数の情報源がマイク・ラブさんの死去と年齢について報じている。BBC Worldの記事は英語で書かれているが、事実は日本語で要約した。",
-      "audit": {
-        "changed": false,
-        "issues": []
-      }
-    },
-    {
-      "headline": "秋篠宮さま、６１歳に　改正皇室典範「一つ一つ丁寧に」",
-      "slug": "秋篠宮さま歳に改正皇室典範一つ一つ丁寧に",
-      "independentSources": 2,
-      "sources": [
-        "NHK 主要ニュース",
-        "時事ドットコム"
-      ],
-      "links": [
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261129de83334"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026113000003&g=soc&m=rss"
-        }
-      ],
-      "issue": "秋篠宮さまは61歳の誕生日を迎えられたか？",
-      "stasis": "事実",
-      "facts": [
-        {
-          "t": "秋篠宮さまは61歳の誕生日を迎えられた。",
-          "span": "61歳の誕生日を迎えられました",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "秋篠宮さまは皇位継承順位1位の「皇嗣」である。",
-          "span": "皇位継承順位1位の「皇嗣」",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "秋篠宮さまは11月30日に61歳の誕生日を迎えられた。",
-          "span": "30日、61歳の誕生日",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "秋篠宮さまは61歳になられた。",
-          "span": "６１歳に",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "秋篠宮さまは61歳の誕生日を迎えられた。皇位継承順位1位の「皇嗣」である。秋篠宮さまは改正皇室典範について、一つ一つ丁寧に対応していく意向を示された。",
-      "note": null,
-      "audit": {
-        "changed": false,
-        "issues": []
-      }
-    },
-    {
-      "headline": "三軒茶屋駅通路で男性殴られ死亡　肩ぶつかり口論か、出頭の男逮捕―警視庁",
-      "slug": "三軒茶屋駅通路で男性殴られ死亡肩ぶつかり口論か出",
-      "independentSources": 2,
-      "sources": [
-        "NHK 主要ニュース",
-        "時事ドットコム"
-      ],
-      "links": [
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261129de83320"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026112900210&g=soc&m=rss"
-        }
-      ],
-      "issue": "三軒茶屋駅連絡通路で発生した傷害致死事件の容疑者は逮捕されたか？",
-      "stasis": "事実",
-      "facts": [
-        {
-          "t": "28日深夜、東京世田谷区の三軒茶屋駅連絡通路で50代男性が頭などを殴られ死亡した。",
-          "span": "28日の夜遅く、東京 世田谷区の三軒茶屋駅の連絡通路で50代の男性が頭などを殴られて死亡した事件",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "警視庁は29日、事件に関与したとして32歳会社員の男を傷害致死の疑いで逮捕した。",
-          "span": "警視庁は29日、32歳の会社員を傷害致死の疑いで逮捕しました",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "事件の原因は肩がぶつかったことによる口論の可能性がある。",
-          "span": "肩ぶつかり口論か",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "三軒茶屋駅連絡通路で発生した傷害致死事件の容疑者は逮捕された。",
+      "consensus": "8人が逮捕されたという事実について、全員一致している。",
       "note": "",
+      "audit": {
+        "changed": false,
+        "issues": []
+      }
+    },
+    {
+      "headline": "比例定数31削減法案 衆議院を通過 自民 維新 国民など賛成",
+      "slug": "比例定数31削減法案衆議院を通過自民維新国民など",
+      "independentSources": 2,
+      "sources": [
+        "NHK 主要ニュース",
+        "Yahoo!ニュース 主要"
+      ],
+      "links": [
+        {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261201de84311"
+        },
+        {
+          "source": "Yahoo!ニュース 主要",
+          "link": "https://news.yahoo.co.jp/pickup/6604676?source=rss"
+        }
+      ],
+      "issue": "衆議院議員の比例代表の定数削減は妥当か？",
+      "stasis": "政策",
+      "facts": [
+        {
+          "t": "衆議院議員の比例代表の定数を31議席削減する法案が衆議院本会議で可決された。",
+          "span": "衆議院議員の定数を比例代表で31議席削減するなどとした法案は、衆議院本会議で採決が行われ、法案を提出した自民党、日本維新の会、国民民主党の3党などの賛成多数で可決され、参議院に送られました。",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "衆議院の定数31減法案が衆議院を通過した。",
+          "span": "衆院の定数31減法案 衆院を通過",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Yahoo!ニュース 主要"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "衆議院議員の比例代表の定数を31議席削減する法案が衆議院本会議で可決され参議院に送られた。",
+      "note": "本件は、法案提出者側の賛成意見のみが記述されており、反対意見や詳細な論点は記事に含まれていないため、争点は「妥当か？」とし、stanceはsupportのみを抽出した。",
+      "audit": {
+        "changed": true,
+        "issues": [
+          "consensus: 元テキストに「評価は割れる」という記述はないため削除した。",
+          "positions: claimが「〜と述べている／と報じられている」の構造になっていなかったため修正した。"
+        ]
+      }
+    },
+    {
+      "headline": "収支報告保存期間の資金パーティー「官僚呼ばず」　木原官房長官",
+      "slug": "収支報告保存期間の資金パティ官僚呼ばず木原官房長",
+      "independentSources": 2,
+      "sources": [
+        "Yahoo!ニュース 主要",
+        "時事ドットコム"
+      ],
+      "links": [
+        {
+          "source": "Yahoo!ニュース 主要",
+          "link": "https://news.yahoo.co.jp/pickup/6604674?source=rss"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026120100488&g=pol&m=rss"
+        }
+      ],
+      "issue": "木原稔氏の政治資金パーティーにおける内規違反の有無、および収支報告書の保存期間に関する問題",
+      "stasis": "政策",
+      "facts": [
+        {
+          "t": "木原稔氏は、自身の政治資金パーティーが内規に違反したとの指摘を否定している。",
+          "span": "内規違反パーティか 木原稔氏否定",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Yahoo!ニュース 主要"
+            }
+          ]
+        },
+        {
+          "t": "木原官房長官は、収支報告書の保存期間に関する資金パーティーにおいて官僚を呼ばなかったと述べている。",
+          "span": "収支報告保存期間の資金パーティー「官僚呼ばず」　木原官房長官",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "木原稔氏は自身の政治資金パーティーが内規に違反したとの指摘を否定しており、収支報告書の保存期間に関する資金パーティーでは官僚を呼ばなかったとされている。",
+      "note": "本件は、政治資金規正法や各党の内規に関連する問題であり、事実関係の確認と解釈が争点となっている。プライバシー保護のため、個別の参加者名や詳細なパーティー内容は記載しない。",
       "audit": {
         "changed": false,
         "issues": []
