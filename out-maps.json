@@ -1,45 +1,45 @@
 {
-  "builtAt": "2026-12-02T00:27:23.368Z",
+  "builtAt": "2026-12-03T21:21:03.420Z",
   "note": "配信スニペット由来・本文非使用。事実はengineが自前の言葉で再表現。",
   "maps": [
     {
-      "headline": "Warren Buffett, US investor who built Berkshire Hathaway, dies at 96",
-      "slug": "WarrenBuffettUSinvestorw",
+      "headline": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "slug": "JensenHuangsaysAIchipswe",
       "independentSources": 4,
       "sources": [
         "NHK 主要ニュース",
-        "Yahoo!ニュース 主要",
         "時事ドットコム",
+        "BBC World",
         "Al Jazeera"
       ],
       "links": [
         {
           "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261202de84773"
-        },
-        {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6604747?source=rss"
+          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86031"
         },
         {
           "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026120200229&g=int&m=rss"
+          "link": "https://www.jiji.com/jc/article?k=2026120403591&g=int&m=rss"
         },
         {
           "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026120200226&g=flash&m=rss"
+          "link": "https://www.jiji.com/jc/article?k=2026120403587&g=flash&m=rss"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss"
         }
       ],
-      "issue": "ウォーレン・バフェット氏が死去したか？",
+      "issue": "エヌビディアの半導体は中国へう回輸出されているか？",
       "stasis": "事実",
       "facts": [
         {
-          "t": "アメリカの著名な投資家で「投資の神様」とも呼ばれたウォーレン・バフェット氏が死去した。",
-          "span": "ウォーレン・バフェット氏が死去 96歳",
+          "t": "エヌビディアのジェンスン・フアンCEOが連邦議会上院の公聴会で証言した。",
+          "span": "ジェンスン・フアンCEOが連邦議会上院の公聴会で証言し",
           "src": [
             {
               "ty": "press",
@@ -48,8 +48,8 @@
           ]
         },
         {
-          "t": "ウォーレン・バフェット氏は96歳だった。",
-          "span": "96歳でした",
+          "t": "フアンCEOは、自社の半導体が搭載されたコンピューターが密輸されていると考えていると述べた。",
+          "span": "当社の半導体が搭載されたコンピューターが密輸されていると考えている",
           "src": [
             {
               "ty": "press",
@@ -58,8 +58,8 @@
           ]
         },
         {
-          "t": "ウォーレン・バフェット氏は96歳で亡くなった。",
-          "span": "９６歳",
+          "t": "フアンCEOは、自社半導体がコンピューターに搭載され密輸されたとの認識を示した。",
+          "span": "自社半導体がコンピューターに搭載され密輸されたとの認識を示した",
           "src": [
             {
               "ty": "press",
@@ -68,38 +68,18 @@
           ]
         },
         {
-          "t": "ウォーレン・バフェット氏は96歳で亡くなった。",
-          "span": "９６歳",
+          "t": "フアンCEOは、AIチップが中国へ密輸された件について、米議員から厳しい質問を受けた。",
+          "span": "AI chip smuggling",
           "src": [
             {
               "ty": "press",
-              "l": "時事ドットコム"
+              "l": "BBC World"
             }
           ]
         },
         {
-          "t": "ウォーレン・バフェット氏は96歳で亡くなった。",
-          "span": "dies at 96",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "ウォーレン・バフェット氏はバークシャー・ハサウェイを築いた投資家だった。",
-          "span": "who built Berkshire Hathaway",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "ウォーレン・バフェット氏は長年にわたり、着実な哲学で市場を上回っていた。",
-          "span": "beat the market for decades with his slow-and-steady philosophy",
+          "t": "フアンCEOは、チップの密輸を認めた。",
+          "span": "acknowledges chip smuggling",
           "src": [
             {
               "ty": "press",
@@ -109,149 +89,43 @@
         }
       ],
       "positions": [],
-      "consensus": "ウォーレン・バフェット氏が死去したことが報じられている。",
-      "note": "複数の出典で同様の事実が報じられているため、positions は空とし、consensus を事実合意型とした。プライバシー配慮のため、個別の事件や詳細な状況は含めない。",
+      "consensus": "エヌビディアCEOは、自社半導体が搭載されたコンピューターが密輸されていると考えていると証言した。",
+      "note": "BBCとAl Jazeeraの記事には、フアンCEOの私的な関係やトランプ氏の介入についても言及があるが、本件の争点とは直接関係がないため、構造化の対象外とした。",
       "audit": {
-        "changed": true,
+        "changed": false,
         "issues": [
-          "fact 1: span を元テキストのより具体的な箇所に修正しました。",
-          "fact 2: span を元テキストのより具体的な箇所に修正しました。",
-          "fact 3: span を元テキストのより具体的な箇所に修正しました。",
-          "fact 4: span を元テキストのより具体的な箇所に修正しました。",
-          "fact 5: span を元テキストのより具体的な箇所に修正しました。",
-          "fact 6: span を元テキストのより具体的な箇所に修正しました。",
-          "fact 7: span を元テキストのより具体的な箇所に修正しました。",
-          "fact spanが原文に無い→除去「アメリカの著名な投資家で「投資の神様…」"
+          "fact spanが原文に無い→除去「his AI chip smuggl…」"
         ]
       }
     },
     {
-      "headline": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-      "slug": "JensenHuangtellsUSCongre",
-      "independentSources": 4,
+      "headline": "安保3文書有識者報告書 非核三原則の理念維持を 見直し意見も",
+      "slug": "安保3文書有識者報告書非核三原則の理念維持を見直",
+      "independentSources": 2,
       "sources": [
         "NHK 主要ニュース",
-        "Yahoo!ニュース 主要",
-        "時事ドットコム",
-        "BBC World"
+        "Yahoo!ニュース 主要"
       ],
       "links": [
         {
           "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261202de84746"
+          "link": "https://news.web.nhk/newsweb/na/nd-20261203de86007"
         },
-        {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6604749?source=rss"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026120200183&g=int&m=rss"
-        },
-        {
-          "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "issue": "エヌビディアの先端半導体が中国に不正に流出したとされる疑惑は事実か？",
-      "stasis": "事実",
-      "facts": [
-        {
-          "t": "アメリカの半導体大手エヌビディアのジェンスン・フアンCEOが、連邦議会下院で非公開の聞き取りを受けた。",
-          "span": "連邦議会下院はジェンスン・フアンCEOへの非公開の聞き取りを行いました",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "フアンCEOは、中国への先端半導体の不正流出疑惑について、議会下院での声明で否定した。",
-          "span": "中国へ…",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "フアンCEOは、対中半導体密輸は「ない」と議会聴取で述べた。",
-          "span": "対中半導体密輸「ない」",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        },
-        {
-          "t": "フアンCEOは、機密情報が中国に渡ったとは考えていないと米議会に伝えた。",
-          "span": "he doesn't believe he gave sensitive information to alleged China spy",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "フアンCEOは、2つの議会委員会のメンバーから質問を受けている。",
-          "span": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "エヌビディアのフアンCEOは、先端半導体の中国への不正流出疑惑を否定した。",
-      "note": "プライバシー配慮のため、個別の事件の詳細や関係者の特定につながる情報は含んでいません。",
-      "audit": {
-        "changed": false,
-        "issues": []
-      }
-    },
-    {
-      "headline": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
-      "slug": "UNtellsBBCitsendingsuppo",
-      "independentSources": 3,
-      "sources": [
-        "NHK 主要ニュース",
-        "Yahoo!ニュース 主要",
-        "BBC World"
-      ],
-      "links": [
         {
           "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261202de84745"
+          "link": "https://news.web.nhk/newsweb/na/nd-20261203de85959"
         },
         {
           "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6604742?source=rss"
-        },
-        {
-          "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss"
+          "link": "https://news.yahoo.co.jp/pickup/6604970?source=rss"
         }
       ],
-      "issue": "北朝鮮のキム・ジョンウン総書記と中国の習近平国家主席は、両国の関係発展についてどのような確認をしたか？",
-      "stasis": "事実",
+      "issue": "安保3文書有識者報告書は非核三原則の理念維持に言及するか？高度専門職の在留資格は厳格化されるか？",
+      "stasis": "評価・予測（割れる）",
       "facts": [
         {
-          "t": "北朝鮮のキム・ジョンウン総書記は、中国を国賓として訪問中に習近平国家主席と会談した。",
-          "span": "中国を国賓として訪問している北朝鮮のキム・ジョンウン（金正恩）総書記は1日に習近平国家主席と会談し",
+          "t": "安全保障関連の3文書の改定に向けた政府の有識者会議が、近くとりまとめる報告書で、非核三原則について、政策上の方針として堅持してきたことに触れる方向で調整している。",
+          "span": "安全保障関連の3文書の改定に向けた政府の有識者会議は近くとりまとめる報告書で、非核三原則について、政策上の方針として堅持してきたことに触れ",
           "src": [
             {
               "ty": "press",
@@ -260,8 +134,8 @@
           ]
         },
         {
-          "t": "会談で、両国の伝統的な友好関係をさらに発展させる考えが確認された。",
-          "span": "両国の伝統的な友好関係をさらに発展させる考えを確認しました",
+          "t": "高度な専門能力を持つ外国人に認められる在留資格「高度専門職」について、政府は取得要件を見直す方向で調整を進めている。",
+          "span": "高度な専門能力を持つ外国人に認められる在留資格「高度専門職」について、政府は取得要件を見直す方向で調整を進めていて",
           "src": [
             {
               "ty": "press",
@@ -270,8 +144,8 @@
           ]
         },
         {
-          "t": "会談では、対米問題についても議論された可能性がある。",
-          "span": "対米も議論か",
+          "t": "高度専門職の技術や経営分野の最低年収の基準を現行の300万円から引き上げることが検討されている。",
+          "span": "技術や経営分野の最低年収の基準を現行の300万円から引き上げることなどを検討していま",
           "src": [
             {
               "ty": "press",
@@ -280,97 +154,30 @@
           ]
         },
         {
-          "t": "キム・ジョンウン総書記と習近平国家主席は、両国の関係強化で一致した。",
-          "span": "両国の関係強化で一致",
+          "t": "在留資格「高度専門職」が厳格化される見通しである。",
+          "span": "在留資格「高度専門職」厳格化へ",
           "src": [
             {
               "ty": "press",
               "l": "Yahoo!ニュース 主要"
             }
           ]
-        },
-        {
-          "t": "習近平国家主席は、キム総書記に対し、確固たる支持を約束した。",
-          "span": "China's Xi vows 'firm support' to Kim",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "これは、キム総書記と習近平国家主席にとって今年2回目の会談である。",
-          "span": "This marks Kim's second meeting with Xi Jinping this year",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "キム総書記は、今年6月に習主席が平壌を訪問した後、今回の会談に至っている。",
-          "span": "after Xi's trip to Pyongyang in June",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "モーリタニア沖でボートが転覆し、220人以上の移民が死亡した。",
-          "span": "More than 220 migrants die after boat capsizes off Mauritania, official says",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "これは、スペイン領カナリア諸島への危険な移住ルートで発生した一連の悲劇の最新のものである。",
-          "span": "It is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "国連は、カメルーンから米国に強制送還された第三国の移民への支援を終了するとBBCに伝えた。",
-          "span": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "国際移住機関によると、この決定はカメルーンが移民の状況を改善することを拒否した後に下された。",
-          "span": "The International Organization for Migration says the move comes after Cameroon refused to improve the conditions of mig",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
         }
       ],
       "positions": [],
-      "consensus": "北朝鮮のキム・ジョンウン総書記と中国の習近平国家主席は、両国の伝統的な友好関係をさらに発展させ、関係を強化することで一致した。会談では対米問題も議論された可能性がある。",
-      "note": "プライバシー配慮のため、個別の移民の氏名や詳細な状況は記載しない。BBC Worldの記事は、北朝鮮・中国関連のニュースとは別のトピックであるため、事実として抽出する。",
+      "consensus": "安保3文書有識者報告書は非核三原則の理念維持の重要性に触れる方向で調整されている。高度専門職の在留資格については、年収基準の引き上げなど取得要件の見直しが検討されており、厳格化される見通しである。",
+      "note": "元テキストには「非核三原則の理念維持を」という見出しがあるが、本文では「維持が重要だという認識を示す方向で調整」とあり、断定的な表現ではないため、position は neutral とした。また、見直し意見も含まれる可能性は本文からは直接読み取れないため、issue は「理念維持に言及するか？」とした。高度専門職については、年収基準引き上げが検討されており、厳格化される見通しである。",
       "audit": {
-        "changed": false,
-        "issues": []
+        "changed": true,
+        "issues": [
+          "issueをより中立的かつ具体的な問いに変更しました。元々のissueは「非核三原則の理念維持を求めるか、それとも見直し意見も含まれるか？」でしたが、テキストからは「見直し意見」の有無は明確に読み取れないため、より事実に即した「理念維持に言及するか？」に変更しました。また、高度専門職に関する問いを追加しました。",
+          "noteの内容を修正し、issueの変更理由をより明確にしました。元々のnoteでは「見直し意見も含まれる可能性は本文からは直接読み取れないため、issue は「理念維持を求めるか、それとも見直し意見も含まれるか？」とした。」とあり、issueの変更理由と矛盾していました。修正後のnoteでは、issueの変更理由を「理念維持に言及するか？」とした理由を明確に記述しました。"
+        ]
       }
     },
     {
-      "headline": "El Salvador holds second mass trial for hundreds of suspected gang members",
-      "slug": "ElSalvadorholdssecondmas",
+      "headline": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "slug": "Navalchiefwaskilleddurin",
       "independentSources": 2,
       "sources": [
         "BBC World",
@@ -379,27 +186,23 @@
       "links": [
         {
           "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/mass-trial-of-el-salvador-gang?traffic_source=rss"
-        },
-        {
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/1-12-sv-texas-mosques-suspected-arson-fires?traffic_source=rss"
-        },
-        {
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/1/el-salvador-holds-second-mass-trial-for-hundreds-of-suspected-gang-members?traffic_source=rss"
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/masked-french-police-attack-protesters-outside-high-school?traffic_source=rss"
         }
       ],
-      "issue": "エルサルバドルのマス裁判は被告に公正な審理を保証しているか？",
-      "stasis": "政策",
+      "issue": "シリア当局は、サウジアラビアでの演習中に海軍高官が殺害されたと発表したか？",
+      "stasis": "事実",
       "facts": [
         {
-          "t": "エルサルバドルで560人以上のギャング容疑者のマス裁判が始まった。",
-          "span": "Mass trial of more than 560 alleged gang members begins",
+          "t": "シリア当局は、サウジアラビアでの演習中に海軍高官が殺害されたとロイター通信に伝えた。",
+          "span": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis",
           "src": [
             {
               "ty": "press",
@@ -408,39 +211,79 @@
           ]
         },
         {
-          "t": "多くの被告が、起訴も証拠提示もなく数年間拘留されている。",
-          "span": "Many of the defendants have been held for years in prison without charge and without evidence being presented",
+          "t": "イエメンのフーシ派は、2つの標的を攻撃したと主張している。",
+          "span": "who say they attacked two Sau",
           "src": [
             {
               "ty": "press",
               "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "エルサルバドルは、中米で最も強力なギャングの一つとされる564人の容疑者に対し、マス裁判を実施した。",
-          "span": "held a mass trial for 564 suspected members of one of Central America’s most powerful gangs",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "エルサルバドルは、数百人のギャング容疑者に対し2度目のマス裁判を実施した。",
-          "span": "holds second mass trial for hundreds of suspected gang members",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
             }
           ]
         }
       ],
       "positions": [],
-      "consensus": "エルサルバドルでギャング容疑者のマス裁判が複数回実施されていることは事実として合意されている。しかし、これらの裁判が被告に公正な審理を保証しているかについては、評価が割れている。",
+      "consensus": "シリア当局は、サウジアラビアでの演習中に海軍高官が殺害されたと発表した。イエメンのフーシ派は、2つの標的を攻撃したと主張している。",
       "note": null,
+      "audit": {
+        "changed": false,
+        "issues": []
+      }
+    },
+    {
+      "headline": "日米財務相は、為替を含む市場動向に高い警戒感を持って連携することで一致した",
+      "slug": "日米財務相は為替を含む市場動向に高い警戒感を持っ",
+      "independentSources": 2,
+      "sources": [
+        "NHK 主要ニュース",
+        "時事ドットコム"
+      ],
+      "links": [
+        {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261203de85995"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026120309925&g=flash&m=rss"
+        }
+      ],
+      "issue": "日米両国は為替を含む市場の動向について、高い警戒感を持って連携していくか？",
+      "stasis": "事実",
+      "facts": [
+        {
+          "t": "片山財務大臣は3日夜、アメリカのベッセント財務長官とオンラインで会談した。",
+          "span": "片山財務大臣は3日夜、アメリカのベッセント財務長官とオンラインで会談し",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "会談では、為替を含む市場の動向について、日米で高い警戒感を持って連携していくことで一致した。",
+          "span": "為替を含む市場の動向について日米で高い警戒感を持って連携していくことで一致しました",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "日米財務相は、為替を含む市場動向に高い警戒感を持って連携することで一致した。",
+          "span": "為替を含む市場動向に高い警戒感を持って連携することで一致した",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "日米両国は為替を含む市場の動向について、高い警戒感を持って連携していくことで一致した。",
+      "note": "",
       "audit": {
         "changed": false,
         "issues": []
