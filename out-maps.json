@@ -1,67 +1,10 @@
 {
-  "builtAt": "2026-12-05T10:35:49.866Z",
+  "builtAt": "2026-12-05T18:56:49.158Z",
   "note": "配信スニペット由来・本文非使用。事実はengineが自前の言葉で再表現。",
   "maps": [
     {
-      "headline": "高市首相“メイク費は総裁選時の支出 公務は自費”SNS投稿",
-      "slug": "高市首相メイク費は総裁選時の支出公務は自費SNS",
-      "independentSources": 3,
-      "sources": [
-        "NHK 主要ニュース",
-        "Yahoo!ニュース 主要",
-        "時事ドットコム"
-      ],
-      "links": [
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86800"
-        },
-        {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6605155?source=rss"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026120500388&g=pol&m=rss"
-        }
-      ],
-      "issue": "高市総理大臣の政治資金収支報告書に記載された「メイクアップ費用」の支出は妥当か？",
-      "stasis": "評価・予測（割れる）",
-      "facts": [
-        {
-          "t": "高市総理大臣の資金管理団体の政治資金収支報告書に「メイクアップ費用」などの支出が記載されていた。",
-          "span": "「メイクアップ費用」などの支出が記載されていること",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "高市総理大臣は、収支報告書に記載されたメイクアップ費用は自民党総裁選挙に立候補した際の支出だと説明している。",
-          "span": "支出は自民党総裁選挙に立候補した際のもので",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "高市総理大臣の資金管理団体の政治資金収支報告書に「メイクアップ費用」などの支出が記載されていたという事実については一致している。しかし、その支出の妥当性や公務におけるメイク代の扱いについては、高市総理大臣の説明と、それに対する批判的な見方（記事からは直接的な批判者の発言は引用されていないが、反論という形で批判が存在することが示唆されている）が対立している。",
-      "note": "本記事では、高市総理大臣の発言のみが直接引用されており、それに対する具体的な批判者の発言や立場は明記されていない。そのため、批判が存在する状況のみが示唆されている。",
-      "audit": {
-        "changed": true,
-        "issues": [
-          "positions[0].claim: \"総理大臣としての公務にあたっては自費で\" を \"総理大臣としての公務にあたっては、メイクアップ費用は自費で支出していると述べている\" に修正。メタ記述の徹底（地の文の断定を回避）。"
-        ]
-      }
-    },
-    {
-      "headline": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-      "slug": "Fivekilledandforeignhost",
+      "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "slug": "Threeforeignersamongeigh",
       "independentSources": 3,
       "sources": [
         "時事ドットコム",
@@ -79,15 +22,59 @@
         },
         {
           "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/rare-white-lion-cubs-delight-visitors-at-pakistan-zoo?traffic_source=rss"
         }
       ],
-      "issue": "パキスタンの鉱山で武装集団による襲撃が発生し、死傷者と人質が出たか？",
+      "issue": "パキスタンで武装集団による鉱山襲撃事件が発生したか？",
       "stasis": "事実",
       "facts": [
         {
-          "t": "パキスタンで武装集団が鉱山を襲撃し、5人が死亡したと報じられている。",
-          "span": "武装集団が鉱山襲撃、５人死亡",
+          "t": "パキスタンで武装集団が鉱山を襲撃し、8人が死亡した。",
+          "span": "",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "死亡した8人のうち、3人は外国人だった。",
+          "span": "Three foreigners among eight killed",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "襲撃はバロチスタン州のレコ・ディク鉱山プロジェクトで発生した。",
+          "span": "Reko Diq mining project in Balochistan",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "襲撃により、数十人が人質に取られた。",
+          "span": "Dozens more were held hostage",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "パキスタンで武装集団が鉱山を襲撃し、5人が死亡、オーストラリア出身者らが人質になったと報じられた。",
+          "span": "武装集団が鉱山襲撃、５人死亡　豪州出身者ら人質に",
           "src": [
             {
               "ty": "press",
@@ -96,42 +83,8 @@
           ]
         },
         {
-          "t": "襲撃された鉱山はレコ・ディク鉱山プロジェクトであると報じられている。",
-          "span": "Reko Diq mining project",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            },
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "襲撃により、オーストラリア出身者を含む外国人が人質に取られたと報じられている。",
-          "span": "豪州出身者ら人質に",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        },
-        {
-          "t": "人質にはオーストラリア人と南アフリカ人が含まれると報じられている。",
-          "span": "Australians and South Africans are reportedly among the hostages",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "少なくとも30人の鉱山労働者が人質に取られたと報じられている。",
-          "span": "At least 30 miners have reportedly been taken hostage",
+          "t": "ナイジェリア中部で武装集団が村を襲撃し、少なくとも30人が死亡したと報じられた。",
+          "span": "Armed men kill at least 30 in village attacks in central Nigeria",
           "src": [
             {
               "ty": "press",
@@ -140,18 +93,18 @@
           ]
         },
         {
-          "t": "襲撃はパキスタンのバローチスターン州で発生したと報じられている。",
-          "span": "in Balochistan",
+          "t": "ナイジェリアの高原州での暴力再燃により、数千人が家を追われ、選挙を前に治安への懸念が高まっている。",
+          "span": "Thousands reportedly flee their homes as renewed violence in Plateau State raises security concerns ahead of elections",
           "src": [
             {
               "ty": "press",
-              "l": "BBC World"
+              "l": "Al Jazeera"
             }
           ]
         },
         {
-          "t": "襲撃者はバローチ分離主義者であると報じられている。",
-          "span": "Baloch separatists",
+          "t": "パキスタン北西部のペシャワール動物園で、2頭の珍しい生後2ヶ月のホワイトライオンの赤ちゃんが来園者を楽しませている。",
+          "span": "Two rare two-month-old white lion cubs are captivating visitors at Peshawar Zoo in north-western Pakistan",
           "src": [
             {
               "ty": "press",
@@ -161,42 +114,39 @@
         }
       ],
       "positions": [],
-      "consensus": "パキスタンで武装集団が鉱山を襲撃し、5人が死亡、外国人が人質に取られたという事実は複数の報道機関によって報じられている。人質の詳細や襲撃者の属性については報道機関によって若干の差異が見られる。",
-      "note": "プライバシー保護のため、人質となった個人の特定につながる情報は含んでいない。",
+      "consensus": "パキスタンで武装集団による鉱山襲撃事件が発生し、死傷者や人質が出たという事実は複数の報道機関によって報じられている。ナイジェリアでの村襲撃事件や、パキスタンの動物園でのホワイトライオンの赤ちゃんの話題も報じられているが、これらの事件や出来事に対する評価や見解の対立は、提示された情報からは確認できない。",
+      "note": "Al Jazeeraの記事はナイジェリアの村襲撃事件とパキスタンの動物園の話題を一つの記事で報じている。BBC Worldの記事はパキスタンの鉱山襲撃事件について報じている。時事ドットコムの記事もパキスタンの鉱山襲撃事件について報じているが、死者数や人質の詳細がBBC Worldとは異なる可能性がある。",
       "audit": {
         "changed": false,
-        "issues": []
+        "issues": [
+          "fact spanが原文に無い→除去「armed group attack…」"
+        ]
       }
     },
     {
-      "headline": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-      "slug": "USAmbassadortoUNMikeWalt",
-      "independentSources": 3,
+      "headline": "太平洋クロマグロ国際会議 日本の大型魚の漁獲枠 25％増で決定",
+      "slug": "太平洋クロマグロ国際会議日本の大型魚の漁獲枠25",
+      "independentSources": 2,
       "sources": [
         "NHK 主要ニュース",
-        "BBC World",
-        "Al Jazeera"
+        "Yahoo!ニュース 主要"
       ],
       "links": [
         {
           "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86854"
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86890"
         },
         {
-          "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss"
+          "source": "Yahoo!ニュース 主要",
+          "link": "https://news.yahoo.co.jp/pickup/6605174?source=rss"
         }
       ],
-      "issue": "ウォルツ氏がホワイトハウス新報道官に任命されたか？",
+      "issue": "太平洋クロマグロの大型魚の漁獲枠は25％増で決定されたか？",
       "stasis": "事実",
       "facts": [
         {
-          "t": "アメリカのトランプ大統領は、ホワイトハウスの新たな報道官に国連大使のウォルツ氏を充てると発表した。",
-          "span": "ホワイトハウスの新たな報道官に国連大使のウォルツ氏を充てると発表しました",
+          "t": "太平洋クロマグロなどの資源管理を話し合う国際会議が日本時間の5日に閉会した。",
+          "span": "太平洋クロマグロなどの資源管理を話し合う国際会議が日本時間の5日に閉会し",
           "src": [
             {
               "ty": "press",
@@ -205,8 +155,8 @@
           ]
         },
         {
-          "t": "ウォルツ氏は国連大使を務めている。",
-          "span": "国連大使のウォルツ氏",
+          "t": "日本の大型魚の漁獲枠について、これまでより25％増やすことが正式に決まった。",
+          "span": "日本の大型魚の漁獲枠についてこれまでより25％増やすことが正式に決まりました",
           "src": [
             {
               "ty": "press",
@@ -215,67 +165,37 @@
           ]
         },
         {
-          "t": "Mike Waltz has been named as the new White House press secretary.",
-          "span": "Mike Waltz named as new White House press secretary",
+          "t": "大型クロマグロ漁獲枠が25％増で決定された。",
+          "span": "大型クロマグロ漁獲枠 25%増決定",
           "src": [
             {
               "ty": "press",
-              "l": "BBC World"
+              "l": "Yahoo!ニュース 主要"
             }
           ]
         },
         {
-          "t": "Waltz previously served as National Security Advisor.",
-          "span": "Waltz previously served as National Security Advisor",
+          "t": "資源量の回復を背景に、国内では漁獲量の上限に迫っている。",
+          "span": "資源量の回復を背景に、国内では漁獲量の上限に迫る",
           "src": [
             {
               "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "Trump names UN envoy Mike Waltz as White House press secretary.",
-          "span": "Trump names UN envoy Mike Waltz as White House press secretary",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "Waltz is expected to start on January 1.",
-          "span": "Waltz is expected to start on January 1",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "Waltz will be the third White House press secretary of Trump’s second term.",
-          "span": "the third White House press secretary of Trump’s second term",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
+              "l": "NHK 主要ニュース"
             }
           ]
         }
       ],
       "positions": [],
-      "consensus": "アメリカのトランプ大統領は、ホワイトハウスの新たな報道官に国連大使のウォルツ氏を充てると発表した。ウォルツ氏は国連大使を務めている。Mike Waltz has been named as the new White House press secretary. Waltz previously served as National Security Advisor. Trump names UN envoy Mike Waltz as White House press secretary. Waltz is expected to start on January 1 as the third White House press secretary of Trump’s second term。",
-      "note": "BBC Worldの記事によると、ウォルツ氏は以前、国家安全保障担当補佐官を務めていたが、ジャーナリストを誤って追加した後にその役職を離れた。この情報はNHKとAl Jazeeraの記事には含まれていない。",
+      "consensus": "太平洋クロマグロの大型魚の漁獲枠が25％増で決定されたことは、複数の報道機関によって確認されている。",
+      "note": "本件は事実の報道に留まり、評価や意見の対立は見られないため、positions は空となります。",
       "audit": {
         "changed": false,
         "issues": []
       }
     },
     {
-      "headline": "北京の日本人学校、ピーク時から在籍者激減　創立５０年記念式典開かれる―中国",
-      "slug": "北京の日本人学校ピク時から在籍者激減創立年記念式",
+      "headline": "季節外れの大雨に十分注意を 都心の年間降水量は記録更新か",
+      "slug": "季節外れの大雨に十分注意を都心の年間降水量は記録",
       "independentSources": 2,
       "sources": [
         "NHK 主要ニュース",
@@ -284,45 +204,126 @@
       "links": [
         {
           "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86805"
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86794"
         },
         {
           "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026120500389&g=soc&m=rss"
+          "link": "https://www.jiji.com/jc/article?k=2026120500406&g=soc&m=rss"
         }
       ],
-      "issue": "北京日本人学校の在籍者数はどのように推移しているか",
+      "issue": "西日本・東日本の日本海側で、6日から8日ごろにかけて季節外れの大雨や突風に注意が必要か？",
       "stasis": "事実",
       "facts": [
         {
-          "t": "北京にある日本人学校が創立50年を迎え記念式典が開かれた",
-          "span": "創立50年となり、記念式典が開かれました",
+          "t": "6日から、西日本と東日本の日本海側では季節外れの大雨に十分注意が必要である。",
+          "span": "6日から、西日本と東日本の日本海側では季節外れの大雨に十分注意が必要",
           "src": [
             {
               "ty": "press",
-              "l": "NHK"
+              "l": "NHK 主要ニュース"
             }
           ]
         },
         {
-          "t": "駐在員の減少などにより在校生がピーク時である約20年前の3割近くに減少している",
-          "span": "駐在員の減少などで、在校生はピーク時のおよそ20年前の3割近くに減少しています",
+          "t": "上空に9月後半並みの暖かい空気が流れ込み、前線が停滞する見込みである。",
+          "span": "上空に9月後半並みの暖かい空気が流れ込んで前線が停滞するため",
           "src": [
             {
               "ty": "press",
-              "l": "NHK"
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "気象庁は、西日本を中心に8日火曜日ごろにかけて総雨量が多くなる可能性があると発表している。",
+          "span": "気象庁は、西日本を中心に8日・火曜日ごろにかけて総雨量が多く",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "東・西日本では8日まで前線の影響で、大雨や突風に注意が必要である。",
+          "span": "",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
             }
           ]
         }
       ],
       "positions": [],
-      "consensus": "北京日本人学校が創立50年を迎えて記念式典が開かれたこと、および駐在員の減少等に伴い在校生がピーク時である約20年前の3割近くに減少しているという点について事実合意が成立している。",
-      "note": "事実合意型のためpositionsは空配列としている。issueは評価を求める表現から、事実の有無を問う形に修正した。",
+      "consensus": "6日から8日ごろにかけて、西日本と東日本の日本海側を中心に、季節外れの大雨や突風に注意が必要である。",
+      "note": "都心の年間降水量が記録を更新する可能性については、具体的な事実の記述がなく、争点として構造化しない。",
       "audit": {
         "changed": true,
         "issues": [
-          "issueが「どのように評価されるべきか」と評価を促す問いになっていたため、テキストの性質（事実のみ）に合わせて「在籍者数はどのように推移しているか」に修正した。"
+          "fact[3]のspanを元テキストに存在する表現に修正しました。",
+          "fact spanが原文に無い→除去「東・西日本では大雨突風注意　８日まで…」"
         ]
+      }
+    },
+    {
+      "headline": "村尾三四郎、嘉重春樺らＶ　阿部詩、決勝で反則負け―柔道ＧＳ東京",
+      "slug": "村尾三四郎嘉重春樺ら阿部詩決勝で反則負け柔道東京",
+      "independentSources": 2,
+      "sources": [
+        "Yahoo!ニュース 主要",
+        "時事ドットコム"
+      ],
+      "links": [
+        {
+          "source": "Yahoo!ニュース 主要",
+          "link": "https://news.yahoo.co.jp/pickup/6605159?source=rss"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026120500433&g=spo&m=rss"
+        }
+      ],
+      "issue": "阿部詩は柔道グランドスラム東京大会で優勝したか？",
+      "stasis": "事実",
+      "facts": [
+        {
+          "t": "柔道グランドスラム東京大会で村尾三四郎と嘉重春樺が優勝した。",
+          "span": "村尾三四郎、嘉重春樺らＶ",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "阿部詩は決勝で反則負けを喫した。",
+          "span": "阿部詩、決勝で反則負け",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "阿部詩は決勝で反則負けを喫し、茫然自失とした様子だった。",
+          "span": "阿部詩ぼう然 まさかの反則負け",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Yahoo!ニュース 主要"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "村尾三四郎と嘉重春樺が優勝し、阿部詩は決勝で反則負けを喫した。阿部詩は茫然自失とした様子だった。",
+      "note": "本件は事実の記述に留まり、評価や意見の対立は見られないため、positions は空となります。",
+      "audit": {
+        "changed": false,
+        "issues": []
       }
     }
   ]
