@@ -1,49 +1,93 @@
 {
-  "builtAt": "2026-12-05T02:00:16.791Z",
+  "builtAt": "2026-12-05T10:35:49.866Z",
   "note": "配信スニペット由来・本文非使用。事実はengineが自前の言葉で再表現。",
   "maps": [
     {
-      "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "slug": "TrumpdefendsJensenHuangd",
-      "independentSources": 4,
+      "headline": "高市首相“メイク費は総裁選時の支出 公務は自費”SNS投稿",
+      "slug": "高市首相メイク費は総裁選時の支出公務は自費SNS",
+      "independentSources": 3,
       "sources": [
+        "NHK 主要ニュース",
         "Yahoo!ニュース 主要",
+        "時事ドットコム"
+      ],
+      "links": [
+        {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86800"
+        },
+        {
+          "source": "Yahoo!ニュース 主要",
+          "link": "https://news.yahoo.co.jp/pickup/6605155?source=rss"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026120500388&g=pol&m=rss"
+        }
+      ],
+      "issue": "高市総理大臣の政治資金収支報告書に記載された「メイクアップ費用」の支出は妥当か？",
+      "stasis": "評価・予測（割れる）",
+      "facts": [
+        {
+          "t": "高市総理大臣の資金管理団体の政治資金収支報告書に「メイクアップ費用」などの支出が記載されていた。",
+          "span": "「メイクアップ費用」などの支出が記載されていること",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "高市総理大臣は、収支報告書に記載されたメイクアップ費用は自民党総裁選挙に立候補した際の支出だと説明している。",
+          "span": "支出は自民党総裁選挙に立候補した際のもので",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "高市総理大臣の資金管理団体の政治資金収支報告書に「メイクアップ費用」などの支出が記載されていたという事実については一致している。しかし、その支出の妥当性や公務におけるメイク代の扱いについては、高市総理大臣の説明と、それに対する批判的な見方（記事からは直接的な批判者の発言は引用されていないが、反論という形で批判が存在することが示唆されている）が対立している。",
+      "note": "本記事では、高市総理大臣の発言のみが直接引用されており、それに対する具体的な批判者の発言や立場は明記されていない。そのため、批判が存在する状況のみが示唆されている。",
+      "audit": {
+        "changed": true,
+        "issues": [
+          "positions[0].claim: \"総理大臣としての公務にあたっては自費で\" を \"総理大臣としての公務にあたっては、メイクアップ費用は自費で支出していると述べている\" に修正。メタ記述の徹底（地の文の断定を回避）。"
+        ]
+      }
+    },
+    {
+      "headline": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "slug": "Fivekilledandforeignhost",
+      "independentSources": 3,
+      "sources": [
         "時事ドットコム",
         "BBC World",
         "Al Jazeera"
       ],
       "links": [
         {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6605096?source=rss"
-        },
-        {
           "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026120500216&g=flash&m=rss"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026120500222&g=int&m=rss"
+          "link": "https://www.jiji.com/jc/article?k=2026120500394&g=int&m=rss"
         },
         {
           "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned?traffic_source=rss"
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss"
         }
       ],
-      "issue": "NVIDIAは内部統制の重大な欠陥により四半期報告書の提出を延期したか？",
+      "issue": "パキスタンの鉱山で武装集団による襲撃が発生し、死傷者と人質が出たか？",
       "stasis": "事実",
       "facts": [
         {
-          "t": "米エヌビディアは、内部統制の重大な欠陥により、期限内に四半期報告書を提出できないと明らかにした。",
-          "span": "内部統制の重大な欠陥から期限内に四半期報告書を提出できないと明らかにした",
+          "t": "パキスタンで武装集団が鉱山を襲撃し、5人が死亡したと報じられている。",
+          "span": "武装集団が鉱山襲撃、５人死亡",
           "src": [
             {
               "ty": "press",
@@ -52,18 +96,32 @@
           ]
         },
         {
-          "t": "NVIDIAは四半期報告書の提出を延期した。",
-          "span": "四半期報告書の提出延期",
+          "t": "襲撃された鉱山はレコ・ディク鉱山プロジェクトであると報じられている。",
+          "span": "Reko Diq mining project",
           "src": [
             {
               "ty": "press",
-              "l": "Yahoo!ニュース 主要"
+              "l": "BBC World"
+            },
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
             }
           ]
         },
         {
-          "t": "米国大統領は、半導体を「世界で最も強力な兵器」と呼び、NVIDIAのジェンスン・フアンCEOを保護する必要があると述べた。",
-          "span": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+          "t": "襲撃により、オーストラリア出身者を含む外国人が人質に取られたと報じられている。",
+          "span": "豪州出身者ら人質に",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "人質にはオーストラリア人と南アフリカ人が含まれると報じられている。",
+          "span": "Australians and South Africans are reportedly among the hostages",
           "src": [
             {
               "ty": "press",
@@ -72,8 +130,18 @@
           ]
         },
         {
-          "t": "NVIDIAの株価は下落し、米国の市場もAIへの懸念から滑り落ちた。",
-          "span": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+          "t": "少なくとも30人の鉱山労働者が人質に取られたと報じられている。",
+          "span": "At least 30 miners have reportedly been taken hostage",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "t": "襲撃はパキスタンのバローチスターン州で発生したと報じられている。",
+          "span": "in Balochistan",
           "src": [
             {
               "ty": "press",
@@ -82,18 +150,8 @@
           ]
         },
         {
-          "t": "複数の主要なテクノロジーおよびAI分野の問題が投資家を圧迫し、主要なAI株と広範な米国市場の下落を招いた。",
-          "span": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "目撃者は、キューバ指導部が行動を非難する中、ハバナ上空で自由を求める要求を配布する小型機を目撃したと証言した。",
-          "span": "Witnesses describe small planes over Havana distributing demands for liberties as Cuban leadership condemns the action.",
+          "t": "襲撃者はバローチ分離主義者であると報じられている。",
+          "span": "Baloch separatists",
           "src": [
             {
               "ty": "press",
@@ -103,16 +161,16 @@
         }
       ],
       "positions": [],
-      "consensus": "NVIDIAは内部統制の重大な欠陥により四半期報告書の提出を延期した。米国大統領はNVIDIA CEOを保護すべきだと述べた。NVIDIAの株価は下落し、AIへの懸念が市場全体に影響を与えた。キューバでは自由を求める要求を配布する小型機が目撃された。",
-      "note": "キューバに関する情報は、NVIDIAのニュースとは直接関連がないが、提供されたテキストに含まれていたため構造化された。",
+      "consensus": "パキスタンで武装集団が鉱山を襲撃し、5人が死亡、外国人が人質に取られたという事実は複数の報道機関によって報じられている。人質の詳細や襲撃者の属性については報道機関によって若干の差異が見られる。",
+      "note": "プライバシー保護のため、人質となった個人の特定につながる情報は含んでいない。",
       "audit": {
         "changed": false,
         "issues": []
       }
     },
     {
-      "headline": "Rights group urges probe into suspected Israeli looting of property in Gaza",
-      "slug": "Rightsgroupurgesprobeint",
+      "headline": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+      "slug": "USAmbassadortoUNMikeWalt",
       "independentSources": 3,
       "sources": [
         "NHK 主要ニュース",
@@ -122,53 +180,23 @@
       "links": [
         {
           "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86686"
-        },
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86685"
-        },
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86663"
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86854"
         },
         {
           "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss"
-        },
-        {
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss"
-        },
-        {
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss"
         }
       ],
-      "issue": "複数のできごとに関する各報道の整理",
+      "issue": "ウォルツ氏がホワイトハウス新報道官に任命されたか？",
       "stasis": "事実",
       "facts": [
         {
-          "t": "トランプ1期目の政権で大統領補佐官を務めたジョン・ボルトン氏に対し、裁判所は禁錮6か月の実刑判決を言い渡した",
-          "span": "禁錮6か月の実刑",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            },
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "IMOの会合において船舶の温室効果ガス削減に関する新ルールの合意が見送られた",
-          "span": "IMO 船舶の排出削減ルール合意見送り",
+          "t": "アメリカのトランプ大統領は、ホワイトハウスの新たな報道官に国連大使のウォルツ氏を充てると発表した。",
+          "span": "ホワイトハウスの新たな報道官に国連大使のウォルツ氏を充てると発表しました",
           "src": [
             {
               "ty": "press",
@@ -177,8 +205,38 @@
           ]
         },
         {
-          "t": "人権団体がイスラエルによるガザ地区での財産略奪の疑いについて調査を求めている",
-          "span": "Rights group urges probe into suspected Israeli looting of property in Gaza",
+          "t": "ウォルツ氏は国連大使を務めている。",
+          "span": "国連大使のウォルツ氏",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "Mike Waltz has been named as the new White House press secretary.",
+          "span": "Mike Waltz named as new White House press secretary",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "Waltz previously served as National Security Advisor.",
+          "span": "Waltz previously served as National Security Advisor",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "Trump names UN envoy Mike Waltz as White House press secretary.",
+          "span": "Trump names UN envoy Mike Waltz as White House press secretary",
           "src": [
             {
               "ty": "press",
@@ -187,8 +245,18 @@
           ]
         },
         {
-          "t": "イスラエルの拘禁施設でパレスチナ人男性が死亡したと人権団体が述べている",
-          "span": "Palestinian dies of medical neglect in Israeli prison",
+          "t": "Waltz is expected to start on January 1.",
+          "span": "Waltz is expected to start on January 1",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "t": "Waltz will be the third White House press secretary of Trump’s second term.",
+          "span": "the third White House press secretary of Trump’s second term",
           "src": [
             {
               "ty": "press",
@@ -198,158 +266,62 @@
         }
       ],
       "positions": [],
-      "consensus": "提供された複数のニュース記事において、ボルトン氏への実刑判決、IMOの合意見送り、中東情勢に関する人権団体の指摘、トランプ大統領の発言などの各事実が報じられている",
-      "note": "複数の異なるニュース項目が混在しているため、それぞれの事実と主張を個別に整理した",
-      "audit": {
-        "changed": true,
-        "issues": [
-          "issueが「適切か」という評価的な問いになっていたため、中立的な「複数のできごとに関する各報道の整理」に変更",
-          "factsの項目で、一部推測や不十分だった文面を元テキストに沿って正確に修正",
-          "positionsのclaimおよびreasonを、発言主体が述べている形式（メタ記述）に微修正"
-        ]
-      }
-    },
-    {
-      "headline": "メーク１２１万円、動画２７００万円　高市首相、イメージ戦略重視―２５年政治資金",
-      "slug": "メク万円動画万円高市首相イメジ戦略重視年政治資金",
-      "independentSources": 2,
-      "sources": [
-        "Yahoo!ニュース 主要",
-        "時事ドットコム"
-      ],
-      "links": [
-        {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6605091?source=rss"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026120404337&g=pol&m=rss"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026120404329&g=pol&m=rss"
-        }
-      ],
-      "issue": "高市氏への個人献金は増加傾向にあるか？",
-      "stasis": "事実",
-      "facts": [
-        {
-          "t": "高市氏への個人献金が3年間で3.5倍になった。",
-          "span": "高市氏への個人献金 3年で3.5倍に",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Yahoo!ニュース 主要"
-            }
-          ]
-        },
-        {
-          "t": "高市氏は2025年にメーク関連で121万円、動画関連で2700万円の政治資金を受け取った。",
-          "span": "メーク１２１万円、動画２７００万円",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        },
-        {
-          "t": "高市氏は2025年にイメージ戦略を重視した。",
-          "span": "イメージ戦略重視",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        },
-        {
-          "t": "自民党総裁候補はパーティーに依存する傾向がある。",
-          "span": "自民総裁候補、パーティーに依存",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        },
-        {
-          "t": "旧派閥幹部は高い集金力を持っている。",
-          "span": "旧派閥幹部、高い集金力",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "高市氏への個人献金は3年間で3.5倍になった。2025年にはメーク関連で121万円、動画関連で2700万円の政治資金を受け取り、イメージ戦略を重視した。自民党総裁候補はパーティーに依存し、旧派閥幹部は高い集金力を持っている。",
-      "note": "本件は事実の記述に留まり、評価や意見の対立は見られないため、positionsは空となります。",
+      "consensus": "アメリカのトランプ大統領は、ホワイトハウスの新たな報道官に国連大使のウォルツ氏を充てると発表した。ウォルツ氏は国連大使を務めている。Mike Waltz has been named as the new White House press secretary. Waltz previously served as National Security Advisor. Trump names UN envoy Mike Waltz as White House press secretary. Waltz is expected to start on January 1 as the third White House press secretary of Trump’s second term。",
+      "note": "BBC Worldの記事によると、ウォルツ氏は以前、国家安全保障担当補佐官を務めていたが、ジャーナリストを誤って追加した後にその役職を離れた。この情報はNHKとAl Jazeeraの記事には含まれていない。",
       "audit": {
         "changed": false,
         "issues": []
       }
     },
     {
-      "headline": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-      "slug": "Cubacondemnsplanedroppin",
+      "headline": "北京の日本人学校、ピーク時から在籍者激減　創立５０年記念式典開かれる―中国",
+      "slug": "北京の日本人学校ピク時から在籍者激減創立年記念式",
       "independentSources": 2,
       "sources": [
-        "時事ドットコム",
-        "BBC World"
+        "NHK 主要ニュース",
+        "時事ドットコム"
       ],
       "links": [
         {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026120500253&g=int&m=rss"
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86805"
         },
         {
-          "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss"
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026120500389&g=soc&m=rss"
         }
       ],
-      "issue": "キューバ上空でのビラ散布飛行はどのように評価されるべきか",
-      "stasis": "評価（割れる）",
+      "issue": "北京日本人学校の在籍者数はどのように推移しているか",
+      "stasis": "事実",
       "facts": [
         {
-          "t": "小型機がビラを散布した",
-          "span": "plane dropping leaflets",
+          "t": "北京にある日本人学校が創立50年を迎え記念式典が開かれた",
+          "span": "創立50年となり、記念式典が開かれました",
           "src": [
             {
               "ty": "press",
-              "l": "時事ドットコム"
-            },
-            {
-              "ty": "press",
-              "l": "BBC World"
+              "l": "NHK"
             }
           ]
         },
         {
-          "t": "ハバナでインシデントが発生した",
-          "span": "the incident in Cuba's capital Havana",
+          "t": "駐在員の減少などにより在校生がピーク時である約20年前の3割近くに減少している",
+          "span": "駐在員の減少などで、在校生はピーク時のおよそ20年前の3割近くに減少しています",
           "src": [
             {
               "ty": "press",
-              "l": "BBC World"
+              "l": "NHK"
             }
           ]
         }
       ],
       "positions": [],
-      "consensus": "小型機によるビラ散布とハバナでの発生事実については合意しているが、反対側の立場や主張はテキスト内に存在しないため、事実合意型に近い状態である",
-      "note": "ビラを散布した側の主張等は記事に含まれていない",
+      "consensus": "北京日本人学校が創立50年を迎えて記念式典が開かれたこと、および駐在員の減少等に伴い在校生がピーク時である約20年前の3割近くに減少しているという点について事実合意が成立している。",
+      "note": "事実合意型のためpositionsは空配列としている。issueは評価を求める表現から、事実の有無を問う形に修正した。",
       "audit": {
         "changed": true,
         "issues": [
-          "positionsのclaimが一部地の文の断定になっていたのを修正",
-          "positionsのspanが空欄だったため、対応する英語の核を追加",
-          "stasisの表現をより標準的な「評価」に調整",
-          "positionsにpremises（依拠するfacts添字）を追加",
-          "position spanが原文に無い→除去「violation of its a…」"
+          "issueが「どのように評価されるべきか」と評価を促す問いになっていたため、テキストの性質（事実のみ）に合わせて「在籍者数はどのように推移しているか」に修正した。"
         ]
       }
     }
