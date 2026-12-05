@@ -1,13 +1,12 @@
 {
-  "builtAt": "2026-12-04T10:44:40.661Z",
+  "builtAt": "2026-12-05T02:00:16.791Z",
   "note": "配信スニペット由来・本文非使用。事実はengineが自前の言葉で再表現。",
   "maps": [
     {
-      "headline": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
-      "slug": "USconcernedbyreportedpla",
-      "independentSources": 5,
+      "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "slug": "TrumpdefendsJensenHuangd",
+      "independentSources": 4,
       "sources": [
-        "NHK 主要ニュース",
         "Yahoo!ニュース 主要",
         "時事ドットコム",
         "BBC World",
@@ -15,56 +14,151 @@
       ],
       "links": [
         {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86536"
-        },
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86564"
-        },
-        {
           "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6605055?source=rss"
+          "link": "https://news.yahoo.co.jp/pickup/6605096?source=rss"
         },
         {
           "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026120404378&g=int&m=rss"
+          "link": "https://www.jiji.com/jc/article?k=2026120500216&g=flash&m=rss"
         },
         {
           "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026120404361&g=flash&m=rss"
+          "link": "https://www.jiji.com/jc/article?k=2026120500222&g=int&m=rss"
         },
         {
           "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned?traffic_source=rss"
         }
       ],
-      "issue": "ロシア西部の核関連施設で発生した火災と、ウクライナによるロシア軍産複合体施設への攻撃は、周辺地域への影響や両国の軍事行動の正当性においてどのような論点を含んでいるか？",
-      "stasis": "因果の解釈",
+      "issue": "NVIDIAは内部統制の重大な欠陥により四半期報告書の提出を延期したか？",
+      "stasis": "事実",
       "facts": [
         {
-          "t": "ロシア西部の核関連施設で火災が発生し、5人が死亡したとロシア国営のタス通信が報じた。",
-          "span": "",
+          "t": "米エヌビディアは、内部統制の重大な欠陥により、期限内に四半期報告書を提出できないと明らかにした。",
+          "span": "内部統制の重大な欠陥から期限内に四半期報告書を提出できないと明らかにした",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "NVIDIAは四半期報告書の提出を延期した。",
+          "span": "四半期報告書の提出延期",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Yahoo!ニュース 主要"
+            }
+          ]
+        },
+        {
+          "t": "米国大統領は、半導体を「世界で最も強力な兵器」と呼び、NVIDIAのジェンスン・フアンCEOを保護する必要があると述べた。",
+          "span": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "NVIDIAの株価は下落し、米国の市場もAIへの懸念から滑り落ちた。",
+          "span": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "複数の主要なテクノロジーおよびAI分野の問題が投資家を圧迫し、主要なAI株と広範な米国市場の下落を招いた。",
+          "span": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "目撃者は、キューバ指導部が行動を非難する中、ハバナ上空で自由を求める要求を配布する小型機を目撃したと証言した。",
+          "span": "Witnesses describe small planes over Havana distributing demands for liberties as Cuban leadership condemns the action.",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "NVIDIAは内部統制の重大な欠陥により四半期報告書の提出を延期した。米国大統領はNVIDIA CEOを保護すべきだと述べた。NVIDIAの株価は下落し、AIへの懸念が市場全体に影響を与えた。キューバでは自由を求める要求を配布する小型機が目撃された。",
+      "note": "キューバに関する情報は、NVIDIAのニュースとは直接関連がないが、提供されたテキストに含まれていたため構造化された。",
+      "audit": {
+        "changed": false,
+        "issues": []
+      }
+    },
+    {
+      "headline": "Rights group urges probe into suspected Israeli looting of property in Gaza",
+      "slug": "Rightsgroupurgesprobeint",
+      "independentSources": 3,
+      "sources": [
+        "NHK 主要ニュース",
+        "BBC World",
+        "Al Jazeera"
+      ],
+      "links": [
+        {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86686"
+        },
+        {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86685"
+        },
+        {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261205de86663"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss"
+        }
+      ],
+      "issue": "複数のできごとに関する各報道の整理",
+      "stasis": "事実",
+      "facts": [
+        {
+          "t": "トランプ1期目の政権で大統領補佐官を務めたジョン・ボルトン氏に対し、裁判所は禁錮6か月の実刑判決を言い渡した",
+          "span": "禁錮6か月の実刑",
           "src": [
             {
               "ty": "press",
               "l": "NHK 主要ニュース"
-            },
-            {
-              "ty": "press",
-              "l": "Yahoo!ニュース 主要"
-            },
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
             },
             {
               "ty": "press",
@@ -73,8 +167,156 @@
           ]
         },
         {
-          "t": "火災が発生した施設はロシア中部の核開発拠点（Sarov）にある。",
-          "span": "ロシア中部の核開発拠点で事故が発生し",
+          "t": "IMOの会合において船舶の温室効果ガス削減に関する新ルールの合意が見送られた",
+          "span": "IMO 船舶の排出削減ルール合意見送り",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "人権団体がイスラエルによるガザ地区での財産略奪の疑いについて調査を求めている",
+          "span": "Rights group urges probe into suspected Israeli looting of property in Gaza",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "t": "イスラエルの拘禁施設でパレスチナ人男性が死亡したと人権団体が述べている",
+          "span": "Palestinian dies of medical neglect in Israeli prison",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "提供された複数のニュース記事において、ボルトン氏への実刑判決、IMOの合意見送り、中東情勢に関する人権団体の指摘、トランプ大統領の発言などの各事実が報じられている",
+      "note": "複数の異なるニュース項目が混在しているため、それぞれの事実と主張を個別に整理した",
+      "audit": {
+        "changed": true,
+        "issues": [
+          "issueが「適切か」という評価的な問いになっていたため、中立的な「複数のできごとに関する各報道の整理」に変更",
+          "factsの項目で、一部推測や不十分だった文面を元テキストに沿って正確に修正",
+          "positionsのclaimおよびreasonを、発言主体が述べている形式（メタ記述）に微修正"
+        ]
+      }
+    },
+    {
+      "headline": "メーク１２１万円、動画２７００万円　高市首相、イメージ戦略重視―２５年政治資金",
+      "slug": "メク万円動画万円高市首相イメジ戦略重視年政治資金",
+      "independentSources": 2,
+      "sources": [
+        "Yahoo!ニュース 主要",
+        "時事ドットコム"
+      ],
+      "links": [
+        {
+          "source": "Yahoo!ニュース 主要",
+          "link": "https://news.yahoo.co.jp/pickup/6605091?source=rss"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026120404337&g=pol&m=rss"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026120404329&g=pol&m=rss"
+        }
+      ],
+      "issue": "高市氏への個人献金は増加傾向にあるか？",
+      "stasis": "事実",
+      "facts": [
+        {
+          "t": "高市氏への個人献金が3年間で3.5倍になった。",
+          "span": "高市氏への個人献金 3年で3.5倍に",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Yahoo!ニュース 主要"
+            }
+          ]
+        },
+        {
+          "t": "高市氏は2025年にメーク関連で121万円、動画関連で2700万円の政治資金を受け取った。",
+          "span": "メーク１２１万円、動画２７００万円",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "高市氏は2025年にイメージ戦略を重視した。",
+          "span": "イメージ戦略重視",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "自民党総裁候補はパーティーに依存する傾向がある。",
+          "span": "自民総裁候補、パーティーに依存",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "旧派閥幹部は高い集金力を持っている。",
+          "span": "旧派閥幹部、高い集金力",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "高市氏への個人献金は3年間で3.5倍になった。2025年にはメーク関連で121万円、動画関連で2700万円の政治資金を受け取り、イメージ戦略を重視した。自民党総裁候補はパーティーに依存し、旧派閥幹部は高い集金力を持っている。",
+      "note": "本件は事実の記述に留まり、評価や意見の対立は見られないため、positionsは空となります。",
+      "audit": {
+        "changed": false,
+        "issues": []
+      }
+    },
+    {
+      "headline": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+      "slug": "Cubacondemnsplanedroppin",
+      "independentSources": 2,
+      "sources": [
+        "時事ドットコム",
+        "BBC World"
+      ],
+      "links": [
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026120500253&g=int&m=rss"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "issue": "キューバ上空でのビラ散布飛行はどのように評価されるべきか",
+      "stasis": "評価（割れる）",
+      "facts": [
+        {
+          "t": "小型機がビラを散布した",
+          "span": "plane dropping leaflets",
           "src": [
             {
               "ty": "press",
@@ -87,409 +329,28 @@
           ]
         },
         {
-          "t": "火災に関して、外部の環境や住民への影響はないと報じられている。",
-          "span": "外部の環境や住民への影響はないとしています",
+          "t": "ハバナでインシデントが発生した",
+          "span": "the incident in Cuba's capital Havana",
           "src": [
             {
               "ty": "press",
-              "l": "NHK 主要ニュース"
-            },
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            },
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "緊急サービスによると、事故後の放射線レベルは通常の範囲内である。",
-          "span": "Emergency services say radiation levels are within normal range after incident.",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "ウクライナのゼレンスキー大統領は、ロシア西部のニジェゴロド州と南部クラスノダール地方にある軍産複合体の施設に対し長距離攻撃を行ったと明らかにした。",
-          "span": "ロシア西部のニジェゴロド州と南部クラスノダール地方にある軍産複合体の施設に対し長距離攻撃を行ったことを明らかにしました",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
+              "l": "BBC World"
             }
           ]
         }
       ],
       "positions": [],
-      "consensus": "ロシア西部の核関連施設で火災が発生し5人が死亡したが、周辺地域への影響はないと報じられている。ウクライナ大統領はロシアの軍産複合体施設への長距離攻撃を表明した。",
-      "note": "BBC Worldの記事には、ロシアの核施設火災とは無関係な英国のBBCライセンス料に関する情報も含まれており、本件とは分離して扱った。米国に関するpositionは、元テキストに直接的な言及がないため削除した。",
+      "consensus": "小型機によるビラ散布とハバナでの発生事実については合意しているが、反対側の立場や主張はテキスト内に存在しないため、事実合意型に近い状態である",
+      "note": "ビラを散布した側の主張等は記事に含まれていない",
       "audit": {
         "changed": true,
         "issues": [
-          "positionの米国に関する項目は、元テキストに直接的な言及がなく、他の記事からの引用と判断されたため削除しました。",
-          "positionのclaimが「〜と述べている／と報じられている」の構造になっていないものを修正しました。",
-          "positionのclaimが評価語を含んでいたため修正しました。",
-          "fact spanが原文に無い→除去「ロシア西部の核関連施設で火災が発生し…」"
+          "positionsのclaimが一部地の文の断定になっていたのを修正",
+          "positionsのspanが空欄だったため、対応する英語の核を追加",
+          "stasisの表現をより標準的な「評価」に調整",
+          "positionsにpremises（依拠するfacts添字）を追加",
+          "position spanが原文に無い→除去「violation of its a…」"
         ]
-      }
-    },
-    {
-      "headline": "「線状降水帯直前予測」“的中率”29％ 開始前の想定下回る",
-      "slug": "線状降水帯直前予測的中率29開始前の想定下回る",
-      "independentSources": 2,
-      "sources": [
-        "NHK 主要ニュース",
-        "気象庁 地震・火山"
-      ],
-      "links": [
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86257"
-        },
-        {
-          "source": "気象庁 地震・火山",
-          "link": "https://www.data.jma.go.jp/developer/xml/data/20261204080038_0_VFVO53_010000.xml"
-        },
-        {
-          "source": "気象庁 地震・火山",
-          "link": "https://www.data.jma.go.jp/developer/xml/data/20261204080042_0_VFVO53_010000.xml"
-        },
-        {
-          "source": "気象庁 地震・火山",
-          "link": "https://www.data.jma.go.jp/developer/xml/data/20261204080045_0_VFVO53_010000.xml"
-        },
-        {
-          "source": "気象庁 地震・火山",
-          "link": "https://www.data.jma.go.jp/developer/xml/data/20261204080030_0_VFVO53_010000.xml"
-        },
-        {
-          "source": "気象庁 地震・火山",
-          "link": "https://www.data.jma.go.jp/developer/xml/data/20261204080034_0_VFVO53_010000.xml"
-        },
-        {
-          "source": "気象庁 地震・火山",
-          "link": "https://www.data.jma.go.jp/developer/xml/data/20261204070439_0_VFVO51_016000.xml"
-        }
-      ],
-      "issue": "線状降水帯直前予測の的中率は想定を下回るか？",
-      "stasis": "評価・予測",
-      "facts": [
-        {
-          "t": "気象庁は、2026年から、3時間以内に発生する可能性が高まった場合に「線状降水帯直前予測」として伝える取り組みを始めた。",
-          "span": "気象庁は、2026年から3時間以内に発生する可能性が高まった場合に「線状降水帯直前予測」として伝える取り組みを始めました",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "線状降水帯直前予測の的中率は29％であり、開始前の想定を下回っている。",
-          "span": "",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "薩摩硫黄島は噴火警戒レベル２（火口周辺規制）である。",
-          "span": "現在、薩摩硫黄島は噴火警戒レベル２（火口周辺規制）です",
-          "src": [
-            {
-              "ty": "press",
-              "l": "気象庁 地震・火山"
-            }
-          ]
-        },
-        {
-          "t": "薩摩硫黄島で噴火が発生した場合、4日21時から24時は火口から東方向、5日09時から12時は火口から北方向に降灰が予想される。",
-          "span": "薩摩硫黄島で噴火が発生した場合には、４日２１時から２４時までは火口から東方向、５日０９時から１２時までは火口から北方向に降灰が予想されます",
-          "src": [
-            {
-              "ty": "press",
-              "l": "気象庁 地震・火山"
-            }
-          ]
-        },
-        {
-          "t": "諏訪之瀬島は噴火警戒レベル２（火口周辺規制）である。",
-          "span": "現在、諏訪之瀬島は噴火警戒レベル２（火口周辺規制）です",
-          "src": [
-            {
-              "ty": "press",
-              "l": "気象庁 地震・火山"
-            }
-          ]
-        },
-        {
-          "t": "諏訪之瀬島で噴火が発生した場合、4日21時から24時は火口から北東方向、5日09時から12時は火口から北方向に降灰が予想される。",
-          "span": "諏訪之瀬島で噴火が発生した場合には、４日２１時から２４時までは火口から北東方向、５日０９時から１２時までは火口から北方向に降灰が予想されます",
-          "src": [
-            {
-              "ty": "press",
-              "l": "気象庁 地震・火山"
-            }
-          ]
-        },
-        {
-          "t": "霧島山（新燃岳）は噴火警戒レベル２（火口周辺規制）である。",
-          "span": "現在、霧島山（新燃岳）は噴火警戒レベル２（火口周辺規制）です",
-          "src": [
-            {
-              "ty": "press",
-              "l": "気象庁 地震・火山"
-            }
-          ]
-        },
-        {
-          "t": "霧島山（新燃岳）で噴火が発生した場合、4日21時から24時は火口から東方向、5日09時から12時は火口から東方向に降灰が予想される。",
-          "span": "霧島山（新燃岳）で噴火が発生した場合には、４日２１時から２４時までは火口から東方向、５日０９時から１２時までは火口から東方向に降灰",
-          "src": [
-            {
-              "ty": "press",
-              "l": "気象庁 地震・火山"
-            }
-          ]
-        },
-        {
-          "t": "阿蘇山は噴火警戒レベル２（火口周辺規制）である。",
-          "span": "現在、阿蘇山は噴火警戒レベル２（火口周辺規制）です",
-          "src": [
-            {
-              "ty": "press",
-              "l": "気象庁 地震・火山"
-            }
-          ]
-        },
-        {
-          "t": "阿蘇山で噴火が発生した場合、4日21時から24時は火口から東方向、5日09時から12時は火口から東方向に降灰が予想される。",
-          "span": "阿蘇山で噴火が発生した場合には、４日２１時から２４時までは火口から東方向、５日０９時から１２時までは火口から東方向に降灰が予想されます",
-          "src": [
-            {
-              "ty": "press",
-              "l": "気象庁 地震・火山"
-            }
-          ]
-        },
-        {
-          "t": "桜島は噴火警戒レベル３（入山規制）である。",
-          "span": "現在、桜島は噴火警戒レベル３（入山規制）です",
-          "src": [
-            {
-              "ty": "press",
-              "l": "気象庁 地震・火山"
-            }
-          ]
-        },
-        {
-          "t": "桜島で噴火が発生した場合、4日21時から24時は火口から東方向、5日09時から12時は火口から東方向に降灰が予想される。",
-          "span": "桜島で噴火が発生した場合には、４日２１時から２４時までは火口から東方向、５日０９時から１２時までは火口から東方向に降灰が予想されます",
-          "src": [
-            {
-              "ty": "press",
-              "l": "気象庁 地震・火山"
-            }
-          ]
-        },
-        {
-          "t": "北海道駒ヶ岳では、引き続き小噴火が発生する可能性がある。",
-          "span": "北海道駒ヶ岳では、引き続き小噴火が発生する可能性があります",
-          "src": [
-            {
-              "ty": "press",
-              "l": "気象庁 地震・火山"
-            }
-          ]
-        },
-        {
-          "t": "北海道駒ヶ岳の火口周辺警報（噴火警戒レベル２、火口周辺規制）が継続している。",
-          "span": "＜火口周辺警報（噴火警戒レベル２、火口周辺規制）が継続＞",
-          "src": [
-            {
-              "ty": "press",
-              "l": "気象庁 地震・火山"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "気象庁は線状降水帯直前予測の取り組みを開始したが、その的中率は開始前の想定を下回っている。複数の火山で噴火警戒レベルが発表されており、降灰の予想が出されている。",
-      "note": "プライバシー配慮のため、個別の災害被害に関する詳細は省略した。",
-      "audit": {
-        "changed": true,
-        "issues": [
-          "facts[1].span を元テキストの表現に近づけました。",
-          "consensus から「評価は割れる。」を削除しました。これは事実ではなく、抽出エンジンの解釈です。",
-          "fact spanが原文に無い→除去「線状降水帯直前予測”“的中率”29％…」"
-        ]
-      }
-    },
-    {
-      "headline": "大阪 藤井寺 長屋から燃え広がる火事 消防“病院搬送者なし”",
-      "slug": "大阪藤井寺長屋から燃え広がる火事消防病院搬送者な",
-      "independentSources": 2,
-      "sources": [
-        "NHK 主要ニュース",
-        "Yahoo!ニュース 主要"
-      ],
-      "links": [
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261204de86419"
-        },
-        {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6605047?source=rss"
-        }
-      ],
-      "issue": "大阪・藤井寺市の長屋火災で、けが人は出ているか？",
-      "stasis": "事実",
-      "facts": [
-        {
-          "t": "4日夕方、大阪・藤井寺市の長屋から火が出た。",
-          "span": "4日夕方、大阪・藤井寺市の長屋から火が出て",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "消防が消火活動を続けている。",
-          "span": "消防が消火活動を続けています",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "火の勢いはおさまりつつある。",
-          "span": "火の勢いはおさまりつつあり",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "長屋の居住者とは全員連絡がとれている。",
-          "span": "長屋の居住者とは全員連絡がとれ",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "病院に搬送された人はいなかった。",
-          "span": "病院に搬送した人もいない",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "火災は住宅密集地で発生した。",
-          "span": "住宅密集地で火災",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Yahoo!ニュース 主要"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "4日夕方、大阪・藤井寺市の長屋から火が出て消防が消火活動を続けており、火の勢いはおさまりつつある。長屋の居住者とは全員連絡がとれ、病院に搬送した人もいない。火災は住宅密集地で発生した。",
-      "note": "プライバシー配慮のため、個別の居住者情報は含んでいない。",
-      "audit": {
-        "changed": false,
-        "issues": []
-      }
-    },
-    {
-      "headline": "労組系団体、議員会館でパーティー　国民・浅野氏が手配、処分検討",
-      "slug": "労組系団体議員会館でパティ国民浅野氏が手配処分検",
-      "independentSources": 2,
-      "sources": [
-        "Yahoo!ニュース 主要",
-        "時事ドットコム"
-      ],
-      "links": [
-        {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6605046?source=rss"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026120404285&g=pol&m=rss"
-        }
-      ],
-      "issue": "国民民主党の浅野哲副代表は処分されるか？",
-      "stasis": "事実",
-      "facts": [
-        {
-          "t": "国民民主党の浅野哲副代表が処分される見込みである。",
-          "span": "国民民主党 浅野哲副代表を処分へ",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Yahoo!ニュース 主要"
-            }
-          ]
-        },
-        {
-          "t": "労組系団体が議員会館でパーティーを開催した。",
-          "span": "労組系団体、議員会館でパーティー",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        },
-        {
-          "t": "国民民主党の浅野哲副代表がそのパーティーを手配した。",
-          "span": "国民・浅野氏が手配",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        },
-        {
-          "t": "国民民主党は浅野副代表の処分を検討している。",
-          "span": "処分検討",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "国民民主党の浅野哲副代表が処分される見込みであり、労組系団体が議員会館でパーティーを開催し、浅野副代表がそれを手配したことが報じられている。国民民主党は浅野副代表の処分を検討している。",
-      "note": "本件は事実関係の報道であり、評価や意見の対立は見られないため、positions は空とする。",
-      "audit": {
-        "changed": false,
-        "issues": []
       }
     }
   ]
