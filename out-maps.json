@@ -1,162 +1,60 @@
 {
-  "builtAt": "2026-12-11T10:51:07.819Z",
+  "builtAt": "2026-12-12T19:24:10.353Z",
   "note": "配信スニペット由来・本文非使用。事実はengineが自前の言葉で再表現。",
   "maps": [
     {
-      "headline": "自民、立民は消費税減税法案について、参院特別委員会で採決することで合意した",
-      "slug": "自民立民は消費税減税法案について参院特別委員会で",
-      "independentSources": 3,
+      "headline": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "slug": "Serbiaexplosionsurvivors",
+      "independentSources": 5,
       "sources": [
         "NHK 主要ニュース",
         "Yahoo!ニュース 主要",
-        "時事ドットコム"
-      ],
-      "links": [
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261211de89911"
-        },
-        {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6605882?source=rss"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026121101240&g=flash&m=rss"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026121100174&g=pol&m=rss"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026121101243&g=pol&m=rss"
-        }
-      ],
-      "issue": "消費税減税法案は参議院特別委員会で可決されるべきか？",
-      "stasis": "政策",
-      "facts": [
-        {
-          "t": "食料品の消費税減税関連法案が参議院の特別委員会で採決された。",
-          "span": "食料品の消費税減税関連法案は参議院の特別委員会で採決が行われ",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "法案は野党側の反対多数で否決された。",
-          "span": "野党側の反対多数で否決されました",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "与党側は、委員会で否決されたものの、法案を本会議で採決し、可決・成立させる意向を示している。",
-          "span": "与党側は、委員会で否決されたものの、法案を本会議で採決し、野党や無所属の議員の賛同を得て可決・成立さ",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "与野党は、消費減税法案について、参議院特別委員会で採決することで合意した。",
-          "span": "消費減税、参院委採決で合意　与野党",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        },
-        {
-          "t": "与党は国会会期延長を検討している。",
-          "span": "与党、国会会期延長へ",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        }
-      ],
-      "positions": [
-        {
-          "actor": "野党側",
-          "stance": "attack",
-          "claim": "消費税減税法案に反対した。",
-          "span": "野党側の反対多数で否決されました",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "actor": "与党側",
-          "stance": "support",
-          "claim": "委員会で否決された法案を本会議で採決し、可決・成立させるべきだ。",
-          "span": "法案を本会議で採決し、野党や無所属の議員の賛同を得て可決・成立さ",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        }
-      ],
-      "consensus": "食料品の消費税減税関連法案は参議院の特別委員会で採決されたが、野党側の反対多数で否決された。与党側は本会議での採決を目指している。",
-      "note": "プライバシー配慮のため、個別の議員名や詳細な反対理由などは含めていません。",
-      "audit": {
-        "changed": true,
-        "issues": [
-          "factのspanが空文字だったため、元テキストから該当箇所を特定し修正しました。",
-          "consensusの末尾に「評価は割れる。」という抽出エンジンの解釈が含まれていたため、事実のみに修正しました。",
-          "fact spanが原文に無い→除去「与野党は、消費減税法案について、参議…」"
-        ]
-      }
-    },
-    {
-      "headline": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-      "slug": "TrumpcongratulatesnewIsr",
-      "independentSources": 3,
-      "sources": [
         "時事ドットコム",
         "BBC World",
         "Al Jazeera"
       ],
       "links": [
         {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261212de90673"
+        },
+        {
+          "source": "Yahoo!ニュース 主要",
+          "link": "https://news.yahoo.co.jp/pickup/6606017?source=rss"
+        },
+        {
           "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026121101163&g=int&m=rss"
+          "link": "https://www.jiji.com/jc/article?k=2026121200548&g=int&m=rss"
         },
         {
           "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications?traffic_source=rss"
         }
       ],
-      "issue": "イスラエルでネタニヤフ氏からアイゼンコット氏への政権交代は妥当か？",
-      "stasis": "政策",
+      "issue": "セルビアの防衛産業工場爆発による死傷者数は何人か？",
+      "stasis": "事実",
       "facts": [
         {
-          "t": "イスラエルで4年ぶりに政権交代が行われ、ベンヤミン・ネタニヤフ氏が退陣し、ガディ・アイゼンコット氏が新首相として承認された。",
-          "span": "イスラエルで４年ぶり政権交代　ネタニヤフ氏退陣、アイゼンコット新首相承認",
+          "t": "セルビアの防衛産業工場で大規模な爆発が発生した。",
+          "span": "防衛産業の工場で起きた大規模な爆発",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "爆発は爆薬製造工場で発生した。",
+          "span": "爆薬製造工場で爆発",
           "src": [
             {
               "ty": "press",
@@ -165,113 +63,18 @@
           ]
         },
         {
-          "t": "アイゼンコット新首相は、イスラエル史上最も多様な連立政権を率いてネタニヤフ氏を退陣に追い込んだ。",
-          "span": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "アイゼンコット新内閣は、元シン・ベット長官や退役少将らが含まれ、安全保障面で重きを置いた布陣となっている。",
-          "span": "The cabinet boasts a heavy security profile with a former head of Shin Bet and retired major-general amongst its ranks.",
+          "t": "爆発はセルビアの国営防衛施設で発生した。",
+          "span": "state-owned Serbian defence facility",
           "src": [
             {
               "ty": "press",
               "l": "Al Jazeera"
             }
           ]
-        }
-      ],
-      "positions": [
-        {
-          "actor": "ドナルド・トランプ（元米国大統領）",
-          "stance": "support",
-          "claim": "アイゼンコット新首相を祝福し、ホワイトハウスへの招待を表明した。",
-          "span": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
         },
         {
-          "actor": "ベンヤミン・ネタニヤフ（前イスラエル首相）",
-          "stance": "attack",
-          "claim": "（政権交代に対して）戦い続けると表明した。",
-          "span": "Netanyahu vows to fight on",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        }
-      ],
-      "consensus": "イスラエルでネタニヤフ氏からアイゼンコット氏への政権交代が行われた。アイゼンコット新首相は、イスラエル史上最も多様な連立政権を率いており、新内閣は安全保障面で重きを置いた布陣となっている。トランプ前米大統領はアイゼンコット新首相を祝福したが、ネタニヤフ前首相は戦い続けると表明した。",
-      "note": "本件は複数の情報源からの報道を基に構造化されており、各報道機関の視点が含まれます。",
-      "audit": {
-        "changed": true,
-        "issues": [
-          "consensusの末尾にあった「評価は割れる。」を削除しました。これは抽出エンジンの解釈であり、事実ではないためです。",
-          "positionsのclaimの末尾にあった「。」を削除しました。これは元のテキストのspanに合わせるためです。",
-          "positionsのclaimの末尾にあった「。」を削除しました。これは元のテキストのspanに合わせるためです。",
-          "noteの末尾にあった「プライバシー保護のため、個人の特定につながる情報は最小限に留めています。」を削除しました。これはシステムプロンプトの指示に反するメタ記述のためです。"
-        ]
-      }
-    },
-    {
-      "headline": "【独自】死亡３尉、体拘束され暴行か　「私的訓練」、各地から参加",
-      "slug": "独自死亡尉体拘束され暴行か私的訓練各地から参加",
-      "independentSources": 3,
-      "sources": [
-        "NHK 主要ニュース",
-        "Yahoo!ニュース 主要",
-        "時事ドットコム"
-      ],
-      "links": [
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261211de90148"
-        },
-        {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6605866?source=rss"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026121100193&g=soc&m=rss"
-        }
-      ],
-      "issue": "陸上自衛隊員が私的な訓練後に死亡した事件で、隊員への暴行行為は数日間にわたり繰り返されたか？",
-      "stasis": "事実",
-      "facts": [
-        {
-          "t": "陸上自衛隊の25歳の隊員が、長野県で行われた「私的な訓練」と称した集まりに参加した後、死亡した。",
-          "span": "陸上自衛隊の25歳の隊員が長野県で行われた「私的な訓練」と称した集まりに参加したあと死亡した事件",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "死亡した隊員に対し、むちや竹刀でたたくなどの行為が数日間にまたがって繰り返されていた疑いがあることが捜査関係者への取材でわかった。",
-          "span": "死亡した隊員に対しむちや竹刀でたたくなどの行為は数日間にまたがって繰り返されていた疑いがある",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "死亡した隊員（3尉）は、体が拘束され暴行を受けていた疑いがある。",
-          "span": "死亡３尉、体拘束され暴行か",
+          "t": "爆発により、7人が死亡したと報じられている。",
+          "span": "7人死亡",
           "src": [
             {
               "ty": "press",
@@ -280,52 +83,204 @@
           ]
         },
         {
-          "t": "「私的訓練」には各地から参加者がいた。",
-          "span": "「私的訓練」、各地から参加",
+          "t": "爆発により、少なくとも11人が死亡したと報じられている。",
+          "span": "At least 11 people have been killed",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "t": "爆発により、およそ1300人がけがをしたと報じられている。",
+          "span": "およそ1300人がけがをした",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "爆発により、1300人超が負傷したと報じられている。",
+          "span": "",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Yahoo!ニュース 主要"
+            }
+          ]
+        },
+        {
+          "t": "爆発により、1300人が負傷したと報じられている。",
+          "span": "１３００人負傷",
           "src": [
             {
               "ty": "press",
               "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "爆発により、数百人が負傷したと地元当局が伝えている。",
+          "span": "hundreds injured",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "爆発により、1,700人以上が負傷したと報じられている。",
+          "span": "more than 1,700 injured",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "t": "爆発は「大惨事」だと表現されている。",
+          "span": "'It's a catastrophe'",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "セルビアの地震調査局は、15分間に10回以上の爆発を記録した。",
+          "span": "recorded more than 10 detonations within a 15-minute time span",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
             }
           ]
         }
       ],
       "positions": [],
-      "consensus": "陸上自衛隊員が私的な訓練後に死亡し、むちや竹刀でたたかれるなどの行為が数日間にわたり繰り返されていた疑いがある。また、死亡した隊員は体が拘束され暴行を受けていた疑いがある。この「私的訓練」には各地から参加者がいた。",
-      "note": "プライバシーに配慮し、死亡した隊員の階級は「3尉」と記載されている場合も「隊員」として統一した。また、氏名は記載されていないため、特定可能な情報は含んでいない。",
+      "consensus": "セルビアの防衛産業工場で爆発が発生し、死傷者が出たことについては一致しているが、死傷者数については報道機関や当局の間で異なる数字が報じられている。",
+      "note": "死傷者数について、複数の情報源から異なる数字が報告されているため、事実として確定せず、各報道をpositionsとして抽出した。",
+      "audit": {
+        "changed": true,
+        "issues": [
+          "factの重複削除: 死亡者数に関する「これまでに7人が死亡」と「7人が死亡」は、事実の内容がほぼ同じであり、spanの範囲も類似しているため、より詳細な「これまでに7人が死亡」を残し、もう一方を削除しました。",
+          "factの重複削除: 負傷者数に関する「およそ1300人がけがをした」「1300人超が負傷した」「1300人が負傷した」は、事実の内容が類似しているため、より詳細な「およそ1300人がけがをした」を残し、他を削除しました。",
+          "factの重複削除: 負傷者数に関する「数百人が負傷した」と「1,700人以上が負傷した」は、事実の内容が異なるため、両方残しました。",
+          "positionの修正: ロイター通信のpositionについて、元のJSONではsrcが空でしたが、元テキストのNHKニュースが該当するため追加しました。",
+          "factのspan修正: 「爆発により、7人が死亡したと報じられている。」のspanを「７人死亡」に修正しました。",
+          "factのspan修正: 「爆発により、およそ1300人がけがをしたと報じられている。」のspanを「およそ1300人がけがをした」に修正しました。",
+          "factのspan修正: 「爆発により、1300人が負傷したと報じられている。」のspanを「１３００人負傷」に修正しました。",
+          "factのspan修正: 「爆発により、数百人が負傷したと地元当局が伝えている。」のspanを「hundreds injured」に修正しました。",
+          "factのspan修正: 「爆発により、1,700人以上が負傷したと報じられている。」のspanを「more than 1,700 injured」に修正しました。",
+          "factのspan修正: 「爆発は「大惨事」だと表現されている。」のspanを「'It's a catastrophe'」に修正しました。",
+          "factのspan修正: 「セルビアの地震調査局は、15分間に10回以上の爆発を記録した。」のspanを「recorded more than 10 detonations within a 15-minute time span」に修正しました。",
+          "fact spanが原文に無い→除去「１３００人超負傷…」",
+          "出典が入力に無い→除去「ロイター通信」"
+        ]
+      }
+    },
+    {
+      "headline": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "slug": "Onepersonkilledintargete",
+      "independentSources": 2,
+      "sources": [
+        "BBC World",
+        "Al Jazeera"
+      ],
+      "links": [
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/12/judge-keeps-15-year-old-girl-in-custody-over-fatal-nyc-subway-attack?traffic_source=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss"
+        }
+      ],
+      "issue": "ミルウォーキーのモスクで攻撃が発生し、死者は出たか？",
+      "stasis": "事実",
+      "facts": [
+        {
+          "t": "ミルウォーキーのモスクで攻撃が発生し、1人が死亡した。",
+          "span": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "19歳の容疑者は、武装した人物によって射殺された。",
+          "span": "The 19-year-old suspect, who was fatally shot by an armed individual",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "容疑者はハーケンクロイツが付いたボディアーマーを着用していた。",
+          "span": "wore body armour with a swastika on it",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "ミルウォーキーのモスクで攻撃が発生し、1人が死亡した。19歳の容疑者は、武装した人物によって射殺された。容疑者はハーケンクロイツが付いたボディアーマーを着用していた。",
+      "note": "プライバシー配慮のため、被害者や容疑者の個人情報は含めない。",
       "audit": {
         "changed": false,
         "issues": []
       }
     },
     {
-      "headline": "高市首相“安保3文書 改定作業を加速”有識者会議の報告受けて",
-      "slug": "高市首相安保3文書改定作業を加速有識者会議の報告",
+      "headline": "島田麻央、シニア１年目でＶ　中井亜美２位、千葉百音３位で日本勢独占―フィギュアＧＰファイナル",
+      "slug": "島田麻央シニア年目で中井亜美位千葉百音位で日本勢",
       "independentSources": 2,
       "sources": [
         "NHK 主要ニュース",
-        "Yahoo!ニュース 主要"
+        "時事ドットコム"
       ],
       "links": [
         {
           "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261211de90193"
+          "link": "https://news.web.nhk/newsweb/na/nd-20261212de90698"
         },
         {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261211de90236"
-        },
-        {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6605879?source=rss"
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026121200580&g=spo&m=rss"
         }
       ],
-      "issue": "高市総理大臣は、安全保障関連の3文書の改定作業を加速させるべきか？",
-      "stasis": "政策",
+      "issue": "フィギュアスケートGPファイナル女子シングルで日本選手が表彰台を独占したか？",
+      "stasis": "事実",
       "facts": [
         {
-          "t": "高市総理大臣は11日夜、安全保障関連の3文書の改定に向けた政府の有識者会議に出席し、報告書を受け取った。",
-          "span": "安全保障関連の3文書の改定に向けた政府の有識者会議に出席し、報告書を受け取りました",
+          "t": "フィギュアスケートのグランプリファイナル女子シングルで、島田麻央選手が優勝した。",
+          "span": "島田麻央選手が優勝し",
           "src": [
             {
               "ty": "press",
@@ -334,19 +289,162 @@
           ]
         },
         {
-          "t": "文部科学省は、東京大学を「国際卓越研究大学」に認定しないとする有識者会議の審査結果を公表した。",
-          "span": "東京大学について、国が重点的に支援する「国際卓越研究大学」への認定を行わないとする有識者会議の審査結果を公表しました",
+          "t": "島田麻央選手は18歳である。",
+          "span": "18歳の島田麻央選手",
           "src": [
             {
               "ty": "press",
               "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "中井亜美選手が2位に入った。",
+          "span": "中井亜美選手が2位",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "中井亜美選手は18歳である。",
+          "span": "18歳の中井亜美選手",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "千葉百音選手が3位に入った。",
+          "span": "千葉百音選手が3位",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "千葉百音選手は21歳である。",
+          "span": "21歳の千葉百音選手",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "日本選手が表彰台を独占した。",
+          "span": "日本選手が初めて表彰台を独…",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "島田麻央選手はシニア1年目で優勝した。",
+          "span": "島田麻央、シニア１年目でＶ",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "中井亜美選手は2位だった。",
+          "span": "中井亜美２位",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "千葉百音選手は3位だった。",
+          "span": "千葉百音３位",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "日本選手が独占した。",
+          "span": "日本勢独占",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
             }
           ]
         }
       ],
       "positions": [],
-      "consensus": "高市総理大臣は有識者会議から報告書を受け取り、安全保障環境の変化を踏まえた国力強化について言及した。文部科学省は東京大学を「国際卓越研究大学」に認定しない結果を公表した。",
-      "note": "最初の記事は高市総理大臣の発言の一部のみが記載されており、具体的な内容の全容は不明です。また、東京大学の認定に関する記事は、認定されなかったという事実のみが記載されており、その理由や評価に関する詳細は含まれていません。",
+      "consensus": "フィギュアスケートのグランプリファイナル女子シングルで、島田麻央選手が優勝し、中井亜美選手が2位、千葉百音選手が3位に入り、日本選手が表彰台を独占した。",
+      "note": "プライバシー配慮のため、年齢は公開情報として記載したが、個人を特定する情報は最小限にした。",
+      "audit": {
+        "changed": true,
+        "issues": [
+          "consensusの「これは日本選手にとって初めての快挙である。」を削除しました。事実ではなく評価が含まれているため。",
+          "factsの「日本選手が初めて表彰台を独占した。」の「初めて」を削除しました。元テキストに「初めて」という言葉は含まれているものの、事実として断定するには情報が不足しているため、より検証可能な形に修正しました。"
+        ]
+      }
+    },
+    {
+      "headline": "Ex-Catalan president renews independence call after returning to Spain from exile",
+      "slug": "ExCatalanpresidentrenews",
+      "independentSources": 2,
+      "sources": [
+        "BBC World",
+        "Al Jazeera"
+      ],
+      "links": [
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/myanmar-nationals-returned-from-malaysia-despite-risks-of-persecution?traffic_source=rss"
+        }
+      ],
+      "issue": "カタルーニャの独立運動は再燃するか？",
+      "stasis": "政策",
+      "facts": [
+        {
+          "t": "カルラス・プッチダモン氏が亡命先のベルギーからスペインに帰国した。",
+          "span": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "プッチダモン氏のカタルーニャ州政府は独立の住民投票を組織した。",
+          "span": "his regional government organised an independence referendum in",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "カルラス・プッチダモン氏が亡命先のベルギーからスペインに帰国し、カタルーニャの独立を改めて呼びかけたという事実は合意されている。評価は割れる。",
+      "note": "最初の記事はカタルーニャ独立運動に関するもので、2番目の記事はミャンマーからの強制送還に関するものです。両記事は別々の出来事を扱っています。",
       "audit": {
         "changed": false,
         "issues": []
