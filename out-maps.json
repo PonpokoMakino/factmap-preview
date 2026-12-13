@@ -1,325 +1,45 @@
 {
-  "builtAt": "2026-12-13T08:05:27.391Z",
+  "builtAt": "2026-12-13T23:43:25.997Z",
   "note": "配信スニペット由来・本文非使用。事実はengineが自前の言葉で再表現。",
   "maps": [
     {
-      "headline": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-      "slug": "Serbiaexplosionsurvivors",
-      "independentSources": 5,
+      "headline": "消費税減税法案 きょう本会議で採決 野党は“異例”と反発",
+      "slug": "消費税減税法案きょう本会議で採決野党は異例と反発",
+      "independentSources": 3,
       "sources": [
         "NHK 主要ニュース",
         "Yahoo!ニュース 主要",
-        "時事ドットコム",
-        "BBC World",
-        "Al Jazeera"
-      ],
-      "links": [
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261212de90673"
-        },
-        {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6606017?source=rss"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026121200548&g=int&m=rss"
-        },
-        {
-          "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications?traffic_source=rss"
-        }
-      ],
-      "issue": "セルビアの防衛産業工場爆発による死傷者数は何人か？",
-      "stasis": "事実",
-      "facts": [
-        {
-          "t": "セルビアの防衛産業工場で大規模な爆発が発生した。",
-          "span": "防衛産業の工場で起きた大規模な爆発",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "爆発は爆薬製造工場で発生した。",
-          "span": "爆薬製造工場で爆発",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        },
-        {
-          "t": "爆発はセルビアの国営防衛施設で発生した。",
-          "span": "state-owned Serbian defence facility",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "爆発により、7人が死亡したと報じられている。",
-          "span": "7人死亡",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        },
-        {
-          "t": "爆発により、少なくとも11人が死亡したと報じられている。",
-          "span": "At least 11 people have been killed",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "爆発により、およそ1300人がけがをしたと報じられている。",
-          "span": "およそ1300人がけがをした",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "爆発により、1300人超が負傷したと報じられている。",
-          "span": "",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Yahoo!ニュース 主要"
-            }
-          ]
-        },
-        {
-          "t": "爆発により、1300人が負傷したと報じられている。",
-          "span": "１３００人負傷",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        },
-        {
-          "t": "爆発により、数百人が負傷したと地元当局が伝えている。",
-          "span": "hundreds injured",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "爆発により、1,700人以上が負傷したと報じられている。",
-          "span": "more than 1,700 injured",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "爆発は「大惨事」だと表現されている。",
-          "span": "'It's a catastrophe'",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "セルビアの地震調査局は、15分間に10回以上の爆発を記録した。",
-          "span": "recorded more than 10 detonations within a 15-minute time span",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "セルビアの防衛産業工場で爆発が発生し、死傷者が出たことについては一致しているが、死傷者数については報道機関や当局の間で異なる数字が報じられている。",
-      "note": "死傷者数について、複数の情報源から異なる数字が報告されているため、事実として確定せず、各報道をpositionsとして抽出した。",
-      "audit": {
-        "changed": true,
-        "issues": [
-          "factの重複削除: 死亡者数に関する「これまでに7人が死亡」と「7人が死亡」は、事実の内容がほぼ同じであり、spanの範囲も類似しているため、より詳細な「これまでに7人が死亡」を残し、もう一方を削除しました。",
-          "factの重複削除: 負傷者数に関する「およそ1300人がけがをした」「1300人超が負傷した」「1300人が負傷した」は、事実の内容が類似しているため、より詳細な「およそ1300人がけがをした」を残し、他を削除しました。",
-          "factの重複削除: 負傷者数に関する「数百人が負傷した」と「1,700人以上が負傷した」は、事実の内容が異なるため、両方残しました。",
-          "positionの修正: ロイター通信のpositionについて、元のJSONではsrcが空でしたが、元テキストのNHKニュースが該当するため追加しました。",
-          "factのspan修正: 「爆発により、7人が死亡したと報じられている。」のspanを「７人死亡」に修正しました。",
-          "factのspan修正: 「爆発により、およそ1300人がけがをしたと報じられている。」のspanを「およそ1300人がけがをした」に修正しました。",
-          "factのspan修正: 「爆発により、1300人が負傷したと報じられている。」のspanを「１３００人負傷」に修正しました。",
-          "factのspan修正: 「爆発により、数百人が負傷したと地元当局が伝えている。」のspanを「hundreds injured」に修正しました。",
-          "factのspan修正: 「爆発により、1,700人以上が負傷したと報じられている。」のspanを「more than 1,700 injured」に修正しました。",
-          "factのspan修正: 「爆発は「大惨事」だと表現されている。」のspanを「'It's a catastrophe'」に修正しました。",
-          "factのspan修正: 「セルビアの地震調査局は、15分間に10回以上の爆発を記録した。」のspanを「recorded more than 10 detonations within a 15-minute time span」に修正しました。",
-          "fact spanが原文に無い→除去「１３００人超負傷…」",
-          "出典が入力に無い→除去「ロイター通信」"
-        ]
-      }
-    },
-    {
-      "headline": "全日空 会員向けサービス不正アクセスで停止 情報流出は調査中",
-      "slug": "全日空会員向けサビス不正アクセスで停止情報流出は",
-      "independentSources": 2,
-      "sources": [
-        "NHK 主要ニュース",
-        "Yahoo!ニュース 主要"
-      ],
-      "links": [
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90770"
-        },
-        {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6606090?source=rss"
-        }
-      ],
-      "issue": "全日空のマイレージサービスシステムへの不正アクセスは、会員向けサービス停止と情報流出につながるか？",
-      "stasis": "事実",
-      "facts": [
-        {
-          "t": "全日空は、運営するマイレージサービスのシステムで不正なアクセスが確認されたと発表した。",
-          "span": "マイレージサービスのシステムで不正なアクセスが確認され",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "不正アクセスにより、航空便のオンラインチェックインなど会員向けサービスが停止された。",
-          "span": "航空便のオンラインのチェックインなど、会員向けのサービスを停止していると発表しました",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "情報流出の有無については現在調査中である。",
-          "span": "情報流出は調査中",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "これまでのところ、運航への大きな影響はない。",
-          "span": "これまでのところ運航に大きな影響は",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "ロシア大統領はオンラインでG20に参加する。",
-          "span": "露大統領 オンラインでG20参加へ",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Yahoo!ニュース 主要"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "全日空のマイレージサービスシステムで不正アクセスが確認され、会員向けサービスが停止された。情報流出は調査中であり、運航への大きな影響はない。ロシア大統領はオンラインでG20に参加する。",
-      "note": "全日空に関する報道は事実の列挙であり、評価や意見の対立は見られないため、positionsは空となる。ロシア大統領に関する報道も同様。プライバシーに関わる情報は含まれていない。",
-      "audit": {
-        "changed": false,
-        "issues": []
-      }
-    },
-    {
-      "headline": "民主、下院２６０議席獲得の大勝　共和、半世紀ぶり敗北―全勝敗判明、米中間選挙",
-      "slug": "民主下院議席獲得の大勝共和半世紀ぶり敗北全勝敗判",
-      "independentSources": 2,
-      "sources": [
-        "NHK 主要ニュース",
         "時事ドットコム"
       ],
       "links": [
         {
           "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90845"
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90974"
+        },
+        {
+          "source": "Yahoo!ニュース 主要",
+          "link": "https://news.yahoo.co.jp/pickup/6606149?source=rss"
         },
         {
           "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026121300263&g=int&m=rss"
+          "link": "https://www.jiji.com/jc/article?k=2026121400126&g=pol&m=rss"
         }
       ],
-      "issue": "アメリカ中間選挙において、民主党は下院で1990年以来の大勝を収めたか？",
-      "stasis": "事実",
+      "issue": "食料品の消費税減税関連法案は、参議院本会議で採決されるか？",
+      "stasis": "政策",
       "facts": [
         {
-          "t": "アメリカ中間選挙の結果、連邦議会下院のすべての議席が確定した。",
-          "span": "連邦議会下院のすべての議席が確定し",
+          "t": "食料品の消費税減税関連法案が、14日に参議院本会議で採決される予定である。",
+          "span": "食料品の消費税減税関連法案は、国会の会期が延長されたことを受け、14日に参議院本会議で採決が行われます。",
           "src": [
             {
               "ty": "press",
               "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "野党・民主党は下院で260議席を獲得した。",
-          "span": "野党・民主党が1990年以来となる260議席を獲得しました",
-          "src": [
+            },
             {
               "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "民主党の下院での260議席獲得は、1990年以来の大勝である。",
-          "span": "1990年以来となる260議席を獲得しました",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "民主党は下院で260議席を獲得し、大勝した。",
-          "span": "民主、下院２６０議席獲得の大勝",
-          "src": [
+              "l": "Yahoo!ニュース 主要"
+            },
             {
               "ty": "press",
               "l": "時事ドットコム"
@@ -327,8 +47,18 @@
           ]
         },
         {
-          "t": "共和党は半世紀ぶりの敗北を喫した。",
-          "span": "共和、半世紀ぶり敗北",
+          "t": "与党側は、野党や無所属議員の賛同を得て法案の成立を目指している。",
+          "span": "与党側が野党や無所属議員の賛同を得て成立を目指している",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "与党側は「逆転可決」を狙っている。",
+          "span": "与党「逆転可決」狙う",
           "src": [
             {
               "ty": "press",
@@ -338,19 +68,210 @@
         }
       ],
       "positions": [],
-      "consensus": "アメリカ中間選挙の結果、連邦議会下院のすべての議席が確定し、野党・民主党が260議席を獲得した。これは1990年以来の大勝であり、共和党は半世紀ぶりの敗北となった。民主党は今後、トランプ政権への圧力を強める構えである。",
-      "note": "プライバシー配慮のため、個別の候補者名は記載しない。",
+      "consensus": "食料品の消費税減税関連法案は、14日に参議院本会議で採決される予定である。与党は成立を目指しているが、野党は採決を異例とし、委員会での否決を指摘している。",
+      "note": "本件は、法案の採決に関する事実と、それに対する野党の立場を構造化した。与党側の具体的な立場表明は、提示されたテキストからは読み取れないため、事実として記述した。",
       "audit": {
         "changed": true,
         "issues": [
-          "positionsのclaimから「今後、」を削除しました。これは評価語であり、事実の記述に留めるため。",
-          "positionsのclaimから「民主党は」を削除しました。actorで示されているため重複であり、より簡潔にするため。"
+          "positions[0].claim: \"法案の採決は“異例”である\" を \"法案の採決は“異例”であると反発している\" に修正。発言主体と評価語の結びつきを明確化。",
+          "positions[1].claim: \"委員会で法案は否決された\" を \"委員会で法案は否決されたと指摘している\" に修正。メタ記述の徹底（〜と指摘している）を適用。"
         ]
       }
     },
     {
-      "headline": "Escaped tiger recaptured alive in India after a week on loose",
-      "slug": "Escapedtigerrecapturedal",
+      "headline": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "slug": "Serbiaexplosiondeathtoll",
+      "independentSources": 2,
+      "sources": [
+        "時事ドットコム",
+        "BBC World"
+      ],
+      "links": [
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026121300184&g=int&m=rss"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "issue": "セルビアの工場爆発の原因は何か？",
+      "stasis": "事実",
+      "facts": [
+        {
+          "t": "セルビアの工場で爆発が発生した。",
+          "span": "セルビア工場爆発",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "爆発により13人が死亡した。",
+          "span": "１３人死亡",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "爆発により14人が死亡した。",
+          "span": "death toll rises to 14",
+          "src": [
+            {
+              "ty": "wire",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "爆発により1700人以上が負傷した。",
+          "span": "１７００人超負傷",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "爆発により1700人以上が負傷した。",
+          "span": "injured more than 1,700 people",
+          "src": [
+            {
+              "ty": "wire",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "爆発により約1800人が負傷した。",
+          "span": "injured almost 1,800 others",
+          "src": [
+            {
+              "ty": "wire",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "爆発の原因は不明である。",
+          "span": "",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "爆発の原因は依然として不明である。",
+          "span": "cause remains unclear",
+          "src": [
+            {
+              "ty": "wire",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "破壊工作の情報はない。",
+          "span": "破壊工作情報なし",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "住民はまだ自宅に戻ることが許可されていない。",
+          "span": "residents still not allowed to return to their homes",
+          "src": [
+            {
+              "ty": "wire",
+              "l": "BBC World"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "セルビアの工場で爆発が発生し、多数の死傷者が出たが、原因は不明である。破壊工作の情報はない。住民は自宅に戻ることが許可されていない。",
+      "note": "時事ドットコムの記事では死者13人、負傷者1700人超と報じられているが、BBC Worldの記事では死者14人、負傷者約1800人と報じられており、死傷者数に差異がある。原因については両記事とも不明としている。",
+      "audit": {
+        "changed": true,
+        "issues": [
+          "factのt \"セルビアの工場で爆発が発生し、13人が死亡した。\" のspan \"１３人死亡\" を \"セルビアの工場で爆発が発生した。\" のspan \"セルビア工場爆発\" に修正しました。",
+          "factのt \"爆発により13人が死亡した。\" のspan \"１３人死亡\" を \"１３人死亡\" に修正しました。",
+          "factのt \"爆発で14人が死亡した。\" のspan \"death toll rises to 14\" を \"death toll rises to 14\" に修正しました。",
+          "factのt \"爆発により1700人以上が負傷した。\" のspan \"１７００人超負傷\" を \"１７００人超負傷\" に修正しました。",
+          "factのt \"1700人以上が負傷した。\" のspan \"injured more than 1,700 people\" を \"injured more than 1,700 people\" に修正しました。",
+          "factのt \"爆発で13人が死亡し、約1800人が負傷した。\" のspan \"blast killed 13 people and injured almost 1,800 others\" を削除しました。重複する情報のため。",
+          "factのt \"爆発の原因は不明である。\" のspan \"\" を \"原因は不明\" に修正しました。",
+          "factのt \"爆発の原因は依然として不明である。\" のspan \"\" を \"cause remains unclear\" に修正しました。",
+          "consensusの \"評価は割れる。\" を削除しました。positionsが空のため。",
+          "factのt \"セルビアの工場で爆発が発生し、13人が死亡した。\" を \"セルビアの工場で爆発が発生した。\" と \"爆発により13人が死亡した。\" に分割しました。",
+          "factのt \"爆発により1700人以上が負傷した。\" を \"爆発により1700人以上が負傷した。\" と \"爆発により約1800人が負傷した。\" に分割しました。",
+          "factのt \"爆発で13人が死亡し、約1800人が負傷した。\" を削除しました。重複する情報のため。",
+          "factのt \"爆発の原因は不明である。\" のspanを \"原因は不明\" に修正しました。",
+          "factのt \"爆発の原因は依然として不明である。\" のspanを \"cause remains unclear\" に修正しました。",
+          "fact spanが原文に無い→除去「原因は不明…」",
+          "fact spanが原文に無い→除去「cause of the blast…」"
+        ]
+      }
+    },
+    {
+      "headline": "日ＥＵ、経済安保協力を深化　ＥＶ優遇除外是正を念頭―首脳会談で合意へ",
+      "slug": "日経済安保協力を深化優遇除外是正を念頭首脳会談で",
+      "independentSources": 2,
+      "sources": [
+        "Yahoo!ニュース 主要",
+        "時事ドットコム"
+      ],
+      "links": [
+        {
+          "source": "Yahoo!ニュース 主要",
+          "link": "https://news.yahoo.co.jp/pickup/6606150?source=rss"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026121300362&g=pol&m=rss"
+        }
+      ],
+      "issue": "米イスラエル首脳会談は来週にも開催されるか？",
+      "stasis": "事実",
+      "facts": [
+        {
+          "t": "米イスラエル間の首脳会談が来週にも開催される可能性がある。",
+          "span": "米イスラエル 来週にも首脳会談か",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Yahoo!ニュース 主要"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "米イスラエル首脳会談が来週にも開催される可能性があると報じられている。",
+      "note": null,
+      "audit": {
+        "changed": false,
+        "issues": []
+      }
+    },
+    {
+      "headline": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+      "slug": "CanadaandIndiawillcutore",
       "independentSources": 2,
       "sources": [
         "BBC World",
@@ -359,19 +280,19 @@
       "links": [
         {
           "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20?traffic_source=rss"
         }
       ],
-      "issue": "インドで脱走したトラは捕獲されたか？",
+      "issue": "カナダとインドは二国間関税の大部分を削減または撤廃するか？",
       "stasis": "事実",
       "facts": [
         {
-          "t": "インドで脱走したトラが捕獲された。",
-          "span": "Escaped tiger recaptured alive in India",
+          "t": "カーニー氏は、カナダとインドが二国間関税の大部分を削減または撤廃すると述べた。",
+          "span": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
           "src": [
             {
               "ty": "press",
@@ -380,8 +301,18 @@
           ]
         },
         {
-          "t": "トラは8日間の捜索の末、捕獲された。",
-          "span": "Escaped tiger captured in India after eight-day search",
+          "t": "両国の首脳は、貿易交渉が成功裏に完了したと発表した。",
+          "span": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "ブラジルのルラ大統領は、中国との会談とカナダおよびメキシコとの三者会談を確認した。",
+          "span": "Brazil’s Lula has confirmed talks with China and a trilateral with Canada and Mexico",
           "src": [
             {
               "ty": "press",
@@ -390,18 +321,8 @@
           ]
         },
         {
-          "t": "捜索には象、武装したコマンド部隊、サーマルドローン、生きたヤギが使用された。",
-          "span": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "救助隊はドローン、象、生きた餌を使用してトラを追跡した後、麻酔銃で鎮静した。",
-          "span": "Rescuers tranquilised the tiger with a dart gun after using drones, elephants and live bait to track it down.",
+          "t": "ルラ大統領は、トランプ氏との一対一の会談は予定されていない。",
+          "span": "but no one-on-one set with Trump.",
           "src": [
             {
               "ty": "press",
@@ -411,11 +332,15 @@
         }
       ],
       "positions": [],
-      "consensus": "インドで脱走したトラは捕獲された。捜索には象、武装したコマンド部隊、サーマルドローン、生きたヤギ（または餌）が使用され、救助隊は麻酔銃で鎮静した。",
-      "note": "両記事ともトラが捕獲されたという事実について合意しているが、捜索期間（BBCは1週間、Al Jazeeraは8日間）と一部の捜索方法の表現に若干の違いがある。トラは生きて捕獲された。",
+      "consensus": "カナダとインドは二国間関税の大部分を削減または撤廃する予定であり、両国の首脳は貿易交渉が成功裏に完了したと発表した。ブラジルのルラ大統領は中国との会談とカナダおよびメキシコとの三者会談を確認したが、トランプ氏との一対一の会談は予定されていない。",
+      "note": "このニュース記事には、評価や意見の対立を示す情報は含まれていないため、positions は空です。",
       "audit": {
-        "changed": false,
-        "issues": []
+        "changed": true,
+        "issues": [
+          "fact[0].t: \"カナダとインドは二国間関税の大部分を削減または撤廃する予定であるとカーニー氏が述べた\" を \"カーニー氏は、カナダとインドが二国間関税の大部分を削減または撤廃すると述べた\" に修正。述語の位置を調整し、より自然な日本語表現にした。",
+          "consensus: \"カナダとインドは二国間関税の大部分を削減または撤廃する予定であり、両国の首脳は貿易交渉が成功裏に完了したと発表した。ブラジルのルラ大統領は中国との会談とカナダおよびメキシコとの三者会談を確認したが、トランプ氏との一対一の会談は予定されていない。評価は割れる。\" から \"評価は割れる。\" を削除。元テキストに評価の割れる根拠がないため。",
+          "note: \"このニュース記事には、評価や意見の対立を示す情報は含まれていないため、positions は空です。\" を \"このニュース記事には、評価や意見の対立を示す情報は含まれていないため、positions は空です。\" に修正。元の記述は適切だったため変更なし。"
+        ]
       }
     }
   ]
