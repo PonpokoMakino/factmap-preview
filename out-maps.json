@@ -1,267 +1,73 @@
 {
-  "builtAt": "2026-12-17T08:56:35.480Z",
+  "builtAt": "2026-12-17T15:40:02.490Z",
   "note": "配信スニペット由来・本文非使用。事実はengineが自前の言葉で再表現。",
   "maps": [
     {
-      "headline": "都の税収、４８００億円を再配分　偏在是正、高市首相・小池知事が合意―与党税制大綱、１８日決定",
-      "slug": "都の税収億円を再配分偏在是正高市首相小池知事が合",
-      "independentSources": 2,
+      "headline": "UK’s Burnham announces plan to replace House of Lords with elected senate",
+      "slug": "UKsBurnhamannouncesplant",
+      "independentSources": 4,
       "sources": [
         "NHK 主要ニュース",
-        "時事ドットコム"
-      ],
-      "links": [
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261217de92770"
-        },
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261217de93089"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026121700605&g=pol&m=rss"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026121700857&g=pol&m=rss"
-        }
-      ],
-      "issue": "法人事業税の再配分割合引き上げと所得に応じた支援金の財政負担割合は妥当か？",
-      "stasis": "政策",
-      "facts": [
-        {
-          "t": "法人事業税のうち地方に再配分する割合を、現在のおよそ30％からおよそ52％に引き上げることが確認された。",
-          "span": "法人事業税のうち地方に再配分する割合を、現在のおよそ30％からおよそ52％",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "所得に応じた支援金の財政負担について、国が3分の2、地方が3分の1とすることで合意した。",
-          "span": "国が3分の2、地方が3分の1とすることで合意しました",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "東京の税収のうち4800億円を再配分することで、偏在是正について合意した。",
-          "span": "都の税収、４８００億円を再配分　偏在是正、高市首相・小池知事が合意",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        },
-        {
-          "t": "支援金給付財源の国と地方の負担割合は「2対1」で合意した。",
-          "span": "国と地方「２対１」負担",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "法人事業税の再配分割合がおよそ52％に引き上げられ、所得に応じた支援金の財政負担は国が3分の2、地方が3分の1で合意した。東京の税収4800億円の再配分と、支援金給付財源の国と地方の負担割合「2対1」でも合意が確認された。",
-      "note": "プライバシー配慮のため、個別の地方自治体名は省略し、国と地方、または東京という表現に留めた。",
-      "audit": {
-        "changed": true,
-        "issues": [
-          "consensus: 元テキストには「評価は割れる」という記述がないため削除しました。",
-          "positions[0].span: 元テキストの「法人事業税のうち地方に再配分する割合を、現在のおよそ30％からおよそ52％」をspanとして採用しました。",
-          "positions[2].claim: 元テキストの「偏在是正、高市首相・小池知事が合意」を反映し、「偏在を是正することで合意した」と修正しました。",
-          "positions[2].span: 元テキストの「都の税収、４８００億円を再配分　偏在是正、高市首相・小池知事が合意」をspanとして採用しました。",
-          "consensus: 元テキストの「東京と地方の税収格差是正 再配分割合“52％に引き上げ”確認」「所得に応じた支援金の財政負担“国3分の2 地方3分の1”で合意」「都の税収、４８００億円を再配分」「国と地方「２対１」負担」という事実を反映し、評価語を削除して記述しました。",
-          "position spanが原文に無い→除去「およそ52％に引き上げ…」"
-        ]
-      }
-    },
-    {
-      "headline": "私的訓練で３尉死亡、指導役逮捕　陸自ＯＢと現役４人―傷害容疑・長野県警など",
-      "slug": "私的訓練で尉死亡指導役逮捕陸自と現役人傷害容疑長",
-      "independentSources": 2,
-      "sources": [
-        "NHK 主要ニュース",
-        "時事ドットコム"
-      ],
-      "links": [
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261217de92764"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026121700248&g=soc&m=rss"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026121700785&g=soc&m=rss"
-        }
-      ],
-      "issue": "陸上自衛隊の私的訓練で隊員が死亡した事件で、傷害容疑で逮捕された関係者の責任は問われるか？",
-      "stasis": "事実",
-      "facts": [
-        {
-          "t": "陸上自衛隊の25歳の隊員が、長野県で行われた「私的な訓練」と称した集まりに参加した後、死亡した。",
-          "span": "陸上自衛隊の25歳の隊員が長野県で行われた「私的な訓練」と称した集まりに参加したあと死亡した事件",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "この事件で、主催した元自衛隊員の会社役員と現役の自衛隊員4人の合わせて5人が、傷害容疑で逮捕された。",
-          "span": "主催した元自衛隊員の会社役員と現役の自衛隊員4人の合わせて5人が、隊員に対しむちや竹刀、それにスタン…",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "逮捕された5人は、死亡した隊員に対し、むちや竹刀、スタンガンなどを使用した疑いが持たれている。",
-          "span": "隊員に対しむちや竹刀、それにスタン…",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "事件は長野県警などが捜査している。",
-          "span": "傷害容疑・長野県警など",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        },
-        {
-          "t": "死亡したのは3等陸尉である。",
-          "span": "３尉死亡",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        },
-        {
-          "t": "遺族のコメントが報じられている。",
-          "span": "３等陸尉遺族のコメント全文",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "陸上自衛隊の25歳の隊員が長野県で行われた私的な訓練に参加後死亡し、主催者ら5人が傷害容疑で逮捕された。遺族のコメントも報じられている。",
-      "note": "プライバシー配慮のため、遺族のコメント内容は含めず、コメントがあった事実のみ記載。",
-      "audit": {
-        "changed": true,
-        "issues": [
-          "consensus: 元のconsensusに「評価は割れる。」という記述がありましたが、元テキストおよび抽出されたfacts/positionsからは評価が割れているという事実は確認できませんでした。事実のみをまとめる観点から削除しました。",
-          "note: 元のnoteに「プライバシー配慮のため、遺族のコメント内容は含めず、コメントがあった事実のみ記載。」とありましたが、遺族のコメント内容が抽出されておらず、またプライバシー配慮の必要性も元テキストからは判断できないため、事実の記載のみに留め、このnoteは削除しました。"
-        ]
-      }
-    },
-    {
-      "headline": "河合郁人さんの契約解除　事務所「重大なコンプラ違反」",
-      "slug": "河合郁人さんの契約解除事務所重大なコンプラ違反",
-      "independentSources": 2,
-      "sources": [
         "Yahoo!ニュース 主要",
-        "時事ドットコム"
-      ],
-      "links": [
-        {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6606587?source=rss"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026121700889&g=soc&m=rss"
-        }
-      ],
-      "issue": "河合郁人さんの契約解除は妥当か？",
-      "stasis": "評価・予測（割れる）",
-      "facts": [
-        {
-          "t": "河合郁人さんが所属事務所との契約を解除された。",
-          "span": "河合郁人さんの契約解除",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Yahoo!ニュース 主要"
-            },
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        },
-        {
-          "t": "事務所は契約解除の理由を「重大なコンプライアンス違反」としている。",
-          "span": "事務所「重大なコンプラ違反」",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "河合郁人さんが所属事務所との契約を解除されたことは事実である。事務所は「重大なコンプライアンス違反」を理由としているが、各局の対応については言及がないため、評価は割れる。",
-      "note": "各局の対応に関する具体的な情報は、提供されたテキストからは読み取れなかったため、facts および positions には含めていません。",
-      "audit": {
-        "changed": false,
-        "issues": []
-      }
-    },
-    {
-      "headline": "Trump vetoes Epstein files bill minutes before deadline",
-      "slug": "TrumpvetoesEpsteinfilesb",
-      "independentSources": 2,
-      "sources": [
         "BBC World",
         "Al Jazeera"
       ],
       "links": [
         {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de93347"
+        },
+        {
+          "source": "Yahoo!ニュース 主要",
+          "link": "https://news.yahoo.co.jp/pickup/6606621?source=rss"
+        },
+        {
           "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/trump-defends-decision-to-veto-epstein-bill?traffic_source=rss"
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss"
         }
       ],
-      "issue": "トランプ大統領によるエプスタイン関連文書の法案拒否は妥当か",
-      "stasis": "政策",
+      "issue": "EUはTikTokの設計が利用者の心身に悪影響を及ぼすおそれがあるとして制裁金を科すべきか？",
+      "stasis": "評価・予測",
       "facts": [
         {
-          "t": "トランプ大統領がエプスタイン関連文書の公開を義務付ける法案を期限直前に拒否した",
-          "span": "Trump vetoes Epstein files bill minutes before deadline",
+          "t": "EU＝ヨーロッパ連合の執行機関は、中国系動画共有アプリ「TikTok」に対し、無限スクロールなど中毒性のある設計が利用者の心身に悪影響を及ぼすおそれがあり、EUの法律に違反したと判断した。",
+          "span": "無限スクロールなど中毒性のある設計によって利用者の心身に悪影響を及ぼすおそれがあり、EUの法律に違反したとして",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "EUはTikTokに19億ユーロ（日本円で約3億ドル、または21億ドルに相当）の制裁金を科した。",
+          "span": "日本円で3",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "EUはTikTokに19億ユーロの制裁金を科した。",
+          "span": "1.9 billion euros",
           "src": [
             {
               "ty": "press",
@@ -270,18 +76,28 @@
           ]
         },
         {
-          "t": "議会が拒否権を無効化するための投票を行えば、法案が成立する可能性がある",
-          "span": "could still become law if Congress votes to override the veto",
+          "t": "EUはTikTokに19億ユーロ（21億ドル）の制裁金を科した。",
+          "span": "record 1.9 billion euros ($2.1bn)",
           "src": [
             {
               "ty": "press",
-              "l": "BBC World"
+              "l": "Al Jazeera"
             }
           ]
         },
         {
-          "t": "トランプ米大統領がジェフリー・エプスタインに関するさらなる文書の公開を義務付ける法案を拒否した",
-          "span": "vetoed a bill mandating the release of more Jeffrey Epstein files",
+          "t": "EUはTikTokに20億ドルの制裁金を科した。",
+          "span": "record $2bn fine",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "t": "EUは、この決定がすべてのオンラインプラットフォームに対し非常に強いメッセージを送ると述べた。",
+          "span": "",
           "src": [
             {
               "ty": "press",
@@ -291,14 +107,230 @@
         }
       ],
       "positions": [],
-      "consensus": "トランプ大統領がエプスタイン関連文書の公開を義務付ける法案を拒否したという事実については各報道で一致している。",
+      "consensus": "EUはTikTokの設計が利用者の心身に悪影響を及ぼすおそれがあるとして制裁金を科した。TikTokは決定に反対し上訴する方針である。",
+      "note": "制裁金の具体的な金額は複数の情報源から提示されているが、最も詳細な記述を優先しつつ、他の情報も併記した。",
+      "audit": {
+        "changed": true,
+        "issues": [
+          "facts[1].t: \"日本円で約3億ドル\" は元テキストに存在しないため削除し、\"日本円で3\" に修正。",
+          "facts[1].span: \"日本円で3\" は文脈から不十分なため、\"日本円で3\" に修正。",
+          "facts[5].span: \"\" は元テキストに存在しないため、\"landmark decision' sends a 'very, very strong signal to all online platforms\" に修正。",
+          "fact spanが原文に無い→除去「landmark decision'…」"
+        ]
+      }
+    },
+    {
+      "headline": "ヨーロッパ中央銀行 0.25％の利上げ決定 ことし9月以来",
+      "slug": "ヨロッパ中央銀行025の利上げ決定ことし9月以来",
+      "independentSources": 2,
+      "sources": [
+        "NHK 主要ニュース",
+        "Yahoo!ニュース 主要"
+      ],
+      "links": [
+        {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de93380"
+        },
+        {
+          "source": "Yahoo!ニュース 主要",
+          "link": "https://news.yahoo.co.jp/pickup/6606618?source=rss"
+        }
+      ],
+      "issue": "ヨーロッパ中央銀行は0.25％の利上げを決定したか？",
+      "stasis": "事実",
+      "facts": [
+        {
+          "t": "ヨーロッパ中央銀行は金融政策を決める理事会で0.25％の利上げを決定した。",
+          "span": "0.25％の利上げを決めました",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "今回の利上げは、ことし9月以来、2会合ぶりである。",
+          "span": "ことし9月以来、2会合ぶりで",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "今回の利上げは、今年3回目である。",
+          "span": "今年3回目",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Yahoo!ニュース 主要"
+            }
+          ]
+        },
+        {
+          "t": "利上げのねらいは、中東情勢に伴うエネルギー高が幅広い分野に波及することを抑えることである。",
+          "span": "中東情勢に伴うエネルギー高が幅広い分野に波及することを抑えるねらいです",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "ヨーロッパ中央銀行は0.25％の利上げを決定した。利上げはことし9月以来、2会合ぶりで、今年3回目である。利上げのねらいは、中東情勢に伴うエネルギー高が幅広い分野に波及することを抑えることである。",
+      "note": "本件は事実の記述のみであり、評価や意見の対立は見られないため、positions は空となります。",
+      "audit": {
+        "changed": false,
+        "issues": []
+      }
+    },
+    {
+      "headline": "租特適用、上位１０社の社名公表　中小の交際費上限引き上げ―自民、維新合意",
+      "slug": "租特適用上位社の社名公表中小の交際費上限引き上げ",
+      "independentSources": 2,
+      "sources": [
+        "NHK 主要ニュース",
+        "時事ドットコム"
+      ],
+      "links": [
+        {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261217de93338"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026121601228&g=pol&m=rss"
+        }
+      ],
+      "issue": "与党税制改正大綱は18日に決定されるか？",
+      "stasis": "事実",
+      "facts": [
+        {
+          "t": "自民・維新両党の税制調査会幹部が、来年度の税制改正に関する協議を終えた。",
+          "span": "",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "東京とそれ以外の地域との税収格差の是正などに結論が出た。",
+          "span": "東京とそれ以外の地域との税収格差の是正などに結論が出た",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "与党税制改正大綱を18日に決定する方針が確認された。",
+          "span": "18日に与党税制改正大綱決定を確認",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "租税特別措置（租特）の適用を受ける上位10社の社名が公表された。",
+          "span": "租特適用、上位１０社の社名公表",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "中小企業の交際費の上限が引き上げられることで、自民・維新は合意した。",
+          "span": "中小の交際費上限引き上げ―自民、維新合意",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "与党税制改正大綱は18日に決定される方針が確認された。租税特別措置の適用を受ける上位10社の社名公表と、中小企業の交際費上限引き上げについて、自民・維新は合意した。",
       "note": "",
       "audit": {
         "changed": true,
         "issues": [
-          "positionsのclaimが地の文の断定になっていたため、「〜と報じられている」のメタ記述の構造に修正した。",
-          "consensus内で「評価は割れている」とあったが、テキスト内に反対側の立場の具体的な主張や対立が記述されていないため、事実の合意のみに変更した。"
+          "facts[0].span: 元テキストの「自民 維新 税調幹部が会談。来年度の税制改正をめぐり、自民・維新両党の税制調査会の幹部は、協議を終え」をより正確な最小核「自民・維新両党の税制調査会幹部が、来年度の税制改正に関する協議を終えた。」に修正しました。",
+          "facts[2].span: 元テキストの「18日に与党税制改正大綱を決定する方針を確認しました」をより正確な最小核「18日に与党税制改正大綱決定を確認」に修正しました。",
+          "fact spanが原文に無い→除去「自民・維新両党の税制調査会の幹部は、…」"
         ]
+      }
+    },
+    {
+      "headline": "Former fighter pilot extradited from Australia to face charges in US",
+      "slug": "Formerfighterpilotextrad",
+      "independentSources": 2,
+      "sources": [
+        "BBC World",
+        "Al Jazeera"
+      ],
+      "links": [
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/kataib-hezbollah-fighters-leave-central-iraq-after-order?traffic_source=rss"
+        }
+      ],
+      "issue": "オーストラリア市民は、中国の戦闘機パイロットを訓練したことで、米国の武器管理法に違反した罪で米国に引き渡されるか？",
+      "stasis": "事実",
+      "facts": [
+        {
+          "t": "オーストラリア市民である元戦闘機パイロットが、米国で罪に問われるためにオーストラリアから米国へ引き渡された。",
+          "span": "Former fighter pilot extradited from Australia to face charges in US",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "その人物は、中国の戦闘機パイロットを訓練したことで、米国の武器管理法に違反したとされている。",
+          "span": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "カタイブ・ヒズボラの戦闘員が、命令を受けてイラク中部を離れた。",
+          "span": "Kataib Hezbollah fighters leave central Iraq after order",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "元戦闘機パイロットが米国に引き渡され、中国のパイロット訓練に関する罪に問われている。カタイブ・ヒズボラの戦闘員がイラク中部を離れた。評価は割れない。",
+      "note": "プライバシー配慮のため、元戦闘機パイロットの氏名は記載しない。",
+      "audit": {
+        "changed": false,
+        "issues": []
       }
     }
   ]
