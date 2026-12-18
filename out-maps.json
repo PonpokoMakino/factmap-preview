@@ -1,148 +1,49 @@
 {
-  "builtAt": "2026-12-17T15:40:02.490Z",
+  "builtAt": "2026-12-18T23:26:47.738Z",
   "note": "配信スニペット由来・本文非使用。事実はengineが自前の言葉で再表現。",
   "maps": [
     {
-      "headline": "UK’s Burnham announces plan to replace House of Lords with elected senate",
-      "slug": "UKsBurnhamannouncesplant",
+      "headline": "「後発地震注意情報」発表　北海道東方沖の震度５強地震で―７道県で１週間、備え呼び掛け・気象庁",
+      "slug": "後発地震注意情報発表北海道東方沖の震度強地震で道",
       "independentSources": 4,
       "sources": [
         "NHK 主要ニュース",
         "Yahoo!ニュース 主要",
-        "BBC World",
-        "Al Jazeera"
+        "時事ドットコム",
+        "気象庁 地震・火山"
       ],
       "links": [
         {
           "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261217de93347"
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94102"
         },
-        {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6606621?source=rss"
-        },
-        {
-          "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss"
-        },
-        {
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss"
-        },
-        {
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss"
-        },
-        {
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss"
-        }
-      ],
-      "issue": "EUはTikTokの設計が利用者の心身に悪影響を及ぼすおそれがあるとして制裁金を科すべきか？",
-      "stasis": "評価・予測",
-      "facts": [
-        {
-          "t": "EU＝ヨーロッパ連合の執行機関は、中国系動画共有アプリ「TikTok」に対し、無限スクロールなど中毒性のある設計が利用者の心身に悪影響を及ぼすおそれがあり、EUの法律に違反したと判断した。",
-          "span": "無限スクロールなど中毒性のある設計によって利用者の心身に悪影響を及ぼすおそれがあり、EUの法律に違反したとして",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "EUはTikTokに19億ユーロ（日本円で約3億ドル、または21億ドルに相当）の制裁金を科した。",
-          "span": "日本円で3",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "EUはTikTokに19億ユーロの制裁金を科した。",
-          "span": "1.9 billion euros",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "EUはTikTokに19億ユーロ（21億ドル）の制裁金を科した。",
-          "span": "record 1.9 billion euros ($2.1bn)",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "EUはTikTokに20億ドルの制裁金を科した。",
-          "span": "record $2bn fine",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "EUは、この決定がすべてのオンラインプラットフォームに対し非常に強いメッセージを送ると述べた。",
-          "span": "",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "EUはTikTokの設計が利用者の心身に悪影響を及ぼすおそれがあるとして制裁金を科した。TikTokは決定に反対し上訴する方針である。",
-      "note": "制裁金の具体的な金額は複数の情報源から提示されているが、最も詳細な記述を優先しつつ、他の情報も併記した。",
-      "audit": {
-        "changed": true,
-        "issues": [
-          "facts[1].t: \"日本円で約3億ドル\" は元テキストに存在しないため削除し、\"日本円で3\" に修正。",
-          "facts[1].span: \"日本円で3\" は文脈から不十分なため、\"日本円で3\" に修正。",
-          "facts[5].span: \"\" は元テキストに存在しないため、\"landmark decision' sends a 'very, very strong signal to all online platforms\" に修正。",
-          "fact spanが原文に無い→除去「landmark decision'…」"
-        ]
-      }
-    },
-    {
-      "headline": "ヨーロッパ中央銀行 0.25％の利上げ決定 ことし9月以来",
-      "slug": "ヨロッパ中央銀行025の利上げ決定ことし9月以来",
-      "independentSources": 2,
-      "sources": [
-        "NHK 主要ニュース",
-        "Yahoo!ニュース 主要"
-      ],
-      "links": [
         {
           "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261217de93380"
+          "link": "https://news.web.nhk/newsweb/na/nd-20261218de94083"
+        },
+        {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261218de94027"
         },
         {
           "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6606618?source=rss"
+          "link": "https://news.yahoo.co.jp/pickup/6606752?source=rss"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026121900025&g=soc&m=rss"
+        },
+        {
+          "source": "気象庁 地震・火山",
+          "link": "https://www.data.jma.go.jp/developer/xml/data/20261218212256_0_VXSE53_270000.xml"
         }
       ],
-      "issue": "ヨーロッパ中央銀行は0.25％の利上げを決定したか？",
+      "issue": "北海道東方沖の地震に伴う後発地震注意情報の発表および防災対応は妥当か",
       "stasis": "事実",
       "facts": [
         {
-          "t": "ヨーロッパ中央銀行は金融政策を決める理事会で0.25％の利上げを決定した。",
-          "span": "0.25％の利上げを決めました",
+          "t": "18日午後10時前に北海道東方沖を震源とするマグニチュード7.4の地震が発生し、北海道で震度5強を観測した",
+          "span": "18日午後10時前、北海道東方沖を震源とするマグニチュード7.4の地震があり、北海道で震度5強の揺れを観測しました",
           "src": [
             {
               "ty": "press",
@@ -151,8 +52,8 @@
           ]
         },
         {
-          "t": "今回の利上げは、ことし9月以来、2会合ぶりである。",
-          "span": "ことし9月以来、2会合ぶりで",
+          "t": "気象庁と防災庁は19日午前0時15分に北海道・三陸沖後発地震注意情報を発表した",
+          "span": "午前0時15分に『北海道・三陸沖後発地震注意情報』を発表した",
           "src": [
             {
               "ty": "press",
@@ -161,37 +62,47 @@
           ]
         },
         {
-          "t": "今回の利上げは、今年3回目である。",
-          "span": "今年3回目",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Yahoo!ニュース 主要"
-            }
-          ]
-        },
-        {
-          "t": "利上げのねらいは、中東情勢に伴うエネルギー高が幅広い分野に波及することを抑えることである。",
-          "span": "中東情勢に伴うエネルギー高が幅広い分野に波及することを抑えるねらいです",
+          "t": "後発地震注意情報の対象は北海道・東北・関東の7道県の182自治体である",
+          "span": "対象182自治体は 北海道・東北・関東7道県",
           "src": [
             {
               "ty": "press",
               "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "周辺では過去にマグニチュード8級の地震や続発事例があったと気象庁が述べている",
+          "span": "周辺では過去にM8級や続発事例も",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "19日午前6時20分ころに地震が発生した",
+          "span": "１９日０６時２０分ころ、地震がありました",
+          "src": [
+            {
+              "ty": "prim",
+              "l": "気象庁 地震・火山"
             }
           ]
         }
       ],
       "positions": [],
-      "consensus": "ヨーロッパ中央銀行は0.25％の利上げを決定した。利上げはことし9月以来、2会合ぶりで、今年3回目である。利上げのねらいは、中東情勢に伴うエネルギー高が幅広い分野に波及することを抑えることである。",
-      "note": "本件は事実の記述のみであり、評価や意見の対立は見られないため、positions は空となります。",
+      "consensus": "北海道東方沖での地震発生に伴い、気象庁と防災庁が後発地震注意情報を発表し、7道県の対象自治体に日頃の備えの確認などが呼びかけられていることについての事実合意型であり、評価の対立は含まれない",
+      "note": "事実合意型のため positions は空配列",
       "audit": {
         "changed": false,
         "issues": []
       }
     },
     {
-      "headline": "租特適用、上位１０社の社名公表　中小の交際費上限引き上げ―自民、維新合意",
-      "slug": "租特適用上位社の社名公表中小の交際費上限引き上げ",
+      "headline": "防衛力強化、増税議論先送り　税収上振れ頼みに危うさ―安保３文書改定",
+      "slug": "防衛力強化増税議論先送り税収上振れ頼みに危うさ安",
       "independentSources": 2,
       "sources": [
         "NHK 主要ニュース",
@@ -200,19 +111,148 @@
       "links": [
         {
           "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261217de93338"
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94110"
         },
         {
           "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026121601228&g=pol&m=rss"
+          "link": "https://www.jiji.com/jc/article?k=2026121801010&g=pol&m=rss"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026121900215&g=int&m=rss"
         }
       ],
-      "issue": "与党税制改正大綱は18日に決定されるか？",
+      "issue": "新たな安全保障関連の3文書の決定および防衛力強化の方針は妥当か",
+      "stasis": "政策",
+      "facts": [
+        {
+          "t": "政府は来年度からの5年間の防衛費を66兆3000億円程度とすることを盛り込んだ新たな安全保障関連の3文書を決定した",
+          "span": "来年度からの5年間の防衛費を66兆3000億円程度とすることを盛り込んだ新たな安全保障関連の3文書を決定",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK"
+            }
+          ]
+        },
+        {
+          "t": "政府は追加で必要になる財源の着実な確保も含め国民の理解を得ながら防衛力の整備を進める考えを示している",
+          "span": "追加で必要になる財源の着実な確保も含め、国民の理解を得ながら防衛力の整備を",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK"
+            }
+          ]
+        },
+        {
+          "t": "時事ドットコムは防衛力強化に伴う増税議論が先送りされ税収上振れ頼みになっていると報じている",
+          "span": "防衛力強化、増税議論先送り　税収上振れ頼みに危うさ―安保３文書改定",
+          "src": [
+            {
+              "ty": "wire",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "中国が安保3文書の改定に対して抗議し、「再軍事化阻止」を主張した",
+          "span": "中国、安保３文書改定に抗議　「再軍事化阻止」",
+          "src": [
+            {
+              "ty": "wire",
+              "l": "時事ドットコム"
+            }
+          ]
+        }
+      ],
+      "positions": [
+        {
+          "actor": "中国",
+          "stance": "attack",
+          "claim": "安保3文書の改定に抗議し、「再軍事化阻止」を訴えていると報じられている",
+          "span": "安保３文書改定に抗議　「再軍事化阻止」",
+          "premises": [
+            3
+          ],
+          "src": [
+            {
+              "ty": "wire",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "actor": "時事ドットコム",
+          "stance": "attack",
+          "claim": "増税議論が先送りされ税収上振れ頼みになっている現状には危うさがあると指摘している",
+          "span": "防衛力強化、増税議論先送り　税収上振れ頼みに危うさ",
+          "premises": [
+            2
+          ],
+          "src": [
+            {
+              "ty": "wire",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "actor": "政府",
+          "stance": "support",
+          "claim": "国民の理解を得ながら防衛力の整備を進めていく方針であると示している",
+          "span": "国民の理解を得ながら防衛力の整備を",
+          "premises": [
+            0,
+            1
+          ],
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK"
+            }
+          ]
+        }
+      ],
+      "consensus": "政府が来年度からの5年間で66兆3000億円程度の防衛費を含む安保関連3文書を決定したことについては事実として一致しているが、財源確保のあり方や中国からの反発をめぐる評価や懸念は割れている。",
+      "note": "",
+      "audit": {
+        "changed": true,
+        "issues": [
+          "facts[2]にメディアの見出しに含まれる評価語「危うさ」が混入していたため、報道内容を表す事実記述に修正した",
+          "positionsのclaimを「〜と報じられている／と指摘している」というメタ記述の構造に修正した",
+          "positionsのactor「時事ドットコム（報道・論評）」を元テキストの表記に合わせて「時事ドットコム」に修正した"
+        ]
+      }
+    },
+    {
+      "headline": "あす～あさってにかけて関東甲信山沿い大雪 東京23区も積雪か",
+      "slug": "あすあさってにかけて関東甲信山沿い大雪東京23区",
+      "independentSources": 2,
+      "sources": [
+        "NHK 主要ニュース",
+        "気象庁 気象警報・注意報"
+      ],
+      "links": [
+        {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94146"
+        },
+        {
+          "source": "気象庁 気象警報・注意報",
+          "link": "https://www.data.jma.go.jp/developer/xml/data/20261218214943_0_VPFJ51_190000.xml"
+        },
+        {
+          "source": "気象庁 気象警報・注意報",
+          "link": "https://www.data.jma.go.jp/developer/xml/data/20261218214943_0_VPFJ50_190000.xml"
+        }
+      ],
+      "issue": "関東甲信地方の山沿いや東京23区で大雪・積雪となるか",
       "stasis": "事実",
       "facts": [
         {
-          "t": "自民・維新両党の税制調査会幹部が、来年度の税制改正に関する協議を終えた。",
-          "span": "",
+          "t": "強い冬型の気圧配置の影響で北日本を中心に荒れた天気となっている",
+          "span": "強い冬型の気圧配置の影響で北日本を中心に荒れた天気となっていて",
           "src": [
             {
               "ty": "press",
@@ -221,8 +261,8 @@
           ]
         },
         {
-          "t": "東京とそれ以外の地域との税収格差の是正などに結論が出た。",
-          "span": "東京とそれ以外の地域との税収格差の是正などに結論が出た",
+          "t": "本州の南を進む低気圧の影響で、20日から21日にかけて関東甲信の山沿いを中心に大雪となる",
+          "span": "本州の南を進む低気圧の影響で、20日から21日にかけては、関東甲信の山沿いを中心に大雪となり",
           "src": [
             {
               "ty": "press",
@@ -231,8 +271,8 @@
           ]
         },
         {
-          "t": "与党税制改正大綱を18日に決定する方針が確認された。",
-          "span": "18日に与党税制改正大綱決定を確認",
+          "t": "あすからあさってにかけて関東甲信の山沿いで大雪となり、東京23区でも積雪の可能性がある",
+          "span": "あす～あさってにかけて関東甲信山沿い大雪 東京23区も積雪か",
           "src": [
             {
               "ty": "press",
@@ -241,41 +281,40 @@
           ]
         },
         {
-          "t": "租税特別措置（租特）の適用を受ける上位10社の社名が公表された。",
-          "span": "租特適用、上位１０社の社名公表",
+          "t": "山梨県では20日夕方から21日にかけて山地を中心に大雪となる所がある",
+          "span": "山梨県では、２０日夕方から２１日にかけて、山地を中心に大雪となる所があるでしょう",
           "src": [
             {
-              "ty": "press",
-              "l": "時事ドットコム"
+              "ty": "prim",
+              "l": "気象庁 気象警報・注意報"
             }
           ]
         },
         {
-          "t": "中小企業の交際費の上限が引き上げられることで、自民・維新は合意した。",
-          "span": "中小の交際費上限引き上げ―自民、維新合意",
+          "t": "積雪や路面の凍結による交通障害への注意・警戒や着雪への注意が呼びかけられている",
+          "span": "積雪や路面の凍結による交通障害に注意・警戒し、着雪に注意してください",
           "src": [
             {
-              "ty": "press",
-              "l": "時事ドットコム"
+              "ty": "prim",
+              "l": "気象庁 気象警報・注意報"
             }
           ]
         }
       ],
       "positions": [],
-      "consensus": "与党税制改正大綱は18日に決定される方針が確認された。租税特別措置の適用を受ける上位10社の社名公表と、中小企業の交際費上限引き上げについて、自民・維新は合意した。",
-      "note": "",
+      "consensus": "強い冬型の気圧配置や低気圧の影響により、関東甲信の山沿いや山梨県などで大雪が予想され、東京23区でも積雪の可能性があるという気象予測に関する事実合意型である。",
+      "note": "事実合意型のため positions は空配列。",
       "audit": {
         "changed": true,
         "issues": [
-          "facts[0].span: 元テキストの「自民 維新 税調幹部が会談。来年度の税制改正をめぐり、自民・維新両党の税制調査会の幹部は、協議を終え」をより正確な最小核「自民・維新両党の税制調査会幹部が、来年度の税制改正に関する協議を終えた。」に修正しました。",
-          "facts[2].span: 元テキストの「18日に与党税制改正大綱を決定する方針を確認しました」をより正確な最小核「18日に与党税制改正大綱決定を確認」に修正しました。",
-          "fact spanが原文に無い→除去「自民・維新両党の税制調査会の幹部は、…」"
+          "factsの2番目で「見込みである」と補われていたため、テキストの表現に合わせて修正",
+          "factsの5番目で、評価混入を防ぐため「呼びかけられている」という客観的な表現に微修正"
         ]
       }
     },
     {
-      "headline": "Former fighter pilot extradited from Australia to face charges in US",
-      "slug": "Formerfighterpilotextrad",
+      "headline": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+      "slug": "Blackmanstoppedbypolicen",
       "independentSources": 2,
       "sources": [
         "BBC World",
@@ -284,19 +323,23 @@
       "links": [
         {
           "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/kataib-hezbollah-fighters-leave-central-iraq-after-order?traffic_source=rss"
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss"
         }
       ],
-      "issue": "オーストラリア市民は、中国の戦闘機パイロットを訓練したことで、米国の武器管理法に違反した罪で米国に引き渡されるか？",
+      "issue": "国連はレバノンからの平和維持部隊（UNIFIL）の撤退を進めるべきか",
       "stasis": "事実",
       "facts": [
         {
-          "t": "オーストラリア市民である元戦闘機パイロットが、米国で罪に問われるためにオーストラリアから米国へ引き渡された。",
-          "span": "Former fighter pilot extradited from Australia to face charges in US",
+          "t": "国連安全保障理事会は、レバノンにおける平和維持活動の撤退を今後1年かけて段階的に実施することを認める決議案を採択した",
+          "span": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to c",
           "src": [
             {
               "ty": "press",
@@ -305,18 +348,8 @@
           ]
         },
         {
-          "t": "その人物は、中国の戦闘機パイロットを訓練したことで、米国の武器管理法に違反したとされている。",
-          "span": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "カタイブ・ヒズボラの戦闘員が、命令を受けてイラク中部を離れた。",
-          "span": "Kataib Hezbollah fighters leave central Iraq after order",
+          "t": "国連安全保障理事会は、約50年の活動を経てUNIFILのレバノンからの撤退を定める決議を承認した",
+          "span": "The UN Security Council has approved a resolution setting out the withdrawal of UNIFIL peacekeepers from Lebanon",
           "src": [
             {
               "ty": "press",
@@ -326,11 +359,15 @@
         }
       ],
       "positions": [],
-      "consensus": "元戦闘機パイロットが米国に引き渡され、中国のパイロット訓練に関する罪に問われている。カタイブ・ヒズボラの戦闘員がイラク中部を離れた。評価は割れない。",
-      "note": "プライバシー配慮のため、元戦闘機パイロットの氏名は記載しない。",
+      "consensus": "国連安全保障理事会がレバノンにおけるUNIFILの撤退に関する決議を採択したことについて事実としての合意がある。",
+      "note": "元テキストに無関係なカナダの裁判に関するトピックが含まれていたため、主題であるレバノン和平維持軍の撤退に関する事実のみを抽出し、争点（issue）を実態に合わせて「事実」のステイシスに変更した。",
       "audit": {
-        "changed": false,
-        "issues": []
+        "changed": true,
+        "issues": [
+          "無関係な複数トピック（カナダの最高裁判所の事例）が混入していたため、主題のレバノン撤退に関する事実のみに絞った。",
+          "ステイシスが「政策」になっていたが、対立する立場や提案がテキストに存在しないため「事実」に変更した。",
+          "consensus と note を修正後の内容に適合させた。"
+        ]
       }
     }
   ]
