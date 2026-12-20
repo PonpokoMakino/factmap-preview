@@ -1,15 +1,14 @@
 {
-  "builtAt": "2026-12-19T21:44:37.316Z",
+  "builtAt": "2026-12-20T04:52:39.991Z",
   "note": "配信スニペット由来・本文非使用。事実はengineが自前の言葉で再表現。",
   "maps": [
     {
-      "headline": "東日本で大雪 東京23区など関東南部も積雪か 交通影響に注意",
-      "slug": "東日本で大雪東京23区など関東南部も積雪か交通影",
-      "independentSources": 3,
+      "headline": "雪 首都圏の鉄道など交通機関に影響 高速道路は予防的通行止め",
+      "slug": "雪首都圏の鉄道など交通機関に影響高速道路は予防的",
+      "independentSources": 2,
       "sources": [
         "NHK 主要ニュース",
-        "Yahoo!ニュース 主要",
-        "気象庁 気象警報・注意報"
+        "Yahoo!ニュース 主要"
       ],
       "links": [
         {
@@ -21,24 +20,20 @@
           "link": "https://news.web.nhk/newsweb/na/nd-20261220de94449"
         },
         {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94497"
+        },
+        {
           "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6606879?source=rss"
-        },
-        {
-          "source": "気象庁 気象警報・注意報",
-          "link": "https://www.data.jma.go.jp/developer/xml/data/20261219213629_0_VPFJ51_190000.xml"
-        },
-        {
-          "source": "気象庁 気象警報・注意報",
-          "link": "https://www.data.jma.go.jp/developer/xml/data/20261219213629_0_VPFJ50_190000.xml"
+          "link": "https://news.yahoo.co.jp/pickup/6606927?source=rss"
         }
       ],
-      "issue": "20日から21日にかけて、関東南部や山梨県で大雪となるか、交通機関への影響は予想されるか？",
+      "issue": "関東甲信や東京23区を含む関東南部の平地における大雪と交通機関への影響",
       "stasis": "事実",
       "facts": [
         {
-          "t": "本州南を進む低気圧の影響で、20日昼過ぎから21日朝にかけて、関東甲信や静岡県の山沿いを中心に大雪となる見込みである。",
-          "span": "本州の南を進む低気圧の影響で20日昼過ぎから21日朝にかけて関東甲信や静岡県の山沿いを中心に大雪となり",
+          "t": "本州の南を進む低気圧の影響で、21日朝にかけて関東甲信や静岡県の山沿いを中心に大雪となり、東京23区を含む関東南部の平地でも雪が積もるおそれがある",
+          "span": "本州の南を進む低気圧の影響で、これから21日朝にかけて、関東甲信や静岡県の山沿いを中心に大雪となり、東京23区を含む関東南部の平地でも雪が積もるおそれがあります",
           "src": [
             {
               "ty": "press",
@@ -47,8 +42,8 @@
           ]
         },
         {
-          "t": "東京23区を含む関東南部の平地でも雪が積もるおそれがある。",
-          "span": "東京23区を含む関東南部の平地でも雪が積もるおそれがあります",
+          "t": "気象庁は積雪や路面の凍結による交通への影響について注意を呼びかけている",
+          "span": "気象庁は積雪や路面の凍結による交通",
           "src": [
             {
               "ty": "press",
@@ -57,21 +52,7 @@
           ]
         },
         {
-          "t": "山梨県では、20日昼過ぎから21日明け方にかけて大雪となる所がある見込みである。",
-          "span": "山梨県では、２０日昼過ぎから２１日明け方にかけて大雪となる所があるでしょう",
-          "src": [
-            {
-              "ty": "op",
-              "l": "気象庁 気象警報・注意報"
-            },
-            {
-              "ty": "op",
-              "l": "気象庁 気象警報・注意報"
-            }
-          ]
-        },
-        {
-          "t": "一部の交通機関では運休などを予定している。",
+          "t": "大雪のおそれがあることを受けて、一部の交通機関で運休などが予定され、高速道路では予防的通行止めが実施されている",
           "span": "一部の交通機関では運休などを予定しています",
           "src": [
             {
@@ -79,47 +60,26 @@
               "l": "NHK 主要ニュース"
             }
           ]
-        },
-        {
-          "t": "路面凍結への注意が呼びかけられている。",
-          "span": "路面凍結注意",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Yahoo!ニュース 主要"
-            }
-          ]
-        },
-        {
-          "t": "着雪への注意も呼びかけられている。",
-          "span": "着雪にも注意してください",
-          "src": [
-            {
-              "ty": "op",
-              "l": "気象庁 気象警報・注意報"
-            },
-            {
-              "ty": "op",
-              "l": "気象庁 気象警報・注意報"
-            }
-          ]
         }
       ],
       "positions": [],
-      "consensus": "20日から21日にかけて、関東甲信や静岡県の山沿いを中心に大雪となる見込みで、東京23区を含む関東南部の平地でも積雪のおそれがある。山梨県では大雪や路面の凍結による交通障害、着雪への注意・警戒が呼びかけられている。一部交通機関では運休も予定されており、交通への影響に十分な注意が必要である。",
-      "note": "複数の気象庁情報源は同一内容のため、まとめて記載。",
+      "consensus": "本州の南を進む低気圧の影響により、関東甲信や静岡県の山沿いおよび関東南部の平地で大雪や積雪のおそれがあり、交通機関への影響や予防的通行止めが予定・実施されているという事実について合意している。",
+      "note": "事実合意型のニュース記事であるため、positionsは空配列とした。",
       "audit": {
-        "changed": false,
-        "issues": []
+        "changed": true,
+        "issues": [
+          "issueの表現が「〜は適切か」と評価的だったため、中立的な事実の問いに修正した。",
+          "factsの1つ目と2つ目の内容は重複しているため、元テキストのつながりに合わせて1つに統合した。",
+          "factsの高速道路の通行止めに関する項目で、spanが途切れていたため修正し、関連する運休予定の項目と統合した。"
+        ]
       }
     },
     {
-      "headline": "「私的訓練」で逮捕のＯＢら、暴行を撮影・中継か　スマホ押収し動画復元―陸尉死亡",
-      "slug": "私的訓練で逮捕のら暴行を撮影中継かスマホ押収し動",
-      "independentSources": 3,
+      "headline": "陸自トップ、なぜ「沈黙」　小泉防衛相も直接報告求めず―揺らぐ文民統制・３尉死亡事件",
+      "slug": "陸自トップなぜ沈黙小泉防衛相も直接報告求めず揺ら",
+      "independentSources": 2,
       "sources": [
         "NHK 主要ニュース",
-        "Yahoo!ニュース 主要",
         "時事ドットコム"
       ],
       "links": [
@@ -128,20 +88,20 @@
           "link": "https://news.web.nhk/newsweb/na/nd-20261219de94391"
         },
         {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6606868?source=rss"
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026121900409&g=soc&m=rss"
         },
         {
           "source": "時事ドットコム",
           "link": "https://www.jiji.com/jc/article?k=2026121900177&g=soc&m=rss"
         }
       ],
-      "issue": "陸上自衛隊員が私的訓練後に死亡した事件において、主催者側が同意書を取得していたか、また暴行の撮影・中継が行われていたか。",
-      "stasis": "事実",
+      "issue": "陸自隊員死亡事件における文民統制のあり方や、事件を巡る対応は適切か",
+      "stasis": "政策",
       "facts": [
         {
-          "t": "陸上自衛隊の25歳の隊員が、「私的な訓練」と称した集まりに参加した後、死亡した。",
-          "span": "陸上自衛隊の25歳の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件",
+          "t": "陸上自衛隊の25歳の隊員が死亡した事件で、主催者の元自衛隊員が逮捕された",
+          "span": "陸上自衛隊の25歳の隊員が死亡した事件で逮捕された主催者の元自衛隊員",
           "src": [
             {
               "ty": "press",
@@ -150,8 +110,8 @@
           ]
         },
         {
-          "t": "逮捕された元自衛隊員らが、死亡した隊員に「訓練中のけがなどについて主催者側は責任を負わない」とする趣旨の同意書を出させた疑いがある。",
-          "span": "逮捕された元自衛隊員らが、死亡した隊員に「訓練中のけがなどについて主催者側は責任を負わない」とする趣旨の「同意書」を",
+          "t": "事件の主催者が「私的な訓練」と称する集まりの内容を外部に話さないとする誓約書を出させていたことが捜査関係者への取材で判明した",
+          "span": "「私的な訓練」と称する集まりの内容を外部に話さないことを約束する「誓約書」も出させていた",
           "src": [
             {
               "ty": "press",
@@ -160,175 +120,198 @@
           ]
         },
         {
-          "t": "逮捕された元自衛隊員らが、暴行の様子を撮影・中継していた疑いがある。",
-          "span": "「私的訓練」で逮捕のＯＢら、暴行を撮影・中継か",
+          "t": "逮捕されたOBらが暴行を撮影・中継していた疑いがあり、スマートフォンを押収して動画が復元された",
+          "span": "暴行を撮影・中継か　スマホ押収し動画復元",
           "src": [
             {
-              "ty": "press",
+              "ty": "wire",
               "l": "時事ドットコム"
-            }
-          ]
-        },
-        {
-          "t": "事件に関連して押収されたスマートフォンから、動画が復元された。",
-          "span": "スマホ押収し動画復元",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        },
-        {
-          "t": "陸上自衛隊で、死亡通知が出されていなかった。",
-          "span": "陸自で死亡通知出されず",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Yahoo!ニュース 主要"
             }
           ]
         }
       ],
       "positions": [],
-      "consensus": "陸上自衛隊員が私的訓練後に死亡した事件で、主催者側が同意書を取得していた疑いや、暴行の撮影・中継が行われていた疑いが報じられている。陸上自衛隊では死亡通知が出されていなかった。",
-      "note": "プライバシーに配慮し、被害者や容疑者の特定につながる情報は最小限に留めている。",
+      "consensus": "陸自隊員が死亡し、元自衛隊員らが逮捕されたことや、私的訓練・誓約書・スマホの動画復元といった捜査状況については各メディアが伝えている。",
+      "note": "複数媒体の見出しおよびリード文を統合した構造化。文民統制に関する指摘は報道機関による問いかけ・見解として整理した。",
       "audit": {
-        "changed": false,
-        "issues": []
+        "changed": true,
+        "issues": [
+          "factsの項目を統合し、評価語や主観的表現を排除して検証可能な事実のみに整理した。",
+          "positionsのclaimを「〜と報じている」というメタ記述の構造に修正した。"
+        ]
       }
     },
     {
-      "headline": "「後発地震注意情報」もし地震起きても すぐ避難できる準備を",
-      "slug": "後発地震注意情報もし地震起きてもすぐ避難できる準",
-      "independentSources": 3,
+      "headline": "【配信中】全国高校駅伝 男子 埼玉栄が首位守り4区へ 2位 洛南",
+      "slug": "配信中全国高校駅伝男子埼玉栄が首位守り4区へ2位",
+      "independentSources": 2,
       "sources": [
         "NHK 主要ニュース",
-        "Yahoo!ニュース 主要",
         "時事ドットコム"
       ],
       "links": [
         {
           "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94390"
-        },
-        {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6606873?source=rss"
+          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94495"
         },
         {
           "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026121900552&g=soc&m=rss"
+          "link": "https://www.jiji.com/jc/article?k=2026122000201&g=spo&m=rss"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026122000197&g=flash&m=rss"
         }
       ],
-      "issue": "北海道・三陸沖後発地震注意情報が発表されたが、その妥当性や今後の対応は適切か？",
-      "stasis": "政策",
+      "issue": "全国高校駅伝の女子において長野東が3連覇を達成したか",
+      "stasis": "事実",
       "facts": [
         {
-          "t": "18日、北海道東方沖を震源とする大地震が発生した。",
-          "span": "18日、北海道東方沖を震源とする大地震があり",
+          "t": "男子の全国高校駅伝のレースが京都で行われている",
+          "span": "男子のレースが行われています",
           "src": [
             {
               "ty": "press",
-              "l": "NHK 主要ニュース"
+              "l": "NHK"
             }
           ]
         },
         {
-          "t": "気象庁は、千島海溝・日本海溝沿いでは巨大地震の発生する可能性が普段より高まっていると発表した。",
-          "span": "気象庁は千島海溝・日本海溝沿いでは巨大地震の発生する可能性がふだんより高まっているとして",
+          "t": "男子レースの4区において埼玉栄が首位を守り、2位に洛南がついている",
+          "span": "埼玉栄が首位守り4区へ 2位 洛南",
           "src": [
             {
               "ty": "press",
-              "l": "NHK 主要ニュース"
+              "l": "NHK"
             }
           ]
         },
         {
-          "t": "気象庁は「北海道・三陸沖後発地震注意情報」を発表した。",
-          "span": "「北海道・三陸沖後発地震注意情報」を発表しています",
+          "t": "前年の男子大会において、福島の学法石川が大会新記録で優勝し、洛南が準優勝だった",
+          "span": "去年、大会新記録での優勝を果たした福島の学法石川や準優勝だった",
           "src": [
             {
               "ty": "press",
-              "l": "NHK 主要ニュース"
+              "l": "NHK"
+            }
+          ]
+        },
+        {
+          "t": "女子の全国高校駅伝で長野東が大会新記録で3連覇を果たした",
+          "span": "長野東が大会新で３連覇",
+          "src": [
+            {
+              "ty": "wire",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "女子の全国高校駅伝における長野東の3連覇は史上2校目の記録である",
+          "span": "史上２校目の３連覇を果たした",
+          "src": [
+            {
+              "ty": "wire",
+              "l": "時事ドットコム"
             }
           ]
         }
       ],
       "positions": [],
-      "consensus": "18日に北海道東方沖で大地震が発生し、気象庁は千島海溝・日本海溝沿いで巨大地震の可能性が高まったとして「北海道・三陸沖後発地震注意情報」を発表した。これを受け、すぐに避難できる準備や、地震が続発しやすいため備えをすることが呼びかけられている。",
-      "note": "プライバシー配慮のため、被害者や容疑者の実名は伏せられています。",
+      "consensus": "全国高校駅伝の女子は長野東が大会新記録で史上2校目の3連覇を達成し、男子レースが開催中であるという点で事実の合意が成立している。",
+      "note": "事実合意型の記事のため positions は空配列。",
       "audit": {
-        "changed": false,
-        "issues": []
+        "changed": true,
+        "issues": [
+          "issueの表現をより中立でテキストに沿った形に微修正",
+          "factsの2番目の文言をテキストの主語・述語の関係により忠実に修正"
+        ]
       }
     },
     {
-      "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "slug": "RomaniaaccusesRussiaofat",
-      "independentSources": 3,
+      "headline": "Police officers injured as Israel anti-government protests turn violent",
+      "slug": "PoliceofficersinjuredasI",
+      "independentSources": 2,
       "sources": [
-        "NHK 主要ニュース",
         "BBC World",
         "Al Jazeera"
       ],
       "links": [
         {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94441"
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss"
         }
       ],
-      "issue": "ルーマニア沖での商船攻撃の責任はロシアにあるのか、およびキューバ・米国の緊張はどのように評価されるべきか",
+      "issue": "イスラエルの新政府に対する反政府デモおよび治安対応をめぐる事実関係",
       "stasis": "事実",
       "facts": [
         {
-          "t": "ルーマニア沖の黒海で3隻の商船が無人機による攻撃を受けた",
-          "span": "ルーマニア沖の黒海であわせて3隻の商船が無人機による攻撃を受け",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "当該攻撃により1人が行方不明になっている",
-          "span": "1人が行方不明になっていて",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "ウクライナを支援する国々に対するロシアの動きをめぐり、ヨーロッパ全体で懸念が高まっている",
-          "span": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+          "t": "テルアビブで数千人が反政府デモに参加した",
+          "span": "Thousands took to the streets in Tel Aviv",
           "src": [
             {
               "ty": "press",
               "l": "BBC World"
             }
           ]
+        },
+        {
+          "t": "米国務省がソマリア難民が米国に対してテロの脅威をもたらす可能性があると主張した",
+          "span": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "新政府に対する抗議デモに数千人が参加した",
+          "span": "Thousands join Israel’s biggest protest yet against new government",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "t": "デモにおいて警察官29人が負傷し、20人以上が逮捕された",
+          "span": "Police say 29 officers injured and more than 20 people arrested",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "t": "デモ参加者がたき火を焚き、高速道路を封鎖した",
+          "span": "demonstrators light bonfires and block a highway",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
         }
       ],
       "positions": [],
-      "consensus": "ルーマニア沖での商船攻撃や欧州の懸念、キューバと米国の緊張に関する各報道の事実関係については異議が示されていない。",
-      "note": "黒海での商船攻撃に関する報道（NHK、BBC）と、キューバ・米国間の緊張に関する報道（Al Jazeera）という複数の異なる事案が含まれている。",
+      "consensus": "イスラエルでの反政府デモの発生、警察官の負傷や逮捕者が出たという事実、および米国務省によるソマリア難民に関する言及についての報道が含まれている。",
+      "note": "複数トピック（イスラエルのデモとソマリア難民問題）が混在している事実合意型の記事群。元テキストに記述のない「元首相の呼びかけによりデモが行われた」という因果関係の事実は削除した。",
       "audit": {
         "changed": true,
         "issues": [
-          "issueの問いが価値判断を先取りする形（適切に管理されているか）になっていたため、中立的な対立軸に修正した。",
-          "BBCの「ヨーロッパ全体で懸念が高まっている」という事実記述がpositionsに漏れていたため、factsに追加した。",
-          "ルーマニア大統領のstanceを「attack」から一般的な主張を表す「pro」へ修正した。"
+          "元テキストの \"following calls from the former prime minister Benjamin Netanyahu\" は文脈上、ネタニヤフ現首相（元首相）がデモを呼びかけたのではなく、別の文脈（または過去の呼びかけ等）への言及であり因果関係の解釈に踏み込んでいたため事実欄から削除した。",
+          "issueの文言を「妥当か」という評価の問いから事実関係の確認に変更した。"
         ]
       }
     }
