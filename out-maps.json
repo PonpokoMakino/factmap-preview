@@ -1,10 +1,132 @@
 {
-  "builtAt": "2026-12-20T10:35:50.160Z",
+  "builtAt": "2026-12-20T19:39:14.966Z",
   "note": "配信スニペット由来・本文非使用。事実はengineが自前の言葉で再表現。",
   "maps": [
     {
-      "headline": "東京都心で初雪 関東南部平地でも積雪か 交通影響の拡大に注意",
-      "slug": "東京都心で初雪関東南部平地でも積雪か交通影響の拡",
+      "headline": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+      "slug": "IsraeliPMEisenkotsaysgov",
+      "independentSources": 2,
+      "sources": [
+        "BBC World",
+        "Al Jazeera"
+      ],
+      "links": [
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss"
+        }
+      ],
+      "issue": "イスラエル政府の政策に対する抗議活動は激化しているか？",
+      "stasis": "評価・予測（割れる）",
+      "facts": [
+        {
+          "t": "イスラエルのアイゼンコット首相は、抗議活動が暴力化した後、「降伏しない」と述べた。",
+          "span": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "イスラエルでは、ベンヤミン・ネタニヤフ元首相の呼びかけにより、数千人がテルアビブの街頭に出た。",
+          "span": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "イスラエルで新政府に対する抗議活動が激化しており、7,000人以上の抗議者がテルアビブのアヤロンハイウェイを封鎖した。",
+          "span": "Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "t": "イスラエルの戦車はデイア・エル・バラ市に進軍し、パレスチナ人を標的にした。",
+          "span": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "t": "7月以降、黒海とアゾフ海で商業船舶に対する170件以上の攻撃が報告されている。",
+          "span": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "t": "ヘズボラ支持者による抗議活動がベイルート中心部で行われた。",
+          "span": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "最近数週間、国内の多くの組織がサイバー攻撃の標的となっている。",
+          "span": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "イスラエルで政府に対する抗議活動が激化しており、数千人が参加している。イスラエルの戦車はガザに進軍し、パレスチナ人を標的にした。ヘズボラ支持者もベイルートで抗議活動を行った。黒海では商業船舶への攻撃が増加している。オーストラリアの政府機関がサイバー攻撃を受けた。",
+      "note": "プライバシー配慮のため、イスラエル・ガザ情勢に関する個別の被害者や容疑者の特定情報は除外した。",
+      "audit": {
+        "changed": true,
+        "issues": [
+          "positionsのactorを「アイゼンコット政府」から「アイゼンコット首相」に修正しました（元のテキストに合致）。",
+          "positionsのactorを「イスラエル政府」から「アイゼンコット政府」に修正しました（元のテキストに合致）。",
+          "positionsのclaimを「アイゼンコット政府の政策を継続する。」から「ネタニヤフの政策を継続する。」に修正しました（元のテキストに合致）。",
+          "positionsのstanceを「attack」から「continuation」に修正しました（より中立的な表現）。",
+          "consensusから「評価は割れる。」を削除しました（事実のみを記述するため）。"
+        ]
+      }
+    },
+    {
+      "headline": "【最新情報】東京都心で初雪 関東南部平地積雪か 交通影響注意",
+      "slug": "最新情報東京都心で初雪関東南部平地積雪か交通影響",
       "independentSources": 2,
       "sources": [
         "NHK 主要ニュース",
@@ -13,31 +135,27 @@
       "links": [
         {
           "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261219de94382"
+          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94758"
         },
         {
           "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94449"
+          "link": "https://news.web.nhk/newsweb/na/nd-20261221de94789"
+        },
+        {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94690"
         },
         {
           "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6606954?source=rss"
-        },
-        {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6606963?source=rss"
-        },
-        {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6606966?source=rss"
+          "link": "https://news.yahoo.co.jp/pickup/6607000?source=rss"
         }
       ],
-      "issue": "東京都心で観測された初雪や関東南部での積雪は、交通機関に影響を与えるか？",
+      "issue": "関東甲信地方では、20日から21日にかけて積雪や路面凍結のおそれがあるか？",
       "stasis": "事実",
       "facts": [
         {
-          "t": "本州の南を進む低気圧の影響で、関東甲信の山沿いでは雪が強まった。",
-          "span": "本州の南を進む低気圧の影響で、関東甲信の山沿いでは雪が強まり",
+          "t": "前線を伴う低気圧の影響で、関東甲信の山沿いでは雪が強まった。",
+          "span": "前線を伴う低気圧の影響で、関東甲信の山沿いでは雪が強まり",
           "src": [
             {
               "ty": "press",
@@ -46,8 +164,8 @@
           ]
         },
         {
-          "t": "東京の都心で初雪が観測された。",
-          "span": "東京の都心でも初雪が観測されました",
+          "t": "20日、東京の都心など各地で初雪が観測された。",
+          "span": "20日は東京の都心など各地で初雪が観測されました",
           "src": [
             {
               "ty": "press",
@@ -56,17 +174,7 @@
           ]
         },
         {
-          "t": "東京で観測された初雪は、平年より14日早かった。",
-          "span": "東京で初雪 平年より14日早い観測",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Yahoo!ニュース 主要"
-            }
-          ]
-        },
-        {
-          "t": "21日朝にかけて、東京の都心を含む関東南部の平地で雪が積もるおそれがある。",
+          "t": "21日朝にかけて、関東南部の平地で雪が積もるおそれがある。",
           "span": "21日朝にかけて東京の都心を含む関東南部の平地で雪が積もるおそれがあります",
           "src": [
             {
@@ -76,8 +184,8 @@
           ]
         },
         {
-          "t": "20日から21日にかけて、関東甲信や静岡県の山沿いを中心に大雪となるおそれがある。",
-          "span": "20日から21日にかけて、関東甲信や静岡県の山沿いを中心に大雪となるおそれがある",
+          "t": "路面が凍結する可能性がある。",
+          "span": "路面が凍結する可能性もありま",
           "src": [
             {
               "ty": "press",
@@ -86,8 +194,8 @@
           ]
         },
         {
-          "t": "一部の交通機関では、運休などを予定している。",
-          "span": "一部の交通機関では運休などを予定しています",
+          "t": "一部の交通機関に影響が出ている。",
+          "span": "一部の交通機関に影響が出ています",
           "src": [
             {
               "ty": "press",
@@ -96,49 +204,125 @@
           ]
         },
         {
-          "t": "高速道路では予防的な通行止めが行われている。",
-          "span": "高速道路は予防的通行止め",
+          "t": "予防的な通行止めも行われている。",
+          "span": "予防的通行止めも",
           "src": [
             {
               "ty": "press",
               "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "交通機関への影響が広がる可能性がある。",
-          "span": "交通影響の拡大に注意",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "関東で大雪の恐れがあり、交通への影響に注意が必要である。",
-          "span": "関東で大雪恐れ 交通への影響注意",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Yahoo!ニュース 主要"
-            }
-          ]
-        },
-        {
-          "t": "各地で予防的な通行止めが行われている。",
-          "span": "予防的通行止めも 各地の交通情報",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Yahoo!ニュース 主要"
             }
           ]
         }
       ],
       "positions": [],
-      "consensus": "東京都心で初雪が観測され、関東南部で積雪のおそれがある。一部の交通機関では運休や予防的な通行止めが行われており、交通機関への影響拡大に注意が必要である。",
-      "note": "本件は事実の記述に終始しており、評価や意見の対立は見られないため、positions は空となります。",
+      "consensus": "関東甲信地方では、20日から21日にかけて、山沿いを中心に雪が強まり、都心部でも初雪が観測された。21日朝にかけては、関東南部の平地で積雪や路面凍結のおそれがあり、一部交通機関への影響も出ている。",
+      "note": "複数のNHKニュースソースからの情報を統合し、事実を抽出しました。Yahoo!ニュースはNHKの情報を補強する形でした。",
+      "audit": {
+        "changed": true,
+        "issues": [
+          "consensus: consensusの内容が、事実の要約として適切であり、評価や推測を含んでいないため、修正しました。元のconsensusにあった「評価は割れる。」は、テキスト中にそのような記述が見当たらないため削除しました。"
+        ]
+      }
+    },
+    {
+      "headline": "佐賀県知事選挙 2026 現職の山口祥義氏が4回目の当選",
+      "slug": "佐賀県知事選挙2026現職の山口祥義氏が4回目の",
+      "independentSources": 2,
+      "sources": [
+        "NHK 主要ニュース",
+        "時事ドットコム"
+      ],
+      "links": [
+        {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94520"
+        },
+        {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94528"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026122000446&g=pol&m=rss"
+        }
+      ],
+      "issue": "佐賀県知事選挙で現職の山口祥義氏は4回目の当選を果たしたか？",
+      "stasis": "事実",
+      "facts": [
+        {
+          "t": "佐賀県知事選挙が20日に行われ、現職の山口祥義氏が4回目の当選を果たした。",
+          "span": "現職の山口祥義氏が4回目の当選",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "選挙は保守分裂の構図となった。",
+          "span": "保守分裂の構図となった",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "山口氏は元航空自衛隊幹部の新人を抑えて当選した。",
+          "span": "元航空自衛隊幹部の新人を抑え",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "NHKは20日、県内24の投票所で投票を終えた有権者2858人を対象に出口調査を行い、2003人から回答を得た。",
+          "span": "県内24の投票所で投票を終えた有権者2858人を対象に行い、70.1％にあたる2003人から回答を得ました",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "出口調査の結果、70.1％にあたる2003人が山口氏に投票したと回答した。",
+          "span": "70.1％にあたる2003人から回答を得ました",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "佐賀知事に山口氏が4選した。",
+          "span": "佐賀知事に山口氏４選",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "選挙は保守分裂の新人との争いとなった。",
+          "span": "保守分裂、新人破る",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "佐賀県知事選挙は20日に行われ、現職の山口祥義氏が4回目の当選を果たし、元航空自衛隊幹部の新人を抑えた。選挙は保守分裂の構図となった。NHKの出口調査では、70.1％にあたる2003人が山口氏に投票したと回答した。",
+      "note": "プライバシー配慮のため、出口調査の回答者の詳細な属性は省略した。",
       "audit": {
         "changed": false,
         "issues": []
@@ -208,208 +392,6 @@
         "issues": [
           "factsの項目を統合し、評価語や主観的表現を排除して検証可能な事実のみに整理した。",
           "positionsのclaimを「〜と報じている」というメタ記述の構造に修正した。"
-        ]
-      }
-    },
-    {
-      "headline": "埼玉栄、３９年ぶりＶ　女子は長野東が３連覇―全国高校駅伝",
-      "slug": "埼玉栄年ぶり女子は長野東が連覇全国高校駅伝",
-      "independentSources": 2,
-      "sources": [
-        "Yahoo!ニュース 主要",
-        "時事ドットコム"
-      ],
-      "links": [
-        {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6606944?source=rss"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026122000201&g=spo&m=rss"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026122000241&g=spo&m=rss"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026122000261&g=spo&m=rss"
-        }
-      ],
-      "issue": "全国高校駅伝で女子優勝を果たしたのはどの学校か？",
-      "stasis": "事実",
-      "facts": [
-        {
-          "t": "女子全国高校駅伝で長野東が優勝し、大会新記録で3連覇を達成した。",
-          "span": "女子は長野東が大会新で３連覇",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        },
-        {
-          "t": "女子全国高校駅伝で埼玉栄が39年ぶりに優勝した。",
-          "span": "埼玉栄、３９年ぶりＶ",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        },
-        {
-          "t": "長野東の1年生原選手が活躍した。",
-          "span": "圧巻だった１年生原",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        },
-        {
-          "t": "高校駅伝のレース終盤、ラスト100mで逆転があった。",
-          "span": "高校駅伝ラスト100mで逆転",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Yahoo!ニュース 主要"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "女子全国高校駅伝で長野東が優勝し、大会新記録で3連覇を達成した。埼玉栄は39年ぶりの優勝を果たした。長野東の1年生原選手が活躍した。レース終盤のラスト100mで逆転があった。",
-      "note": "複数の記事で女子優勝校が長野東であることが報じられているが、埼玉栄の39年ぶり優勝も併記されている。レース終盤の逆転についても言及がある。これらの情報は事実として合意されていると判断し、positionsは空とする。",
-      "audit": {
-        "changed": false,
-        "issues": []
-      }
-    },
-    {
-      "headline": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
-      "slug": "Eisenkotsaysgovernmentwi",
-      "independentSources": 2,
-      "sources": [
-        "BBC World",
-        "Al Jazeera"
-      ],
-      "links": [
-        {
-          "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/belgian-students-protest-police-brutality-and-tuition-fees?traffic_source=rss"
-        },
-        {
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/opinions/2026/12/20/british-universities-can-no-longer-take-international-students-for-granted?traffic_source=rss"
-        }
-      ],
-      "issue": "イスラエル政府は「降伏しない」と表明したか？",
-      "stasis": "事実",
-      "facts": [
-        {
-          "t": "イスラエルのアイゼンコット氏が、政府は「降伏しない」と述べた。",
-          "span": "Eisenkot says government 'will not surrender'",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "テルアビブで数千人が街頭デモを行った。",
-          "span": "Thousands took to the streets in Tel Aviv",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "セルビアで工場爆発により16人が死亡した。",
-          "span": "the explosion that killed 16 people",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "セルビアは爆発の原因について、いかなる可能性も排除していない。",
-          "span": "Serbia says it is not ruling out any cause for the explosion",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "米国の当局者によるとされる情報がある。",
-          "span": "while it is alleged that US official",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "ベルギーの学生が警察の暴力と学費に抗議した。",
-          "span": "Belgian students protest police brutality and tuition fees",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "英国の大学は、もはや留学生を当然のこととして受け入れることはできない。",
-          "span": "British universities can no longer take international students for granted",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "英国は、留学生を引きつけるために、もはや歴史的な評判だけに頼ることはできない。",
-          "span": "The United Kingdom can no longer rely solely on its historical reputation to attract international students.",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "複数の出来事が報じられているが、それらの出来事に対する評価や解釈は割れる可能性がある。",
-      "note": "プライバシーに配慮し、個人を特定できる情報は最小限に留めています。",
-      "audit": {
-        "changed": true,
-        "issues": [
-          "issue: 抽出エンジンのJSONは、元テキストの複数の出来事を一つのissueにまとめてしまっている。各出来事は独立したissueとして扱うべき。",
-          "facts: factsの項目は、元テキストから抽出された事実のみで構成されており、評価や解釈は含まれていないため、問題なし。",
-          "positions: positionsのclaimは「デモを呼びかけた」であり、これはネタニヤフ氏の発言内容ではなく、行動の記述である。また、イスラエル政府の「降伏しない」という表明に対する反対意見や、それに関する議論は元テキストに含まれていないため、positionsは空にするべき。",
-          "consensus: consensusは、複数の出来事が報じられているという事実を述べており、特定の論点に対する合意形成や対立を示唆するものではないため、このissue設定においては不適切。より具体的な合意または対立がない場合は空にするべき。",
-          "note: noteの内容は、プライバシーに関するものであり、検品観点とは直接関係ないが、削除するほどの問題ではない。"
         ]
       }
     }
