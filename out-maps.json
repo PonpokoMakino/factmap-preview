@@ -1,10 +1,10 @@
 {
-  "builtAt": "2026-12-20T04:52:39.991Z",
+  "builtAt": "2026-12-20T10:35:50.160Z",
   "note": "配信スニペット由来・本文非使用。事実はengineが自前の言葉で再表現。",
   "maps": [
     {
-      "headline": "雪 首都圏の鉄道など交通機関に影響 高速道路は予防的通行止め",
-      "slug": "雪首都圏の鉄道など交通機関に影響高速道路は予防的",
+      "headline": "東京都心で初雪 関東南部平地でも積雪か 交通影響の拡大に注意",
+      "slug": "東京都心で初雪関東南部平地でも積雪か交通影響の拡",
       "independentSources": 2,
       "sources": [
         "NHK 主要ニュース",
@@ -20,20 +20,24 @@
           "link": "https://news.web.nhk/newsweb/na/nd-20261220de94449"
         },
         {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94497"
+          "source": "Yahoo!ニュース 主要",
+          "link": "https://news.yahoo.co.jp/pickup/6606954?source=rss"
         },
         {
           "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6606927?source=rss"
+          "link": "https://news.yahoo.co.jp/pickup/6606963?source=rss"
+        },
+        {
+          "source": "Yahoo!ニュース 主要",
+          "link": "https://news.yahoo.co.jp/pickup/6606966?source=rss"
         }
       ],
-      "issue": "関東甲信や東京23区を含む関東南部の平地における大雪と交通機関への影響",
+      "issue": "東京都心で観測された初雪や関東南部での積雪は、交通機関に影響を与えるか？",
       "stasis": "事実",
       "facts": [
         {
-          "t": "本州の南を進む低気圧の影響で、21日朝にかけて関東甲信や静岡県の山沿いを中心に大雪となり、東京23区を含む関東南部の平地でも雪が積もるおそれがある",
-          "span": "本州の南を進む低気圧の影響で、これから21日朝にかけて、関東甲信や静岡県の山沿いを中心に大雪となり、東京23区を含む関東南部の平地でも雪が積もるおそれがあります",
+          "t": "本州の南を進む低気圧の影響で、関東甲信の山沿いでは雪が強まった。",
+          "span": "本州の南を進む低気圧の影響で、関東甲信の山沿いでは雪が強まり",
           "src": [
             {
               "ty": "press",
@@ -42,8 +46,8 @@
           ]
         },
         {
-          "t": "気象庁は積雪や路面の凍結による交通への影響について注意を呼びかけている",
-          "span": "気象庁は積雪や路面の凍結による交通",
+          "t": "東京の都心で初雪が観測された。",
+          "span": "東京の都心でも初雪が観測されました",
           "src": [
             {
               "ty": "press",
@@ -52,7 +56,37 @@
           ]
         },
         {
-          "t": "大雪のおそれがあることを受けて、一部の交通機関で運休などが予定され、高速道路では予防的通行止めが実施されている",
+          "t": "東京で観測された初雪は、平年より14日早かった。",
+          "span": "東京で初雪 平年より14日早い観測",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Yahoo!ニュース 主要"
+            }
+          ]
+        },
+        {
+          "t": "21日朝にかけて、東京の都心を含む関東南部の平地で雪が積もるおそれがある。",
+          "span": "21日朝にかけて東京の都心を含む関東南部の平地で雪が積もるおそれがあります",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "20日から21日にかけて、関東甲信や静岡県の山沿いを中心に大雪となるおそれがある。",
+          "span": "20日から21日にかけて、関東甲信や静岡県の山沿いを中心に大雪となるおそれがある",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "一部の交通機関では、運休などを予定している。",
           "span": "一部の交通機関では運休などを予定しています",
           "src": [
             {
@@ -60,18 +94,54 @@
               "l": "NHK 主要ニュース"
             }
           ]
+        },
+        {
+          "t": "高速道路では予防的な通行止めが行われている。",
+          "span": "高速道路は予防的通行止め",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "交通機関への影響が広がる可能性がある。",
+          "span": "交通影響の拡大に注意",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "関東で大雪の恐れがあり、交通への影響に注意が必要である。",
+          "span": "関東で大雪恐れ 交通への影響注意",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Yahoo!ニュース 主要"
+            }
+          ]
+        },
+        {
+          "t": "各地で予防的な通行止めが行われている。",
+          "span": "予防的通行止めも 各地の交通情報",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Yahoo!ニュース 主要"
+            }
+          ]
         }
       ],
       "positions": [],
-      "consensus": "本州の南を進む低気圧の影響により、関東甲信や静岡県の山沿いおよび関東南部の平地で大雪や積雪のおそれがあり、交通機関への影響や予防的通行止めが予定・実施されているという事実について合意している。",
-      "note": "事実合意型のニュース記事であるため、positionsは空配列とした。",
+      "consensus": "東京都心で初雪が観測され、関東南部で積雪のおそれがある。一部の交通機関では運休や予防的な通行止めが行われており、交通機関への影響拡大に注意が必要である。",
+      "note": "本件は事実の記述に終始しており、評価や意見の対立は見られないため、positions は空となります。",
       "audit": {
-        "changed": true,
-        "issues": [
-          "issueの表現が「〜は適切か」と評価的だったため、中立的な事実の問いに修正した。",
-          "factsの1つ目と2つ目の内容は重複しているため、元テキストのつながりに合わせて1つに統合した。",
-          "factsの高速道路の通行止めに関する項目で、spanが途切れていたため修正し、関連する運休予定の項目と統合した。"
-        ]
+        "changed": false,
+        "issues": []
       }
     },
     {
@@ -142,17 +212,17 @@
       }
     },
     {
-      "headline": "【配信中】全国高校駅伝 男子 埼玉栄が首位守り4区へ 2位 洛南",
-      "slug": "配信中全国高校駅伝男子埼玉栄が首位守り4区へ2位",
+      "headline": "埼玉栄、３９年ぶりＶ　女子は長野東が３連覇―全国高校駅伝",
+      "slug": "埼玉栄年ぶり女子は長野東が連覇全国高校駅伝",
       "independentSources": 2,
       "sources": [
-        "NHK 主要ニュース",
+        "Yahoo!ニュース 主要",
         "時事ドットコム"
       ],
       "links": [
         {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94495"
+          "source": "Yahoo!ニュース 主要",
+          "link": "https://news.yahoo.co.jp/pickup/6606944?source=rss"
         },
         {
           "source": "時事ドットコム",
@@ -160,77 +230,68 @@
         },
         {
           "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026122000197&g=flash&m=rss"
+          "link": "https://www.jiji.com/jc/article?k=2026122000241&g=spo&m=rss"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026122000261&g=spo&m=rss"
         }
       ],
-      "issue": "全国高校駅伝の女子において長野東が3連覇を達成したか",
+      "issue": "全国高校駅伝で女子優勝を果たしたのはどの学校か？",
       "stasis": "事実",
       "facts": [
         {
-          "t": "男子の全国高校駅伝のレースが京都で行われている",
-          "span": "男子のレースが行われています",
+          "t": "女子全国高校駅伝で長野東が優勝し、大会新記録で3連覇を達成した。",
+          "span": "女子は長野東が大会新で３連覇",
           "src": [
             {
               "ty": "press",
-              "l": "NHK"
-            }
-          ]
-        },
-        {
-          "t": "男子レースの4区において埼玉栄が首位を守り、2位に洛南がついている",
-          "span": "埼玉栄が首位守り4区へ 2位 洛南",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK"
-            }
-          ]
-        },
-        {
-          "t": "前年の男子大会において、福島の学法石川が大会新記録で優勝し、洛南が準優勝だった",
-          "span": "去年、大会新記録での優勝を果たした福島の学法石川や準優勝だった",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK"
-            }
-          ]
-        },
-        {
-          "t": "女子の全国高校駅伝で長野東が大会新記録で3連覇を果たした",
-          "span": "長野東が大会新で３連覇",
-          "src": [
-            {
-              "ty": "wire",
               "l": "時事ドットコム"
             }
           ]
         },
         {
-          "t": "女子の全国高校駅伝における長野東の3連覇は史上2校目の記録である",
-          "span": "史上２校目の３連覇を果たした",
+          "t": "女子全国高校駅伝で埼玉栄が39年ぶりに優勝した。",
+          "span": "埼玉栄、３９年ぶりＶ",
           "src": [
             {
-              "ty": "wire",
+              "ty": "press",
               "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "長野東の1年生原選手が活躍した。",
+          "span": "圧巻だった１年生原",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "高校駅伝のレース終盤、ラスト100mで逆転があった。",
+          "span": "高校駅伝ラスト100mで逆転",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Yahoo!ニュース 主要"
             }
           ]
         }
       ],
       "positions": [],
-      "consensus": "全国高校駅伝の女子は長野東が大会新記録で史上2校目の3連覇を達成し、男子レースが開催中であるという点で事実の合意が成立している。",
-      "note": "事実合意型の記事のため positions は空配列。",
+      "consensus": "女子全国高校駅伝で長野東が優勝し、大会新記録で3連覇を達成した。埼玉栄は39年ぶりの優勝を果たした。長野東の1年生原選手が活躍した。レース終盤のラスト100mで逆転があった。",
+      "note": "複数の記事で女子優勝校が長野東であることが報じられているが、埼玉栄の39年ぶり優勝も併記されている。レース終盤の逆転についても言及がある。これらの情報は事実として合意されていると判断し、positionsは空とする。",
       "audit": {
-        "changed": true,
-        "issues": [
-          "issueの表現をより中立でテキストに沿った形に微修正",
-          "factsの2番目の文言をテキストの主語・述語の関係により忠実に修正"
-        ]
+        "changed": false,
+        "issues": []
       }
     },
     {
-      "headline": "Police officers injured as Israel anti-government protests turn violent",
-      "slug": "PoliceofficersinjuredasI",
+      "headline": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "slug": "Eisenkotsaysgovernmentwi",
       "independentSources": 2,
       "sources": [
         "BBC World",
@@ -243,18 +304,32 @@
         },
         {
           "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss"
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/belgian-students-protest-police-brutality-and-tuition-fees?traffic_source=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/opinions/2026/12/20/british-universities-can-no-longer-take-international-students-for-granted?traffic_source=rss"
         }
       ],
-      "issue": "イスラエルの新政府に対する反政府デモおよび治安対応をめぐる事実関係",
+      "issue": "イスラエル政府は「降伏しない」と表明したか？",
       "stasis": "事実",
       "facts": [
         {
-          "t": "テルアビブで数千人が反政府デモに参加した",
+          "t": "イスラエルのアイゼンコット氏が、政府は「降伏しない」と述べた。",
+          "span": "Eisenkot says government 'will not surrender'",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "テルアビブで数千人が街頭デモを行った。",
           "span": "Thousands took to the streets in Tel Aviv",
           "src": [
             {
@@ -264,8 +339,8 @@
           ]
         },
         {
-          "t": "米国務省がソマリア難民が米国に対してテロの脅威をもたらす可能性があると主張した",
-          "span": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+          "t": "セルビアで工場爆発により16人が死亡した。",
+          "span": "the explosion that killed 16 people",
           "src": [
             {
               "ty": "press",
@@ -274,8 +349,28 @@
           ]
         },
         {
-          "t": "新政府に対する抗議デモに数千人が参加した",
-          "span": "Thousands join Israel’s biggest protest yet against new government",
+          "t": "セルビアは爆発の原因について、いかなる可能性も排除していない。",
+          "span": "Serbia says it is not ruling out any cause for the explosion",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "米国の当局者によるとされる情報がある。",
+          "span": "while it is alleged that US official",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "ベルギーの学生が警察の暴力と学費に抗議した。",
+          "span": "Belgian students protest police brutality and tuition fees",
           "src": [
             {
               "ty": "press",
@@ -284,8 +379,8 @@
           ]
         },
         {
-          "t": "デモにおいて警察官29人が負傷し、20人以上が逮捕された",
-          "span": "Police say 29 officers injured and more than 20 people arrested",
+          "t": "英国の大学は、もはや留学生を当然のこととして受け入れることはできない。",
+          "span": "British universities can no longer take international students for granted",
           "src": [
             {
               "ty": "press",
@@ -294,8 +389,8 @@
           ]
         },
         {
-          "t": "デモ参加者がたき火を焚き、高速道路を封鎖した",
-          "span": "demonstrators light bonfires and block a highway",
+          "t": "英国は、留学生を引きつけるために、もはや歴史的な評判だけに頼ることはできない。",
+          "span": "The United Kingdom can no longer rely solely on its historical reputation to attract international students.",
           "src": [
             {
               "ty": "press",
@@ -305,13 +400,16 @@
         }
       ],
       "positions": [],
-      "consensus": "イスラエルでの反政府デモの発生、警察官の負傷や逮捕者が出たという事実、および米国務省によるソマリア難民に関する言及についての報道が含まれている。",
-      "note": "複数トピック（イスラエルのデモとソマリア難民問題）が混在している事実合意型の記事群。元テキストに記述のない「元首相の呼びかけによりデモが行われた」という因果関係の事実は削除した。",
+      "consensus": "複数の出来事が報じられているが、それらの出来事に対する評価や解釈は割れる可能性がある。",
+      "note": "プライバシーに配慮し、個人を特定できる情報は最小限に留めています。",
       "audit": {
         "changed": true,
         "issues": [
-          "元テキストの \"following calls from the former prime minister Benjamin Netanyahu\" は文脈上、ネタニヤフ現首相（元首相）がデモを呼びかけたのではなく、別の文脈（または過去の呼びかけ等）への言及であり因果関係の解釈に踏み込んでいたため事実欄から削除した。",
-          "issueの文言を「妥当か」という評価の問いから事実関係の確認に変更した。"
+          "issue: 抽出エンジンのJSONは、元テキストの複数の出来事を一つのissueにまとめてしまっている。各出来事は独立したissueとして扱うべき。",
+          "facts: factsの項目は、元テキストから抽出された事実のみで構成されており、評価や解釈は含まれていないため、問題なし。",
+          "positions: positionsのclaimは「デモを呼びかけた」であり、これはネタニヤフ氏の発言内容ではなく、行動の記述である。また、イスラエル政府の「降伏しない」という表明に対する反対意見や、それに関する議論は元テキストに含まれていないため、positionsは空にするべき。",
+          "consensus: consensusは、複数の出来事が報じられているという事実を述べており、特定の論点に対する合意形成や対立を示唆するものではないため、このissue設定においては不適切。より具体的な合意または対立がない場合は空にするべき。",
+          "note: noteの内容は、プライバシーに関するものであり、検品観点とは直接関係ないが、削除するほどの問題ではない。"
         ]
       }
     }
