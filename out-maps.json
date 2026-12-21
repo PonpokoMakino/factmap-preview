@@ -1,7 +1,92 @@
 {
-  "builtAt": "2026-12-21T08:26:00.600Z",
+  "builtAt": "2026-12-21T18:05:56.325Z",
   "note": "配信スニペット由来・本文非使用。事実はengineが自前の言葉で再表現。",
   "maps": [
+    {
+      "headline": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+      "slug": "UkrainesaysstrikesonPuti",
+      "independentSources": 3,
+      "sources": [
+        "時事ドットコム",
+        "BBC World",
+        "Al Jazeera"
+      ],
+      "links": [
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=20261221049730a&g=afp&m=rss"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss"
+        }
+      ],
+      "issue": "ウクライナ軍はクリミア橋への再攻撃を行ったか？",
+      "stasis": "事実",
+      "facts": [
+        {
+          "t": "ウクライナ軍はクリミア橋への再攻撃を行ったと発表した。",
+          "span": "クリミア橋に再攻撃",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "ウクライナ軍は、クリミア橋を「黒海の海底に沈める」と述べた。",
+          "span": "黒海の海底に沈める",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "クリミア橋への攻撃により、鉄道の運行が停止した。",
+          "span": "halted rail traffic",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "橋の構造に損傷がないか検査されている間、橋を渡るサービスが一時停止された。",
+          "span": "Services across the bridge have been suspended as officials inspect the structure for damage",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "イスラエルの元首相ベンヤミン・ネタニヤフは、アメリカの支援の有無にかかわらず、イランを攻撃するよう促している。",
+          "span": "Netanyahu says Israel must strike Iran ‘with or without the US’",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "ウクライナ軍はクリミア橋への再攻撃を行ったと発表し、鉄道運行が停止した。イスラエルの元首相ベンヤミン・ネタニヤフはイランへの攻撃を促している。",
+      "note": "入力記事は複数の独立したニュースをまとめたものであり、論点・事実・立場はそれぞれ個別に抽出された。",
+      "audit": {
+        "changed": false,
+        "issues": []
+      }
+    },
     {
       "headline": "陸自隊員らの私的「訓練」事件で、陸幕長は衛生課隊員が山中に呼び出され、暴行を目撃したと明らかにした",
       "slug": "陸自隊員らの私的訓練事件で陸幕長は衛生課隊員が山",
@@ -80,103 +165,29 @@
       }
     },
     {
-      "headline": "Kashmir’s papier-mache Christmas craft caught in crossfire of distant wars",
-      "slug": "KashmirspapiermacheChris",
-      "independentSources": 2,
-      "sources": [
-        "BBC World",
-        "Al Jazeera"
-      ],
-      "links": [
-        {
-          "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars?traffic_source=rss"
-        }
-      ],
-      "issue": "クリスマス休暇中の米国の旅行に嵐が混乱をもたらすか？",
-      "stasis": "事実",
-      "facts": [
-        {
-          "t": "米国ではクリスマス休暇中に旅行者が増加する時期に、雨、雪、強風を伴う嵐が予想されている。",
-          "span": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "嵐は米国のクリスマス旅行に問題を引き起こすと予想されている。",
-          "span": "Storm to cause 'problems with Christmas travel' in the US",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "カシミールのパピエ・マシェのクリスマス工芸品は、遠い戦争の交差点に巻き込まれている。",
-          "span": "Kashmir’s papier-mache Christmas craft caught in crossfire of distant wars",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "数十年にわたり、クリスマスの注文は係争地域の職人にとって重要な収入源となっていた。",
-          "span": "For decades, Christmas orders provided a crucial source of income for the disputed region&#039;s artisans.",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "米国ではクリスマス休暇中に旅行者が増加する時期に、雨、雪、強風を伴う嵐が予想されており、旅行に問題を引き起こす可能性がある。カシミールのパピエ・マシェのクリスマス工芸品は、遠い戦争の影響を受けており、数十年にわたり職人の収入源となっていた。",
-      "note": "カシミールに関する事実は、米国のクリスマス旅行への嵐の影響とは別のトピックである。",
-      "audit": {
-        "changed": false,
-        "issues": []
-      }
-    },
-    {
-      "headline": "蔵内氏、金銭授受疑惑を否定　海外視察「私に責任」―福岡県議会",
-      "slug": "蔵内氏金銭授受疑惑を否定海外視察私に責任福岡県議",
+      "headline": "関東甲信は積雪の残る地域も 引き続き交通影響などに注意",
+      "slug": "関東甲信は積雪の残る地域も引き続き交通影響などに",
       "independentSources": 2,
       "sources": [
         "NHK 主要ニュース",
-        "時事ドットコム"
+        "Yahoo!ニュース 主要"
       ],
       "links": [
         {
           "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94722"
+          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94758"
         },
         {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026122100739&g=pol&m=rss"
+          "source": "Yahoo!ニュース 主要",
+          "link": "https://news.yahoo.co.jp/pickup/6607110?source=rss"
         }
       ],
-      "issue": "福岡県議会の百条委員会における藏内前議長の証言は、公費不正支出や金銭授受疑惑を否定するものか？",
+      "issue": "関東甲信地方における積雪や路面凍結による交通への影響は継続するか？",
       "stasis": "事実",
       "facts": [
         {
-          "t": "福岡県議会の「百条委員会」で、藏内勇夫前議長の証人尋問が行われている。",
-          "span": "福岡県議会の海外活動で行われた公費の不正な支出や、正副議長ポストをめぐる金銭授受の問題を調べている「百条委員会」で、「県議会のドン」とも呼ばれた藏内勇夫前議長の証人尋問が行われています。",
+          "t": "前線を伴う低気圧の影響で、20日から21日にかけて関東甲信では山沿いを中心に雪が強まり、平地でも雪が降ったところがあった。",
+          "span": "20日から21日にかけて関東甲信では山沿いを中心に雪が強まり、平地でも雪が降ったところがありました",
           "src": [
             {
               "ty": "press",
@@ -185,80 +196,115 @@
           ]
         },
         {
-          "t": "藏内前議長は、海外視察における自身の責任を認めている。",
-          "span": "海外視察「私に責任」",
+          "t": "積雪の残る地域がある。",
+          "span": "積雪の残る地域がある",
           "src": [
             {
               "ty": "press",
-              "l": "時事ドットコム"
+              "l": "NHK 主要ニュース"
             }
           ]
-        }
-      ],
-      "positions": [],
-      "consensus": "福岡県議会の百条委員会で藏内前議長の証人尋問が行われている。藏内氏は海外視察における自身の責任を認めているが、金銭授受疑惑は否定している。不正支出についても言及している。",
-      "note": "速報中の情報であり、詳細は今後明らかになる可能性がある。",
-      "audit": {
-        "changed": true,
-        "issues": [
-          "fact[1].t の「自身の責任を認めている」は、元テキストの「私に責任」から直接導かれるため、評価混入ではないと判断。ただし、より具体的に「海外視察における自身の責任」と補足した。",
-          "position[1].claim の「（詳細は不明）」を削除し、事実のみを抽出した。元テキストの「不正な…」は、不正な支出について言及している事実を示すため、そのまま残した。",
-          "consensus の「詳細は不明である」を削除し、事実のみを抽出した。"
-        ]
-      }
-    },
-    {
-      "headline": "大坂被告、二審も懲役２０年　渋谷暴動事件―東京高裁",
-      "slug": "大坂被告二審も懲役年渋谷暴動事件東京高裁",
-      "independentSources": 2,
-      "sources": [
-        "Yahoo!ニュース 主要",
-        "時事ドットコム"
-      ],
-      "links": [
-        {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6607066?source=rss"
         },
         {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026122100632&g=soc&m=rss"
-        }
-      ],
-      "issue": "渋谷暴動事件の被告人に対する二審判決は懲役20年か？",
-      "stasis": "事実",
-      "facts": [
+          "t": "22日も厳しい冷え込みが予想されている。",
+          "span": "22日も厳しい冷え込みが予想されている",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
         {
-          "t": "渋谷暴動事件の被告人に対し、二審で懲役20年の判決が言い渡された。",
-          "span": "二審も懲役20年",
+          "t": "22日朝、関東内陸部では路面凍結に注意が必要である。",
+          "span": "22日朝 関東内陸部は路面凍結注意",
           "src": [
             {
               "ty": "press",
               "l": "Yahoo!ニュース 主要"
-            },
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        },
-        {
-          "t": "この判決は東京高等裁判所によって下された。",
-          "span": "東京高裁",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
             }
           ]
         }
       ],
       "positions": [],
-      "consensus": "渋谷暴動事件の被告人に対し、二審で懲役20年の判決が言い渡されたことは、東京高等裁判所によって下された。",
-      "note": "本件は、事件の性質上、プライバシーに配慮し、被告人の実名は伏せています。",
+      "consensus": "関東甲信地方では、20日から21日にかけての低気圧の影響で積雪があり、22日も厳しい冷え込みと路面凍結が予想されるため、引き続き交通への影響に注意が必要である。",
+      "note": "本件は事実の記述に留まり、評価や意見の対立は見られないため、positions は空となります。",
       "audit": {
         "changed": false,
         "issues": []
+      }
+    },
+    {
+      "headline": "European investigators to help Serbia establish cause of deadly explosion",
+      "slug": "Europeaninvestigatorstoh",
+      "independentSources": 2,
+      "sources": [
+        "BBC World",
+        "Al Jazeera"
+      ],
+      "links": [
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss"
+        }
+      ],
+      "issue": "セルビアでの爆発の原因究明に欧州の捜査支援は関与するか？",
+      "stasis": "事実",
+      "facts": [
+        {
+          "t": "欧州の捜査チームがセルビアの検察を支援する予定である。",
+          "span": "A team from Eurojust will help local prosecutors",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "捜査支援は、欧州各地からの破壊工作やドローン攻撃の可能性を比較検討するためである。",
+          "span": "compare suspected sabotage and drone attacks from elsewhere in Europe",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "ロシアがセルビアの工場爆発に関与したと非難されている。",
+          "span": "Russia accused of involvement in deadly Serbia factory blasts",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "t": "米国の情報機関が、ロシアの軍事情報機関をセルビアでの爆発事件と関連付けたと報じられている。",
+          "span": "US intelligence reportedly links Russia’s military intelligence agency to deadly blasts in Serbia",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "Eurojustの捜査支援は確定している。ロシアの関与については、Al Jazeeraが米情報機関の報道として報じているが、Eurojustの発表には含まれていない。",
+      "note": "プライバシー配慮のため、爆発の被害者や容疑者の特定情報は含んでいない。",
+      "audit": {
+        "changed": true,
+        "issues": [
+          "positionsのロシアのstanceを'attack'から'accused'に修正しました。元テキストは「非難されている」であり、断定的な攻撃の表明ではありません。",
+          "positionsの米国の情報機関のstanceを'attack'から'reportedly links'に修正しました。元テキストは「〜と報じられている」であり、断定的な攻撃の表明ではありません。"
+        ]
       }
     }
   ]
