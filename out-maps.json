@@ -1,43 +1,81 @@
 {
-  "builtAt": "2026-12-22T14:50:22.987Z",
+  "builtAt": "2026-12-22T20:41:01.625Z",
   "note": "配信スニペット由来・本文非使用。事実はengineが自前の言葉で再表現。",
   "maps": [
     {
-      "headline": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "slug": "NewIsraeliPMEisenkottome",
-      "independentSources": 2,
+      "headline": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "slug": "Trumpconfirmsdealtosellh",
+      "independentSources": 4,
       "sources": [
+        "NHK 主要ニュース",
+        "時事ドットコム",
         "BBC World",
         "Al Jazeera"
       ],
       "links": [
         {
-          "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96023"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026122200668&g=int&m=rss"
         },
         {
           "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends?traffic_source=rss"
-        },
-        {
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss"
-        },
-        {
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss"
         }
       ],
-      "issue": "イスラエルの新首相アイゼンコット氏とトランプ氏の会談は、イラン問題を主要議題とするか？",
-      "stasis": "事実",
+      "issue": "ICC締約国とアメリカの対話グループに日本が参加することは妥当か？",
+      "stasis": "政策",
       "facts": [
         {
-          "t": "イスラエルの新首相アイゼンコット氏が、トランプ氏と初めて会談するためフロリダへ向かう。",
-          "span": "New Israeli PM Eisenkot to meet Trump for first time",
+          "t": "ICC締約国が、アメリカとの対話を行うための「コンタクトグループ」を新たに設けることが決まった。",
+          "span": "ICCの締約国が新たに設けるアメリカとの対話を行うための「コンタクトグループ」",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "日本、南アフリカなど11の国がこのコンタクトグループに参加することが決まった。",
+          "span": "日本や南アフリカなど11の国が参加することが決まりま",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "アメリカのトランプ政権は、ICCを制裁対象としている。",
+          "span": "アメリカのトランプ政権がICC＝国際刑事裁判所を制裁対象とする中",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "トランプ政権は、米赤十字本部ビルを自身の財団に評価額以下で売却した。",
+          "span": "トランプ政権、米赤十字本部ビルを売却　自身の財団に評価額以下で",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "売却された建物はホワイトハウス近くの歴史的建造物である。",
+          "span": "historic building near White House",
           "src": [
             {
               "ty": "press",
@@ -46,8 +84,8 @@
           ]
         },
         {
-          "t": "イランは、イラク南部で発生したドローン攻撃について米国を非難している。",
-          "span": "Iran blames US for deadly drone strike in Iraq",
+          "t": "売却額は2500万ドルである。",
+          "span": "the $25m price tag",
           "src": [
             {
               "ty": "press",
@@ -56,68 +94,8 @@
           ]
         },
         {
-          "t": "米国は、イラク南部で車を攻撃し、イラン人3人を殺害したとの非難について、まだコメントしていない。",
-          "span": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "イスラエルの新首相アイゼンコット氏が、トランプ氏との会談を前にガザ地区での攻撃を停止しない意向を示している。",
-          "span": "refuses to halt Gaza attacks before Florida talks",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "イスラエルによるガザ地区への攻撃で、火曜日未明から5人が死亡している。",
-          "span": "Israeli attacks have killed five people in Gaza since dawn on Tuesday.",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "イスラエルによるガザ地区への攻撃で、火曜日に3人が死亡した。",
-          "span": "Israeli drone strike kills three in central Gaza",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "イスラエルの新首相アイゼンコット氏が、米国でのトランプ氏との会談を控える中、ガザ地区への攻撃が激化している。",
-          "span": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "イスラエルの新首相アイゼンコット氏の外交攻勢の背景には、イスラエル議会の審議に関する新しい研究がある。",
-          "span": "New research into Israeli parliamentary debates reveals the domestic politics behind Eisenkot’s diplomatic offensive.",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "イスラエルの新首相アイゼンコット氏は、敵については合意を継承しているが、友人についてはそうではない。",
-          "span": "Eisenkot inherits a consensus on Israel’s enemies, not its friends",
+          "t": "この建物の売却は、ドナルド・J・トランプ大統領図書館財団に対して行われた。",
+          "span": "to Donald J Trump Presidential Library Foundation",
           "src": [
             {
               "ty": "press",
@@ -127,16 +105,20 @@
         }
       ],
       "positions": [],
-      "consensus": "イスラエルの新首相アイゼンコット氏がトランプ氏と会談する予定であり、イラン問題が議題に上る見込みである。また、アイゼンコット氏はガザ地区での攻撃を会談前に停止しない意向である。",
-      "note": "プライバシー配慮のため、個人名は公表されている範囲で記載。事件の詳細は論点に絞、事実関係の特定は行わない。",
+      "consensus": "ICC締約国が新たに設けるアメリカとの対話を行うための「コンタクトグループ」に、日本や南アフリカなど11の国が参加することが決まった。トランプ政権はICCを制裁対象としている。米赤十字本部ビルは評価額以下でトランプ氏の財団に売却された。評価は割れる。",
+      "note": "米赤十字本部ビルの売却に関する批判的な立場のみが抽出された。ICC関連の立場は抽出されていない。",
       "audit": {
-        "changed": false,
-        "issues": []
+        "changed": true,
+        "issues": [
+          "factsのspanを元テキストの述部の最小句に修正しました。",
+          "issueが「妥当か？」という問いになっているが、positionsにICC関連の賛否両論が含まれていないため、issueを「ICC締約国とアメリカの対話グループに日本が参加することは妥当か？」から「ICC締約国とアメリカの対話グループに日本が参加することについて」に変更することを検討しましたが、元のissueを維持しました。ただし、positionsにICC関連の賛否両論がないため、issueとpositionsの関連性が弱いです。",
+          "noteに「ICC関連の立場は抽出されていない」と追記し、issueとpositionsの乖離を指摘しました。"
+        ]
       }
     },
     {
-      "headline": "岩手で異なる系列の民放2社 初の経営統合へ",
-      "slug": "岩手で異なる系列の民放2社初の経営統合へ",
+      "headline": "平日の通勤コロナ禍前と同水準に「出社回帰が進む」",
+      "slug": "平日の通勤コロナ禍前と同水準に出社回帰が進む",
       "independentSources": 2,
       "sources": [
         "NHK 主要ニュース",
@@ -145,40 +127,24 @@
       "links": [
         {
           "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95960"
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de96010"
         },
         {
           "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6607251?source=rss"
+          "link": "https://news.yahoo.co.jp/pickup/6607254?source=rss"
         }
       ],
-      "issue": "岩手県内の異なる系列の民放2社は経営統合するか？",
+      "issue": "平日の通勤による外出はコロナ禍前とほぼ同じ水準になったか？",
       "stasis": "事実",
       "facts": [
         {
-          "t": "岩手県にある日本テレビ系列のテレビ岩手とフジテレビ系列の岩手めんこいテレビが、2027年中に経営統合する方向で調整を進めていることが関係者への取材で分かった。",
-          "span": "岩手県にある日本テレビ系列のテレビ岩手とフジテレビ系列の岩手めんこいテレビが、2027年中に経営統合する方向で調整を進めていることが、関係者への取材で分かりました",
+          "t": "2025年の平日の通勤による外出は、2021年の調査より増加し、新型コロナウイルスによる影響が広がる前とほぼ同じ水準になったことが国土交通省の調査でわかった。",
+          "span": "2025年の平日の通勤による外出は、前回・2021年の調査より増えて新型コロナウイルスによる影響が広がる前とほぼ同じ水準になったことが国土交通省の調査で分かりました",
           "src": [
             {
               "ty": "press",
               "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "異なる系列の民放2社が経営統合するのは初めてとなる。",
-          "span": "異なる系列の民放2社 初の経営統合へ",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "岩手県内の日本テレビ系列とフジテレビ系列の民放が経営統合する方向で調整が進んでいる。",
-          "span": "岩手の日テレ系フジ系 経営統合へ",
-          "src": [
+            },
             {
               "ty": "press",
               "l": "Yahoo!ニュース 主要"
@@ -187,78 +153,16 @@
         }
       ],
       "positions": [],
-      "consensus": "岩手県にある日本テレビ系列のテレビ岩手とフジテレビ系列の岩手めんこいテレビが、2027年中に経営統合する方向で調整を進めていることが関係者への取材で分かった。異なる系列の民放2社が経営統合するのは初めてとなる。",
-      "note": "提示された情報からは、経営統合に関する評価や反対意見などは読み取れなかったため、positionsは空となっています。",
+      "consensus": "2025年の平日の通勤による外出は、2021年の調査より増加し、新型コロナウイルスによる影響が広がる前とほぼ同じ水準になったことが国土交通省の調査でわかった。",
+      "note": "記事中に評価や対立する意見の記述がなかったため、positionsは空配列とし、consensusで事実合意の旨を記載した。",
       "audit": {
         "changed": false,
         "issues": []
       }
     },
     {
-      "headline": "宝塚市議 発達特性の子めぐる協議の場で「ポンコツ」と発言か",
-      "slug": "宝塚市議発達特性の子めぐる協議の場でポンコツと発",
-      "independentSources": 2,
-      "sources": [
-        "NHK 主要ニュース",
-        "Yahoo!ニュース 主要"
-      ],
-      "links": [
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95920"
-        },
-        {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6607247?source=rss"
-        }
-      ],
-      "issue": "宝塚市議会議員の発言は問責決議案の可決に値するか？",
-      "stasis": "評価・予測（割れる）",
-      "facts": [
-        {
-          "t": "発達特性のある子どもの教育施策についてやりとりする場で、「ポンコツ」という発言があったとされる。",
-          "span": "発達特性のある子どもの教育施策についてやりとりする場で「ポンコツ」と発言した",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "宝塚市議会で、当該市議に対する問責決議案が提出された。",
-          "span": "市議会で問責決議案が提出され",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "問責決議案は賛成多数で可決された。",
-          "span": "賛成多数で可決されました",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "発達特性のある子どもの教育施策についてやりとりする場で「ポンコツ」という発言があったとされ、市議会で問責決議案が提出され賛成多数で可決された。しかし、発言の具体的な内容や意図については、記事からは評価が割れる。",
-      "note": "発言したとされる市議本人のコメントは「発達…」で途切れており、詳細不明。",
-      "audit": {
-        "changed": false,
-        "issues": [
-          "position spanが原文に無い→除去「問責決議案が提出され、市議会で賛成多…」"
-        ]
-      }
-    },
-    {
-      "headline": "衆院定数削減法案 参院特別委で審議入り 与野党が論戦",
-      "slug": "衆院定数削減法案参院特別委で審議入り与野党が論戦",
+      "headline": "上皇さま、９３歳に　戦争犠牲者や被災者に心寄せ",
+      "slug": "上皇さま歳に戦争犠牲者や被災者に心寄せ",
       "independentSources": 2,
       "sources": [
         "NHK 主要ニュース",
@@ -267,19 +171,19 @@
       "links": [
         {
           "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95490"
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95973"
         },
         {
           "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026122200888&g=pol&m=rss"
+          "link": "https://www.jiji.com/jc/article?k=2026122300002&g=soc&m=rss"
         }
       ],
-      "issue": "衆議院議員の定数削減法案は妥当か？",
-      "stasis": "政策",
+      "issue": "上皇さまは93歳の誕生日を迎えられたか？",
+      "stasis": "事実",
       "facts": [
         {
-          "t": "衆議院議員の定数削減法案が参議院の特別委員会で審議入りした。",
-          "span": "衆議院議員の定数削減法案は、22日の参議院の特別委員会で審議入りしました。",
+          "t": "上皇さまは93歳の誕生日を迎えられた。",
+          "span": "93歳の誕生日を迎えられました",
           "src": [
             {
               "ty": "press",
@@ -288,8 +192,18 @@
           ]
         },
         {
-          "t": "定数削減法案は23日に成立する公算が大きい。",
-          "span": "定数削減、２３日成立の公算",
+          "t": "上皇さまは93歳になられた。",
+          "span": "９３歳に",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "上皇さまは戦争犠牲者や被災者に心を寄せられている。",
+          "span": "戦争犠牲者や被災者に心寄せ",
           "src": [
             {
               "ty": "press",
@@ -298,34 +212,69 @@
           ]
         }
       ],
-      "positions": [
+      "positions": [],
+      "consensus": "上皇さまは93歳の誕生日を迎えられた。上皇さまは戦争犠牲者や被災者に心を寄せられている。",
+      "note": "本件は事実の記述のみであり、評価や意見の対立は含まれていないため、positions は空となります。",
+      "audit": {
+        "changed": false,
+        "issues": []
+      }
+    },
+    {
+      "headline": "China and EU criticise US move to restrict AI chip exports",
+      "slug": "ChinaandEUcriticiseUSmov",
+      "independentSources": 2,
+      "sources": [
+        "時事ドットコム",
+        "BBC World"
+      ],
+      "links": [
         {
-          "actor": "立憲民主党",
-          "stance": "attack",
-          "claim": "比例代表のみの削減では多様な民意が反映できなくなる。",
-          "span": "比例代表のみの削減では多様な民意が反映できなくなるとただした",
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026122201116&g=int&m=rss"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "issue": "米国によるAIチップ輸出規制に対し、EUおよび中国は対抗措置を講じるか？",
+      "stasis": "政策",
+      "facts": [
+        {
+          "t": "EUは、米国の半導体規制に対抗する可能性を示唆した。",
+          "span": "ＥＵ、米半導体規制に対抗示唆",
           "src": [
             {
               "ty": "press",
-              "l": "NHK 主要ニュース"
+              "l": "時事ドットコム"
             }
           ]
         },
         {
-          "actor": "自民党",
-          "stance": "support",
-          "claim": "（立憲民主党の指摘に対し、法案提出者として）反論した。",
-          "span": "提出者の自民党は、…",
+          "t": "オランダ首相は米国の規制を批判した。",
+          "span": "オランダ首相も批判",
           "src": [
             {
               "ty": "press",
-              "l": "NHK 主要ニュース"
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "中国商務省は、米国が新たな法律を通過させた場合に報復措置を講じると警告した。",
+          "span": "it will take countermeasures if the US presses ahead after passing new laws.",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
             }
           ]
         }
       ],
-      "consensus": "衆議院議員の定数削減法案が参議院特別委員会で審議入りし、23日成立の見込みである。立憲民主党は比例代表のみの削減では多様な民意が反映できなくなると指摘したが、提出者の自民党はこれに反論した。",
-      "note": "自民党の具体的な反論内容は記事から読み取れないため、空欄。",
+      "positions": [],
+      "consensus": "EUと中国は、米国のAIチップ輸出規制に対して対抗措置を講じる可能性を示唆または警告している。オランダ首相もこの規制を批判している。",
+      "note": "BBC Worldの記事は中国とEU両方の批判に言及しているが、EUの具体的な対抗措置の示唆については時事ドットコムが報じている。",
       "audit": {
         "changed": false,
         "issues": []
