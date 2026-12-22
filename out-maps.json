@@ -1,95 +1,10 @@
 {
-  "builtAt": "2026-12-21T18:05:56.325Z",
+  "builtAt": "2026-12-22T00:26:31.130Z",
   "note": "配信スニペット由来・本文非使用。事実はengineが自前の言葉で再表現。",
   "maps": [
     {
-      "headline": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-      "slug": "UkrainesaysstrikesonPuti",
-      "independentSources": 3,
-      "sources": [
-        "時事ドットコム",
-        "BBC World",
-        "Al Jazeera"
-      ],
-      "links": [
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=20261221049730a&g=afp&m=rss"
-        },
-        {
-          "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss"
-        }
-      ],
-      "issue": "ウクライナ軍はクリミア橋への再攻撃を行ったか？",
-      "stasis": "事実",
-      "facts": [
-        {
-          "t": "ウクライナ軍はクリミア橋への再攻撃を行ったと発表した。",
-          "span": "クリミア橋に再攻撃",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        },
-        {
-          "t": "ウクライナ軍は、クリミア橋を「黒海の海底に沈める」と述べた。",
-          "span": "黒海の海底に沈める",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        },
-        {
-          "t": "クリミア橋への攻撃により、鉄道の運行が停止した。",
-          "span": "halted rail traffic",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "橋の構造に損傷がないか検査されている間、橋を渡るサービスが一時停止された。",
-          "span": "Services across the bridge have been suspended as officials inspect the structure for damage",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "イスラエルの元首相ベンヤミン・ネタニヤフは、アメリカの支援の有無にかかわらず、イランを攻撃するよう促している。",
-          "span": "Netanyahu says Israel must strike Iran ‘with or without the US’",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "ウクライナ軍はクリミア橋への再攻撃を行ったと発表し、鉄道運行が停止した。イスラエルの元首相ベンヤミン・ネタニヤフはイランへの攻撃を促している。",
-      "note": "入力記事は複数の独立したニュースをまとめたものであり、論点・事実・立場はそれぞれ個別に抽出された。",
-      "audit": {
-        "changed": false,
-        "issues": []
-      }
-    },
-    {
-      "headline": "陸自隊員らの私的「訓練」事件で、陸幕長は衛生課隊員が山中に呼び出され、暴行を目撃したと明らかにした",
-      "slug": "陸自隊員らの私的訓練事件で陸幕長は衛生課隊員が山",
+      "headline": "小泉防衛相に「重大事案」報告　「人為的行為」情報も、陸幕が説明―３尉死亡、異常事態早期認識か",
+      "slug": "小泉防衛相に重大事案報告人為的行為情報も陸幕が説",
       "independentSources": 3,
       "sources": [
         "NHK 主要ニュース",
@@ -99,23 +14,31 @@
       "links": [
         {
           "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94756"
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95434"
         },
         {
           "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6607070?source=rss"
+          "link": "https://news.yahoo.co.jp/pickup/6607133?source=rss"
         },
         {
           "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026122100717&g=flash&m=rss"
+          "link": "https://www.jiji.com/jc/article?k=2026122200159&g=soc&m=rss"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026122100958&g=pol&m=rss"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026122100106&g=soc&m=rss"
         }
       ],
-      "issue": "陸上自衛隊員死亡事件における暴行の有無と実態はどうか？",
-      "stasis": "事実",
+      "issue": "陸上自衛隊員死亡事件における小泉防衛大臣への報告の適切性は問われるか",
+      "stasis": "評価・予測（割れる）",
       "facts": [
         {
-          "t": "陸上自衛隊の25歳の隊員が死亡した事件が発生した。",
-          "span": "陸上自衛隊の25歳の隊員が死亡した事件",
+          "t": "陸上自衛隊員が「私的な訓練」と称した集まりに参加した後、死亡した事件が発生した。",
+          "span": "陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件",
           "src": [
             {
               "ty": "press",
@@ -124,8 +47,8 @@
           ]
         },
         {
-          "t": "「私的な訓練」と称した集まりが行われていた。",
-          "span": "「私的な訓練」と称した集まりが行われていた",
+          "t": "防衛省は、小泉防衛大臣側にメールで報告した際の文面を与野党の一部に示した。",
+          "span": "防衛省は小泉防衛大臣側にメールで報告した際の文面を与野党の一部に示しました",
           "src": [
             {
               "ty": "press",
@@ -134,18 +57,28 @@
           ]
         },
         {
-          "t": "死亡した隊員に対し、夜間を含め断続的に暴行が行われた疑いがあることが捜査関係者への取材で分かった。",
-          "span": "死亡した隊員に対し夜間を含め断続的に暴行が行われた疑いがある",
+          "t": "死亡した陸上自衛隊員は、死亡当日朝に「休暇」を届け出ていた。",
+          "span": "死亡当日朝に「休暇」届け",
           "src": [
             {
               "ty": "press",
-              "l": "NHK 主要ニュース"
+              "l": "時事ドットコム"
             }
           ]
         },
         {
-          "t": "陸上幕僚長は、衛生課隊員が山中に呼び出され、暴行を目撃したと明らかにした。",
-          "span": "衛生課隊員が山中に呼び出され、暴行を目撃した",
+          "t": "陸上幕僚監部は、小泉防衛相に「重大事案」として報告し、「人為的行為」に関する情報も伝えていた。",
+          "span": "小泉防衛相に「重大事案」報告　「人為的行為」情報も、陸幕が説明",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "衛生担当隊員が、運び込まれた駐屯地で死亡した隊員の容体を確認した。",
+          "span": "衛生担当隊員が３尉の容体確認　運び込まれた駐屯地で",
           "src": [
             {
               "ty": "press",
@@ -155,88 +88,106 @@
         }
       ],
       "positions": [],
-      "consensus": "陸上自衛隊員が死亡した事件で、「私的な訓練」と称した集まりが行われ、暴行の疑いが浮上している。陸上幕僚長は、衛生課隊員が暴行を目撃したと明らかにした。",
-      "note": "プライバシーに配慮し、死亡した隊員の氏名や、暴行に関与したとされる隊員の氏名は記載しない。",
-      "audit": {
-        "changed": true,
-        "issues": [
-          "consensusの「評価は割れる。」を削除しました。元テキストに評価が割れているという記述はなく、positionsのstanceが両方neutralであることから推測したためです。"
-        ]
-      }
-    },
-    {
-      "headline": "関東甲信は積雪の残る地域も 引き続き交通影響などに注意",
-      "slug": "関東甲信は積雪の残る地域も引き続き交通影響などに",
-      "independentSources": 2,
-      "sources": [
-        "NHK 主要ニュース",
-        "Yahoo!ニュース 主要"
-      ],
-      "links": [
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261220de94758"
-        },
-        {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6607110?source=rss"
-        }
-      ],
-      "issue": "関東甲信地方における積雪や路面凍結による交通への影響は継続するか？",
-      "stasis": "事実",
-      "facts": [
-        {
-          "t": "前線を伴う低気圧の影響で、20日から21日にかけて関東甲信では山沿いを中心に雪が強まり、平地でも雪が降ったところがあった。",
-          "span": "20日から21日にかけて関東甲信では山沿いを中心に雪が強まり、平地でも雪が降ったところがありました",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "積雪の残る地域がある。",
-          "span": "積雪の残る地域がある",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "22日も厳しい冷え込みが予想されている。",
-          "span": "22日も厳しい冷え込みが予想されている",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "22日朝、関東内陸部では路面凍結に注意が必要である。",
-          "span": "22日朝 関東内陸部は路面凍結注意",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Yahoo!ニュース 主要"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "関東甲信地方では、20日から21日にかけての低気圧の影響で積雪があり、22日も厳しい冷え込みと路面凍結が予想されるため、引き続き交通への影響に注意が必要である。",
-      "note": "本件は事実の記述に留まり、評価や意見の対立は見られないため、positions は空となります。",
+      "consensus": "陸上自衛隊員が「私的な訓練」と称した集まり参加後に死亡した事件で、防衛省が小泉防衛大臣へのメール報告内容を与野党の一部に開示した。死亡当日朝に隊員は休暇を届け出ており、陸幕は重大事案として報告し人為的行為の情報も伝達。衛生担当隊員が容体を確認した。与野党の一部から小泉防衛相の対応に疑問の声が出ている。",
+      "note": "本件は、陸上自衛隊員死亡事件に関する報道を基に構造化されており、事件の真相や個々の隊員の詳細な状況については、さらなる情報が必要です。プライバシー保護のため、死亡した隊員の階級（３尉）は一部の報道に基づき記載しましたが、特定につながる情報は最小限に留めています。",
       "audit": {
         "changed": false,
         "issues": []
       }
     },
     {
-      "headline": "European investigators to help Serbia establish cause of deadly explosion",
-      "slug": "Europeaninvestigatorstoh",
+      "headline": "国連の女性幹部を2か月間の暫定事務総長に任命へ 国連安保理",
+      "slug": "国連の女性幹部を2か月間の暫定事務総長に任命へ国",
+      "independentSources": 3,
+      "sources": [
+        "NHK 主要ニュース",
+        "Yahoo!ニュース 主要",
+        "時事ドットコム"
+      ],
+      "links": [
+        {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261222de95449"
+        },
+        {
+          "source": "Yahoo!ニュース 主要",
+          "link": "https://news.yahoo.co.jp/pickup/6607132?source=rss"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026122200182&g=int&m=rss"
+        }
+      ],
+      "issue": "国連の暫定事務総長に女性幹部を任命する人事案について",
+      "stasis": "事実",
+      "facts": [
+        {
+          "t": "国連安全保障理事会は、事務総長の後任選定が難航している状況にある。",
+          "span": "事務総長の後任選びが難航する中",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "国連安全保障理事会は21日、女性幹部を暫定的な事務総長に任命するよう国連総会に推薦することを決議した。",
+          "span": "",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "暫定事務総長として推薦された女性幹部はポラード次長である。",
+          "span": "国連、暫定総長にポラード次長",
+          "src": [
+            {
+              "ty": "wire",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "暫定事務総長の任期は2か月間である。",
+          "span": "2か月間の暫定事務総長に任命へ",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "今後、国連総会で正式に任命される予定である。",
+          "span": "今後、総会で正式に任命される予定です",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "国連安全保障理事会が、ポラード事務次長を2か月間の暫定事務総長に任命するよう国連総会に推薦することを決めた点について事実が一致しており、テキスト内に意見の対立は存在しない。",
+      "note": "事実合意型の記事のため、positions は空配列としている。issueは価値判断を含まない中立的な問いに修正した。",
+      "audit": {
+        "changed": true,
+        "issues": [
+          "issueが「妥当か」という評価を伴う問いになっていたため、中立的な問いに修正した。",
+          "stasisを「政策」から事実関係を確認する「事実」に変更した。",
+          "factsの2番目の項目でspanが空欄になっていたため、対応するテキスト部分を補完した。",
+          "fact spanが原文に無い→除去「国連の安全保障理事会は21日、女性幹…」"
+        ]
+      }
+    },
+    {
+      "headline": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "slug": "IsraelistrikesinGazakill",
       "independentSources": 2,
       "sources": [
         "BBC World",
@@ -245,19 +196,31 @@
       "links": [
         {
           "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss"
         }
       ],
-      "issue": "セルビアでの爆発の原因究明に欧州の捜査支援は関与するか？",
+      "issue": "中東およびウクライナにおける軍事衝突の各事案に関する事実とそれぞれの主張",
       "stasis": "事実",
       "facts": [
         {
-          "t": "欧州の捜査チームがセルビアの検察を支援する予定である。",
-          "span": "A team from Eurojust will help local prosecutors",
+          "t": "ザポリージャはウクライナの主要都市の中で最も前線に近い",
+          "span": "Zaporizhzhia is closer to the front line than any other major Ukrainian city",
           "src": [
             {
               "ty": "press",
@@ -266,8 +229,8 @@
           ]
         },
         {
-          "t": "捜査支援は、欧州各地からの破壊工作やドローン攻撃の可能性を比較検討するためである。",
-          "span": "compare suspected sabotage and drone attacks from elsewhere in Europe",
+          "t": "ザポリージャでロシアの攻撃による生活への影響が増加している",
+          "span": "has recently seen a sharp increase in",
           "src": [
             {
               "ty": "press",
@@ -276,8 +239,28 @@
           ]
         },
         {
-          "t": "ロシアがセルビアの工場爆発に関与したと非難されている。",
-          "span": "Russia accused of involvement in deadly Serbia factory blasts",
+          "t": "ガザでのイスラエル軍の攻撃により7人が死亡した",
+          "span": "Israeli strikes in Gaza kill seven",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "イスラエル軍の攻撃の一つで、身を寄せていた子ども1人が死亡した",
+          "span": "one of which killed a child sheltering in a close",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "イラクでの空爆によりイラン人3人が死亡した",
+          "span": "3 Iranians killed in Iraq strike",
           "src": [
             {
               "ty": "press",
@@ -286,25 +269,157 @@
           ]
         },
         {
-          "t": "米国の情報機関が、ロシアの軍事情報機関をセルビアでの爆発事件と関連付けたと報じられている。",
-          "span": "US intelligence reportedly links Russia’s military intelligence agency to deadly blasts in Serbia",
+          "t": "イラク南部の車両に対するドローン攻撃により4人が死亡した",
+          "span": "drone strike kills four",
           "src": [
             {
               "ty": "press",
               "l": "Al Jazeera"
+            }
+          ]
+        }
+      ],
+      "positions": [
+        {
+          "actor": "イスラエル軍",
+          "stance": "support",
+          "claim": "攻撃の目標はハマスの戦闘員であったと述べている",
+          "span": "it was targeting Hamas fighters in the strikes",
+          "reason": null,
+          "attr": null,
+          "premises": [
+            2
+          ],
+          "counters": [],
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "actor": "イラン・イスラム革命防衛隊（IRGC）",
+          "stance": "support",
+          "claim": "クウェートの空軍基地を標的にしたと主張している",
+          "span": "IRGC says it targeted Patriot missiles at Kuwait air base",
+          "reason": null,
+          "attr": null,
+          "premises": [],
+          "counters": [],
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "actor": "カタイブ・ヒズボラ",
+          "stance": "attack",
+          "claim": "イラク南部での車両に対するドローン攻撃について『シオニストとアメリカの敵』の仕業だと非難している",
+          "span": "blamed the ‘Zionist-American enemy’ for a drone strike on a vehicle in southern Iraq",
+          "reason": null,
+          "attr": null,
+          "premises": [
+            5
+          ],
+          "counters": [],
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "actor": "イラクのアル・ザイディ首相",
+          "stance": "attack",
+          "claim": "ドローン攻撃を国際法に対する『明白な違反』と呼んで非難し、即座の調査を命じたと報じられている",
+          "span": "",
+          "reason": null,
+          "attr": null,
+          "premises": [
+            5
+          ],
+          "counters": [],
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        }
+      ],
+      "consensus": "ウクライナの都市やガザ、中東地域において軍事衝突や死傷者が発生しているという事実については報道されている。",
+      "note": "複数の異なる地域・文脈のニュースが混在しているため、issueを特定の「正当性」ではなく各事案に関する事実と主張の確認に調整した。",
+      "audit": {
+        "changed": true,
+        "issues": [
+          "issueが複数の異なる地域・事案を一つにまとめて「正当性」を問う形になっていたため、中立的な表現に修正した。",
+          "factsの中にメタ的な主張表現が混じっていたため整理した。",
+          "positionsのclaimが地の文の断定になっていたものを「〜と述べている／報じられている」のメタ記述に修正した。"
+        ]
+      }
+    },
+    {
+      "headline": "North Korea adopts new measures to strengthen nuclear arsenal",
+      "slug": "NorthKoreaadoptsnewmeasu",
+      "independentSources": 2,
+      "sources": [
+        "時事ドットコム",
+        "Al Jazeera"
+      ],
+      "links": [
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026122200206&g=int&m=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss"
+        }
+      ],
+      "issue": "北朝鮮は核兵器の強化に向けた追加措置を決定したか？",
+      "stasis": "事実",
+      "facts": [
+        {
+          "t": "北朝鮮は核兵器の強化に向けた追加措置を決定した。",
+          "span": "核強化で追加措置を決定",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "北朝鮮の指導者である金正恩氏は、同国の核保有国の地位は取り返しのつかないものであるとの立場を再確認した。",
+          "span": "Leader Kim Jong Un reaffirms stance that North&#039;s nuclear status is irreversible.",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "t": "北朝鮮は、非核化要求を「制圧」すると決定した。",
+          "span": "非核化要求を「制圧」",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
             }
           ]
         }
       ],
       "positions": [],
-      "consensus": "Eurojustの捜査支援は確定している。ロシアの関与については、Al Jazeeraが米情報機関の報道として報じているが、Eurojustの発表には含まれていない。",
-      "note": "プライバシー配慮のため、爆発の被害者や容疑者の特定情報は含んでいない。",
+      "consensus": "北朝鮮は核兵器の強化に向けた追加措置を決定し、非核化要求を「制圧」すると決定した。金正恩氏は、同国の核保有国の地位は取り返しのつかないものであるとの立場を再確認した。",
+      "note": "複数の情報源からの事実を統合しました。評価や意見の対立は見られませんでした。",
       "audit": {
-        "changed": true,
-        "issues": [
-          "positionsのロシアのstanceを'attack'から'accused'に修正しました。元テキストは「非難されている」であり、断定的な攻撃の表明ではありません。",
-          "positionsの米国の情報機関のstanceを'attack'から'reportedly links'に修正しました。元テキストは「〜と報じられている」であり、断定的な攻撃の表明ではありません。"
-        ]
+        "changed": false,
+        "issues": []
       }
     }
   ]
