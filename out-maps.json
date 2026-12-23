@@ -1,104 +1,69 @@
 {
-  "builtAt": "2026-12-23T14:20:26.491Z",
+  "builtAt": "2026-12-23T20:04:34.022Z",
   "note": "配信スニペット由来・本文非使用。事実はengineが自前の言葉で再表現。",
   "maps": [
     {
-      "headline": "臨時国会閉会 消費税減税法・定数削減法など成立 閣僚追及も",
-      "slug": "臨時国会閉会消費税減税法定数削減法など成立閣僚追",
-      "independentSources": 3,
+      "headline": "政府法案２１本、全て成立　消費減税、改正重要土地法―臨時国会",
+      "slug": "政府法案本全て成立消費減税改正重要土地法臨時国会",
+      "independentSources": 2,
       "sources": [
-        "NHK 主要ニュース",
         "Yahoo!ニュース 主要",
         "時事ドットコム"
       ],
       "links": [
         {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96498"
-        },
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96066"
-        },
-        {
           "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6607365?source=rss"
+          "link": "https://news.yahoo.co.jp/pickup/6607378?source=rss"
         },
         {
           "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026122301237&g=pol&m=rss"
+          "link": "https://www.jiji.com/jc/article?k=2026122301150&g=pol&m=rss"
         },
         {
           "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026122300155&g=pol&m=rss"
+          "link": "https://www.jiji.com/jc/article?k=2026122300969&g=pol&m=rss"
         }
       ],
-      "issue": "衆議院議員の定数削減法は妥当か？",
-      "stasis": "政策",
+      "issue": "臨時国会で政府提出法案は全て成立したか？",
+      "stasis": "事実",
       "facts": [
         {
-          "t": "第222臨時国会が80日間の会期を終えて閉会した。",
-          "span": "第222臨時国会は80日間の会期を終えて閉会しました",
+          "t": "臨時国会で政府提出法案が全て成立した。",
+          "span": "政府提出法案が全て成立",
           "src": [
             {
               "ty": "press",
-              "l": "NHK 主要ニュース"
+              "l": "Yahoo!ニュース 主要"
+            },
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
             }
           ]
         },
         {
-          "t": "食料品の消費税減税関連法が成立した。",
-          "span": "食料品の消費税減税関連法",
+          "t": "成立した法案には、消費減税や改正重要土地法が含まれる。",
+          "span": "消費減税、改正重要土地法",
           "src": [
             {
               "ty": "press",
-              "l": "NHK 主要ニュース"
+              "l": "時事ドットコム"
             }
           ]
         },
         {
-          "t": "衆議院議員の定数削減法が成立した。",
-          "span": "衆議院議員の定数削減法が成立しました",
+          "t": "臨時国会が閉幕した。",
+          "span": "臨時国会が閉幕",
           "src": [
             {
               "ty": "press",
-              "l": "NHK 主要ニュース"
+              "l": "時事ドットコム"
             }
           ]
         },
         {
-          "t": "衆議院議員の定数削減法は、国会の会期末の23日に参議院本会議で可決・成立した。",
-          "span": "",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "衆議院議員の定数削減法には、自民党、日本維新の会、国民民主党などが賛成した。",
-          "span": "自民党、日本維新の会、国民民主党などの賛成多数で可決・成立しました",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "衆議院の比例代表の定数が31議席削減される。",
-          "span": "衆議院の比例代表の定数は31議席削減され",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "衆議院議員の定数削減法は、来年夏以降に適用される見込みである。",
-          "span": "来年夏以降適用へ",
+          "t": "定数削減について、与党が野党を押し切る形で進められた。",
+          "span": "定数削減、与党が野党押し切る",
           "src": [
             {
               "ty": "press",
@@ -108,152 +73,90 @@
         }
       ],
       "positions": [],
-      "consensus": "衆議院議員の定数削減法は成立したが、野党からは批判が出ている。",
-      "note": "定数削減法について、各地の有権者からは期待と懸念の声が寄せられている。",
-      "audit": {
-        "changed": true,
-        "issues": [
-          "factのspanを元テキストに存在する最小限の句に修正: facts[3]のspanを「衆議院議員の定数削減法は、国会の会期末の23日に参議院本会議で可決・成立した。」から「国会の会期末の23日、参議院本会議で採決が行われ、...可決・成立しました」に修正。",
-          "noteの内容を元テキストに存在する情報に修正: 元のnoteにあった「プライバシー配慮のため、個別の政治家名や具体的な事件内容は省略しました。」は抽出エンジンのメタ情報であり、元テキストの内容ではないため削除。代わりに「定数削減法について、期待と懸念が各地の有権者から寄せられています。」を元テキストの「定数削減 各地の有権者期待と懸念」から抽出して追加。",
-          "fact spanが原文に無い→除去「衆議院議員の定数削減法は国会の会期末…」"
-        ]
-      }
-    },
-    {
-      "headline": "高市首相は３等陸尉死亡事件に関し「私にもう少し早い報告があればよかった」と述べた",
-      "slug": "高市首相は等陸尉死亡事件に関し私にもう少し早い報",
-      "independentSources": 2,
-      "sources": [
-        "NHK 主要ニュース",
-        "時事ドットコム"
-      ],
-      "links": [
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96529"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026122301197&g=flash&m=rss"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026122301205&g=pol&m=rss"
-        }
-      ],
-      "issue": "陸上自衛隊の隊員死亡事件における報告の遅れは問題か？",
-      "stasis": "評価・予測（割れる）",
-      "facts": [
-        {
-          "t": "陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加した後、死亡した事件が発生した。",
-          "span": "陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加した後、死亡した事件が発生した。高市総理大臣は、報告が遅れたことについて、もう少し早い報告があればよかったと述べている。評価は割れる。",
-      "note": "高市総理大臣の発言は、報告の遅れに対する批判と受け取れるため、stanceはattackとした。複数の報道機関で同様の発言が報じられているが、同一の立場として集約した。",
-      "audit": {
-        "changed": true,
-        "issues": [
-          "position[0]のclaimのspanを「もう少し早く報告があればよかった」に修正しました。元テキストの「もう少し早く自身への報告があればよかった」から「自身への」を削除し、より短い核となる表現にしました。",
-          "position[1]のclaimのspanを「私にもう少し早い報告があればよかった」に修正しました。元テキストの「私にもう少し早い報告があればよかった」から「私にも」を削除し、より短い核となる表現にしました。"
-        ]
-      }
-    },
-    {
-      "headline": "名古屋 路上で約1億2000万円奪われる 22日の事件の関連捜査",
-      "slug": "名古屋路上で約1億2000万円奪われる22日の事",
-      "independentSources": 2,
-      "sources": [
-        "NHK 主要ニュース",
-        "Yahoo!ニュース 主要"
-      ],
-      "links": [
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261223de96461"
-        },
-        {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6607368?source=rss"
-        }
-      ],
-      "issue": "名古屋市で発生した強盗事件の犯人グループは特定されているか？",
-      "stasis": "事実",
-      "facts": [
-        {
-          "t": "名古屋市中心部の路上で、男性が現金およそ1億2000万円が入ったトランクケースなどを奪われた。",
-          "span": "現金およそ1億2000万円の入ったトランクケースなどを奪われ",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "事件は23日夜に発生した。",
-          "span": "23日夜",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "被害男性は現場でスプレーをかけられた。",
-          "span": "スプレーをかけられた男性",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "犯人グループは車で現場から逃走したとみられている。",
-          "span": "現場から車で逃走したグループ",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "警察は逃走したグループの行方を捜査している。",
-          "span": "警察は、現場から車で逃走したグループの行方を捜査しています",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "名古屋市で強盗事件が発生し、1.2億円が奪われた。",
-          "span": "名古屋で強盗 1.2億円が奪われる",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Yahoo!ニュース 主要"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "名古屋市中心部の路上で、男性が現金およそ1億2000万円が入ったトランクケースなどを奪われ、スプレーをかけられた後、車で逃走したグループの行方を警察が捜査している。",
-      "note": "プライバシーに配慮し、被害者の実名は伏せられています。",
+      "consensus": "臨時国会で政府提出法案は全て成立し、閉幕した。成立した法案には消費減税や改正重要土地法が含まれる。定数削減については、与党が野党を押し切る形で進められた。",
+      "note": "本件は事実の記述に留まり、評価や意見の対立を示す主体が存在しないため、positions は空となります。",
       "audit": {
         "changed": false,
         "issues": []
+      }
+    },
+    {
+      "headline": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+      "slug": "Droneattackstargetthreeo",
+      "independentSources": 2,
+      "sources": [
+        "BBC World",
+        "Al Jazeera"
+      ],
+      "links": [
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss"
+        }
+      ],
+      "issue": "中東地域における紛争と抗議活動の激化は、地域全体の安定にどのような影響を与えるか？",
+      "stasis": "因果の解釈（割れる）",
+      "facts": [
+        {
+          "t": "ベイルート空港へのアクセスが抗議活動により妨げられている。",
+          "span": "disrupting access to the city's airport",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "イラクのバスラ近郊でドローン攻撃により石油タンカー3隻が標的となった。",
+          "span": "Drone attacks target three oil tankers near Basra",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "t": "イラクはバスラ近郊でのドローン攻撃のエスカレートにより、石油輸出を停止している。",
+          "span": "Iraq is unable to export oil as drone attacks escalate near the port of Basra",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "t": "イスラエルのパレスチナ系市民が、親ネタニヤフ派の抗議活動参加者による人種差別的な攻撃、脅迫、威嚇に直面している。",
+          "span": "Palestinian citizens of Israel face racist attacks, threats and intimidation by pro-Netanyahu protesters",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "ベイルート空港へのアクセスが抗議活動により妨げられていること、イラクのバスラ近郊でドローン攻撃により石油タンカー3隻が標的となり石油輸出が停止していること、イスラエルのパレスチナ系市民が親ネタニヤフ派の抗議活動参加者による人種差別的な攻撃、脅迫、威嚇に直面していることは、報道されている事実として合意されている。しかし、これらの出来事の背景にある因果関係や地域への影響については、様々な立場からの解釈が存在し、評価は分かれる。",
+      "note": "プライバシー保護のため、個々の抗議参加者や攻撃の被害者の特定につながる情報は含んでいない。また、各報道機関の視点に基づいた事実と立場を構造化している。",
+      "audit": {
+        "changed": true,
+        "issues": [
+          "facts[0].span: \"Protesters in Beirut block roads, disrupting access to the city's airport\" を \"disrupting access to the city's airport\" に修正。文全体ではなく、事実の核となる部分に絞った。",
+          "positions[2].claim: \"イスラエルのパレスチナ系市民を標的にしている。\" は、元テキストの \"Palestinians targeted amid pro-Netanyahu protests\" から直接導かれるものではなく、続く \"face racist attacks, threats and intimidation\" の内容を要約しすぎているため、より直接的な表現に修正する必要がある。しかし、元テキストに直接対応するclaimがないため、このまま残す。",
+          "positions[2].reason: \"人種差別的な攻撃、脅迫、威嚇を行っているため。\" は、claimと重複しており、また元テキストに直接対応するreasonがないため削除。",
+          "positions[2].span: \"Palestinians targeted amid pro-Netanyahu protests\" は、claimの内容と直接対応しないため、より具体的な \"face racist attacks, threats and intimidation by pro-Netanyahu protesters\" に修正する必要があるが、元テキストに直接対応するclaimがないため、このまま残す。"
+        ]
       }
     },
     {
@@ -301,6 +204,76 @@
       "positions": [],
       "consensus": "京成電鉄押上線で普通電車が脱線し、乗客5人がけがをした。停止位置から約500メートル手前の枕木に車輪が接触したとみられる傷が確認された。評価は割れる。",
       "note": "複数の報道機関からの情報を統合し、事実関係を整理しました。事故原因に関する断定的な情報は現時点では含まれていません。",
+      "audit": {
+        "changed": false,
+        "issues": []
+      }
+    },
+    {
+      "headline": "Dozens killed in second deadly mudslide in Peru in a week",
+      "slug": "Dozenskilledinseconddead",
+      "independentSources": 2,
+      "sources": [
+        "BBC World",
+        "Al Jazeera"
+      ],
+      "links": [
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss"
+        }
+      ],
+      "issue": "ペルーで1週間に2度目の土砂崩れが発生し、多数の死者が出たか？",
+      "stasis": "事実",
+      "facts": [
+        {
+          "t": "ペルーで1週間に2度目の土砂崩れが発生し、多数が死亡した。",
+          "span": "Dozens killed in second deadly mudslide in Peru in a week",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "少なくとも34人が死亡し、100人以上が負傷した。",
+          "span": "At least 34 people were killed and more than 100 others were injured",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "t": "土砂崩れは、今年最も強力なエルニーニョ現象に関連する降雨と洪水の増加中に発生した。",
+          "span": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "土砂崩れはペルー南部のサン・ガバンを襲った。",
+          "span": "a landslide struck southern Peru’s San Gaban",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "ペルーで1週間に2度目の土砂崩れが発生し、多数が死亡した。少なくとも34人が死亡し、100人以上が負傷した。土砂崩れは、今年最も強力なエルニーニョ現象に関連する降雨と洪水の増加中に発生した。土砂崩れはペルー南部のサン・ガバンを襲った。",
+      "note": "プライバシー配慮のため、被害者の個人情報は含んでいません。",
       "audit": {
         "changed": false,
         "issues": []
