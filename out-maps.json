@@ -1,10 +1,10 @@
 {
-  "builtAt": "2026-12-24T06:20:51.303Z",
+  "builtAt": "2026-12-24T14:13:29.489Z",
   "note": "配信スニペット由来・本文非使用。事実はengineが自前の言葉で再表現。",
   "maps": [
     {
-      "headline": "京成電鉄脱線事故 脱線車両を切断して運び出す方針 影響続く",
-      "slug": "京成電鉄脱線事故脱線車両を切断して運び出す方針影",
+      "headline": "陸自隊員死亡事件 防衛省特別防衛監察 最初の報告の概要判明",
+      "slug": "陸自隊員死亡事件防衛省特別防衛監察最初の報告の概",
       "independentSources": 3,
       "sources": [
         "NHK 主要ニュース",
@@ -14,23 +14,27 @@
       "links": [
         {
           "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261224de96565"
+          "link": "https://news.web.nhk/newsweb/na/nd-20261224de97176"
         },
         {
           "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6607430?source=rss"
+          "link": "https://news.yahoo.co.jp/pickup/6607483?source=rss"
         },
         {
           "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026122400309&g=soc&m=rss"
+          "link": "https://www.jiji.com/jc/article?k=2026122400902&g=pol&m=rss"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026122401165&g=flash&m=rss"
         }
       ],
-      "issue": "京成電鉄押上線で発生した脱線事故の復旧作業はいつ完了するか？",
+      "issue": "陸上自衛隊員死亡事件に関する特別防衛監察の初期報告は、いつ、どのような内容で公表されるのか？",
       "stasis": "事実",
       "facts": [
         {
-          "t": "京成電鉄押上線で普通電車が脱線し、5人が負傷した事故が発生した。",
-          "span": "普通電車が脱線し5人がけがをした事故",
+          "t": "陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加した後に死亡した事件が発生した。",
+          "span": "陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件",
           "src": [
             {
               "ty": "press",
@@ -39,8 +43,8 @@
           ]
         },
         {
-          "t": "事故から1日以上経過しても、周辺路線で運転の見合わせなど影響が続いている。",
-          "span": "1日以上たっても周辺の路線では運転を見合わせるなど、影響が続いています",
+          "t": "防衛省がこの事件を受けて特別防衛監察を実施している。",
+          "span": "防衛省が実施している特別防衛監察",
           "src": [
             {
               "ty": "press",
@@ -49,8 +53,8 @@
           ]
         },
         {
-          "t": "京成電鉄は、脱線した車両を切断して運び出す方針である。",
-          "span": "脱線した車両を切断して運び出すことにしていて",
+          "t": "特別防衛監察の最初の報告の概要が明らかになった。",
+          "span": "最初の報告の概要が明らかになりました",
           "src": [
             {
               "ty": "press",
@@ -59,13 +63,19 @@
           ]
         },
         {
-          "t": "京成押上線の運行再開のめどは立っていない。",
-          "span": "運行再開のめど立たず",
+          "t": "特別防衛監察の初期報告は25日に予定されている。",
+          "span": "特別防衛監察 25日に初期報告",
           "src": [
             {
-              "ty": "press",
+              "ty": "wire",
               "l": "Yahoo!ニュース 主要"
-            },
+            }
+          ]
+        },
+        {
+          "t": "防衛監察の初期報告は25日に予定されている。",
+          "span": "防衛監察、２５日に初期報告",
+          "src": [
             {
               "ty": "press",
               "l": "時事ドットコム"
@@ -73,8 +83,18 @@
           ]
         },
         {
-          "t": "京成押上線では復旧作業が続いている。",
-          "span": "復旧作業続く",
+          "t": "小泉防衛相は25日に特別防衛監察の初期報告を受ける予定である。",
+          "span": "小泉防衛相は２５日に特別防衛監察の初期報告を受ける",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "初期報告では、小泉氏らの初動が焦点になると報じられている。",
+          "span": "小泉氏らの初動焦点",
           "src": [
             {
               "ty": "press",
@@ -84,62 +104,49 @@
         }
       ],
       "positions": [],
-      "consensus": "京成電鉄押上線で発生した脱線事故により5人が負傷し、事故から1日以上経過しても周辺路線で運転見合わせなどの影響が続いており、脱線車両を切断して運び出す方針である。運行再開のめどは立っておらず、復旧作業が続いている。",
-      "note": "複数の報道機関が同様の内容を報じているため、事実関係に大きな争いは見られない。運行再開時期に関する見通しは示されていない。",
+      "consensus": "陸上自衛隊員死亡事件を受けて防衛省が実施している特別防衛監察の初期報告が25日に予定されており、小泉防衛相がこれを受けることが確認されている。報告の概要は明らかになりつつあるが、詳細についてはさらなる情報が必要である。",
+      "note": "プライバシーに配慮し、死亡した隊員の個人情報は特定しない。監察の焦点として「小泉氏らの初動」が挙げられているが、これは報道によるものであり、監察自体の最終的な結論ではない。",
       "audit": {
         "changed": false,
         "issues": []
       }
     },
     {
-      "headline": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-      "slug": "SpaceXsaysitslowedStarli",
-      "independentSources": 3,
+      "headline": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "slug": "AstormyChristmasEveandmo",
+      "independentSources": 2,
       "sources": [
-        "NHK 主要ニュース",
         "BBC World",
         "Al Jazeera"
       ],
       "links": [
         {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261224de96849"
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town?traffic_source=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/24/how-advertising-and-commerce-shaped-christmas-traditions?traffic_source=rss"
         }
       ],
-      "issue": "スペースXはウクライナでの衛星インターネットサービス（Starlink）の利用を、ドローン使用を理由に制限したか？",
+      "issue": "クリスマスに関連する出来事や伝統はどのようなものか？",
       "stasis": "事実",
       "facts": [
         {
-          "t": "スペースXはウクライナで使われている衛星インターネットサービス（Starlink）について、一時制限をかけていたことを明らかにした。",
-          "span": "一時、制限をかけていたと明らかにしました",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "ウクライナ側は当時、Starlinkの制限により作戦に支障が出ていると訴えた。",
-          "span": "作戦に支障が出ていると訴え",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "スペースXは、ウクライナが「広範な」無許可のドローン活動に関与したと主張し、サービス制限を正当化した。",
-          "span": "Ukraine had engaged in \"extensive\" unauthorised drone act",
+          "t": "アメリカ北東部と北西部では、大雨と洪水警報が予想される。",
+          "span": "The US North East and North West will wake up to heavy rain and flood warnings",
           "src": [
             {
               "ty": "press",
@@ -148,23 +155,8 @@
           ]
         },
         {
-          "t": "スペースXは、ウクライナが契約条件に違反したと述べている。",
-          "span": "Ukraine violated contractual terms",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        }
-      ],
-      "positions": [
-        {
-          "actor": "スペースX",
-          "stance": "support",
-          "claim": "ウクライナでの衛星インターネットサービス（Starlink）の利用を、ドローン使用を理由に制限したと述べている。",
-          "span": "restricted Starlink in Ukraine over drone use",
-          "reason": "ウクライナが無許可のドローン活動を広範に行ったためと主張している。",
+          "t": "アメリカでは、数百便のフライトが遅延またはキャンセルされている。",
+          "span": "as hundreds more flights are delayed or c",
           "src": [
             {
               "ty": "press",
@@ -173,10 +165,28 @@
           ]
         },
         {
-          "actor": "スペースX",
-          "stance": "support",
-          "claim": "ウクライナが契約条件に違反したため、Starlinkの利用を制限したと述べている。",
-          "span": "slowed Starlink in Ukraine over ‘unauthorized drone use’",
+          "t": "オーストラリア本土では、20年ぶりにホワイトクリスマスとなる可能性がある。",
+          "span": "Australian mainland set for first white Christmas in 20 years",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "ニューサウスウェールズ州の一部では夏の降雪があり、珍しい雪のクリスマスとなる見込み。",
+          "span": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "数百人のパレスチナ人がベツレヘムに集まり、クリスマスイブを祝った。",
+          "span": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
           "src": [
             {
               "ty": "press",
@@ -185,10 +195,38 @@
           ]
         },
         {
-          "actor": "キエフ（ウクライナ）",
-          "stance": "attack",
-          "claim": "Starlinkのサービスを誤用したことは一度も伝えられていないと述べている。",
-          "span": "Kyiv says it was never told it misused the service",
+          "t": "カージナル・ピエルバティスタ・ピッツァバッラ氏が真夜中のミサを執り行う予定で、それを受けてスカウト隊が市内中心部を行進した。",
+          "span": "Scouts march in city centre before arrival of Cardinal Pierbattista Pizzaballa, who is due to lead Midnight Mass.",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "t": "南アフリカ、ケープタウンのインフォーマル居住区で大規模な火災が発生し、数百軒の家屋が焼失した。",
+          "span": "A massive fire has torn through an informal settlement in Cape Town, South Africa, destroying hundreds of homes.",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "t": "広告と商業がクリスマスにどのように伝統を形成してきたかについて分析されている。",
+          "span": "How advertising and commerce shaped Christmas traditions",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "t": "サンタクロースや季節の清涼飲料水など、多くの人が時代を超えたものと見なす習慣を企業が作り出すのに貢献したとアナリストは述べている。",
+          "span": "From Santa to festive soft drinks, analysts say companies helped create customs many see as timeless.",
           "src": [
             {
               "ty": "press",
@@ -197,22 +235,17 @@
           ]
         }
       ],
-      "consensus": "スペースXはウクライナでの衛星インターネットサービス（Starlink）の一時的な制限を認めた。ウクライナ側は作戦への支障を訴えた。スペースXはドローン使用を理由としたが、ウクライナ側はサービス誤用を伝えられていないと主張しており、評価は割れている。",
-      "note": null,
+      "positions": [],
+      "consensus": "クリスマスに関連する出来事や伝統について、様々な報道がなされている。",
+      "note": "プライバシーに配慮し、個人を特定できる情報は含んでいません。",
       "audit": {
-        "changed": true,
-        "issues": [
-          "positions.claim: \"スペースXはウクライナでの衛星インターネットサービス（Starlink）の利用を、ドローン使用を理由に制限した\" を \"スペースXはウクライナでの衛星インターネットサービス（Starlink）の利用を、ドローン使用を理由に制限したと述べている\" に修正。発言主体を明確化。",
-          "positions.reason: \"ウクライナが無許可のドローン活動を行ったため\" を \"ウクライナが無許可のドローン活動を広範に行ったためと主張している\" に修正。発言主体を明確化。",
-          "positions.claim: \"ウクライナが契約条件に違反したため、Starlinkの利用を制限した\" を \"ウクライナが契約条件に違反したため、Starlinkの利用を制限したと述べている\" に修正。発言主体を明確化。",
-          "positions.claim: \"Starlinkのサービスを誤用したことは一度も伝えられていない\" を \"Starlinkのサービスを誤用したことは一度も伝えられていないと述べている\" に修正。発言主体を明確化。",
-          "note: 元テキストにプライバシーに関する記述がないため、削除。"
-        ]
+        "changed": false,
+        "issues": []
       }
     },
     {
-      "headline": "巨人の阿部慎之助前監督が球団に復帰へ",
-      "slug": "巨人の阿部慎之助前監督が球団に復帰へ",
+      "headline": "京成電鉄 押上線の脱線事故 “25日か26日中の運転再開目指す”",
+      "slug": "京成電鉄押上線の脱線事故25日か26日中の運転再",
       "independentSources": 2,
       "sources": [
         "NHK 主要ニュース",
@@ -221,47 +254,33 @@
       "links": [
         {
           "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261224de96791"
-        },
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261224de96780"
+          "link": "https://news.web.nhk/newsweb/na/nd-20261224de96565"
         },
         {
           "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6607424?source=rss"
-        },
-        {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6607428?source=rss"
+          "link": "https://news.yahoo.co.jp/pickup/6607478?source=rss"
         }
       ],
-      "issue": "巨人の阿部慎之助前監督の復帰および菅野智之投手の復帰の事実関係",
+      "issue": "京成押上線はいつ運転を再開するか？",
       "stasis": "事実",
       "facts": [
         {
-          "t": "巨人は、阿部慎之助前監督が編成部門の新設ポスト「エグゼクティブディレクター」として1月から球団に復帰すると発表した",
-          "span": "編成部門に新設される「エグゼクティブディレクター」として1月から球団に復帰すると発表しました",
+          "t": "京成電鉄は、運転を見合わせている押上線の運転再開を25日か26日中を目指すと発表した。",
+          "span": "25日か26日中の運転再開を目指す",
           "src": [
             {
               "ty": "press",
               "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "巨人は、今シーズン大リーグのロッキーズでプレーした菅野智之投手が3年ぶりにチームに復帰すると発表した",
-          "span": "今シーズン、大リーグのロッキーズでプレーした菅野智之投手が3年ぶりにチームに復帰すると発表しました",
-          "src": [
+            },
             {
               "ty": "press",
-              "l": "NHK 主要ニュース"
+              "l": "Yahoo!ニュース 主要"
             }
           ]
         },
         {
-          "t": "菅野智之投手の背番号は巨人在籍時と同じ「18」である",
-          "span": "背番号は巨人でつけていた「18」です",
+          "t": "具体的な再開時刻などの見込みが立てば、改めて発表するとしている。",
+          "span": "具体的な再開時刻などの見込みが立てば、改めて発表する",
           "src": [
             {
               "ty": "press",
@@ -271,105 +290,84 @@
         }
       ],
       "positions": [],
-      "consensus": "巨人に阿部慎之助前監督がエグゼクティブディレクターとして復帰すること、および菅野智之投手が3年ぶりに背番号「18」で復帰することが発表された点についての事実合意",
-      "note": "記事は人事の発表事実を伝えており、是非や評価、対立意見の言及がないため positions は空配列",
+      "consensus": "京成電鉄は、運転を見合わせている押上線の運転再開を25日か26日中を目指すと発表した。具体的な再開時刻などの見込みが立てば、改めて発表するとしている。",
+      "note": "プライバシー配慮のため、事故の詳細に関する情報は省略した。",
       "audit": {
-        "changed": true,
-        "issues": [
-          "issueの文言が「是非やその影響は妥当か」と価値判断や予測を誘導する形になっていたため、事実確認型のシンプルな問いに修正した",
-          "fact[2]の表現を元テキストの客観的事実に即して微修正した"
-        ]
+        "changed": false,
+        "issues": []
       }
     },
     {
-      "headline": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
-      "slug": "MassurinalThebackpackerC",
+      "headline": "民改 小川代表 “年内に解党手続き入り” 相次ぐ離党意向受け",
+      "slug": "民改小川代表年内に解党手続き入り相次ぐ離党意向受",
       "independentSources": 2,
       "sources": [
-        "BBC World",
-        "Al Jazeera"
+        "NHK 主要ニュース",
+        "時事ドットコム"
       ],
       "links": [
         {
-          "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261224de97066"
         },
         {
-          "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss"
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026122400909&g=pol&m=rss"
         }
       ],
-      "issue": "ウクライナとロシアの48時間停戦は平和に向けた前進と言えるか",
-      "stasis": "政策",
+      "issue": "民主改革の会は年内に解党手続きに入るか？",
+      "stasis": "事実",
       "facts": [
         {
-          "t": "ウクライナとロシアの間で2日間のクリスマス停戦が発効した",
-          "span": "Two-day Christmas ceasefire between Ukraine and Russia in force",
+          "t": "民主改革の会の小川代表は、複数の所属議員から離党の意向が示されていると述べた。",
+          "span": "複数の所属議員から立憲民主党に復党したいなどとして離党の意向が示され",
           "src": [
             {
-              "ty": "wire",
-              "l": "BBC World"
+              "ty": "press",
+              "l": "NHK 主要ニュース"
             }
           ]
         },
         {
-          "t": "ウクライナでは春以来となる全国的な休戦となった",
-          "span": "first nationwide truce since the spring",
+          "t": "民主改革の会は国会議員5人以上の政党要件を満たさなくなる見通しになった。",
+          "span": "国会議員5人以上の政党要件を満たさなくなる見通しになった",
           "src": [
             {
-              "ty": "wire",
-              "l": "BBC World"
+              "ty": "press",
+              "l": "NHK 主要ニュース"
             }
           ]
         },
         {
-          "t": "停戦の直前には激しい砲撃や致命的な攻撃が行われた",
-          "span": "after heavy bombardment",
+          "t": "民主改革の会では14人が離党の意向を示している。",
+          "span": "離党１４人",
           "src": [
             {
-              "ty": "wire",
-              "l": "BBC World"
+              "ty": "press",
+              "l": "時事ドットコム"
             }
           ]
         },
         {
-          "t": "米国でクリスマス前の旅行繁忙期に悪天候が発生し、吹雪警報や洪水・竜巻の恐れが出ている",
-          "span": "Severe weather sweeps across US on busiest travel day before Christmas",
+          "t": "民主改革の会は所属議員が「5人」を割る見通しである。",
+          "span": "所属「５人」割る",
           "src": [
             {
-              "ty": "wire",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "シドニーのビーチでバックパッカーによるクリスマスのアルコールパーティーが開催され、多量のゴミや緊張が生じている",
-          "span": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
-          "src": [
-            {
-              "ty": "wire",
-              "l": "BBC World"
+              "ty": "press",
+              "l": "時事ドットコム"
             }
           ]
         }
       ],
       "positions": [],
-      "consensus": "ウクライナとロシアの間で48時間のクリスマス停戦が開始されたという事実について合意がある。",
-      "note": "元テキストにはウクライナ・ロシア情勢のほか、アメリカの悪天候やシドニーのパーティーに関する無関係なトピックが混在している。",
+      "consensus": "民主改革の会は、複数の所属議員からの離党意向表明により、国会議員5人以上の政党要件を満たさなくなる見通しである。小川代表は年内の解党手続き入りを表明している。",
+      "note": "本件は事実関係の合意のみであり、評価や対立する立場は記事中に見られない。",
       "audit": {
         "changed": true,
         "issues": [
-          "positions の claim が地の文の断定になっていたため、「〜と述べている」のメタ記述の構造に修正した。",
-          "重複していた事実項目（ロシアとウクライナがクリスマス停戦を開始した）を削除した。",
-          "consensus がテキスト内の対立に基づかない過剰な解釈を含んでいたため修正した。"
+          "positionsのclaimを「〜と述べている」の形に修正しました。",
+          "consensusの内容をより事実に即した記述に修正しました。",
+          "noteの内容をより事実に即した記述に修正しました。"
         ]
       }
     }
