@@ -1,36 +1,52 @@
 {
-  "builtAt": "2026-12-24T20:00:49.226Z",
+  "builtAt": "2026-12-25T13:06:26.063Z",
   "note": "配信スニペット由来・本文非使用。事実はengineが自前の言葉で再表現。",
   "maps": [
     {
-      "headline": "小泉氏への報告の課題指摘　背広、制服組双方に―私的「訓練」巡る防衛監察初期報告",
-      "slug": "小泉氏への報告の課題指摘背広制服組双方に私的訓練",
+      "headline": "強い冬型、日本海側中心に大雪　２７日まで交通障害警戒―気象庁",
+      "slug": "強い冬型日本海側中心に大雪日まで交通障害警戒気象",
       "independentSources": 3,
       "sources": [
         "NHK 主要ニュース",
-        "Yahoo!ニュース 主要",
-        "時事ドットコム"
+        "時事ドットコム",
+        "気象庁 気象警報・注意報"
       ],
       "links": [
         {
           "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261224de97176"
+          "link": "https://news.web.nhk/newsweb/na/nd-20261225de97329"
         },
         {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6607489?source=rss"
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261225de97879"
         },
         {
           "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026122401207&g=soc&m=rss"
+          "link": "https://www.jiji.com/jc/article?k=2026122500862&g=soc&m=rss"
+        },
+        {
+          "source": "気象庁 気象警報・注意報",
+          "link": "https://www.data.jma.go.jp/developer/xml/data/20261225130009_0_VPFJ51_320000.xml"
+        },
+        {
+          "source": "気象庁 気象警報・注意報",
+          "link": "https://www.data.jma.go.jp/developer/xml/data/20261225130009_0_VPFJ50_320000.xml"
+        },
+        {
+          "source": "気象庁 気象警報・注意報",
+          "link": "https://www.data.jma.go.jp/developer/xml/data/20261225125229_0_VPFJ50_310000.xml"
+        },
+        {
+          "source": "気象庁 気象警報・注意報",
+          "link": "https://www.data.jma.go.jp/developer/xml/data/20261225125229_0_VPFJ51_310000.xml"
         }
       ],
-      "issue": "陸上自衛隊員死亡事件に関する特別防衛監察の最初の報告の概要は明らかになったか？",
+      "issue": "日本海側を中心に大雪が予想されるか？",
       "stasis": "事実",
       "facts": [
         {
-          "t": "陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加した後に死亡した事件が発生した。",
-          "span": "陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件",
+          "t": "強い冬型の気圧配置と寒気の影響で、26日から27日にかけて、北日本から西日本の日本海側を中心に広い範囲で大雪が予想されている。",
+          "span": "強い冬型の気圧配置と寒気の影響で、26日から27日にかけて、北日本から西日本の日本海側を中心に広い範囲で大雪が予想されています",
           "src": [
             {
               "ty": "press",
@@ -38,13 +54,13 @@
             },
             {
               "ty": "press",
-              "l": "Yahoo!ニュース 主要"
+              "l": "時事ドットコム"
             }
           ]
         },
         {
-          "t": "防衛省がこの事件を受けて特別防衛監察を実施している。",
-          "span": "防衛省が実施している特別防衛監察",
+          "t": "日本海側で積雪が急増するおそれがある。",
+          "span": "日本海側で積雪が急増するおそれがある",
           "src": [
             {
               "ty": "press",
@@ -53,57 +69,192 @@
           ]
         },
         {
-          "t": "特別防衛監察の最初の報告の概要が明らかになった。",
-          "span": "最初の報告の概要が明らかになりました",
+          "t": "島根県東部の山沿いでは、26日昼過ぎから夜遅くにかけて積雪や路面の凍結による交通障害に警戒が必要である。",
+          "span": "",
           "src": [
             {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
+              "ty": "op",
+              "l": "気象庁 気象警報・注意報"
+            },
+            {
+              "ty": "op",
+              "l": "気象庁 気象警報・注意報"
             }
           ]
         },
         {
-          "t": "最初の報告では、小泉氏への報告に関する課題が指摘されている。",
-          "span": "小泉氏への報告の課題指摘",
+          "t": "隠岐では、26日未明から昼前にかけてうねりを伴った高波に警戒が必要である。",
+          "span": "隠岐では、２６日未明から昼前にかけてうねりを伴った高波に警戒してください",
           "src": [
             {
-              "ty": "press",
-              "l": "時事ドットコム"
+              "ty": "op",
+              "l": "気象庁 気象警報・注意報"
+            },
+            {
+              "ty": "op",
+              "l": "気象庁 気象警報・注意報"
             }
           ]
         },
         {
-          "t": "指摘された課題は、背広組と制服組双方に関連するものである。",
-          "span": "背広、制服組双方に",
+          "t": "鳥取県の山地では、26日昼過ぎから27日午前中にかけて積雪や路面の凍結による交通障害に警戒が必要である。",
+          "span": "鳥取県の山地では、２６日昼過ぎから２７日午前中にかけて積雪や路面の凍結による交通障害に警戒してください",
           "src": [
             {
-              "ty": "press",
-              "l": "時事ドットコム"
+              "ty": "op",
+              "l": "気象庁 気象警報・注意報"
+            },
+            {
+              "ty": "op",
+              "l": "気象庁 気象警報・注意報"
             }
           ]
         },
         {
-          "t": "これらの課題は、私的な「訓練」を巡る防衛監察の初期報告に関連している。",
-          "span": "私的「訓練」巡る防衛監察初期報告",
+          "t": "鳥取県では、26日明け方から夕方にかけてうねりを伴った高波に十分注意が必要である。",
+          "span": "鳥取県では、２６日明け方から夕方にかけてうねりを伴った高波に十分注意してください",
           "src": [
             {
-              "ty": "press",
-              "l": "時事ドットコム"
+              "ty": "op",
+              "l": "気象庁 気象警報・注意報"
+            },
+            {
+              "ty": "op",
+              "l": "気象庁 気象警報・注意報"
             }
           ]
         }
       ],
       "positions": [],
-      "consensus": "陸上自衛隊員が「私的な訓練」と称した集まり参加後に死亡した事件を受け、防衛省が実施している特別防衛監察の最初の報告の概要が明らかになり、小泉氏への報告に関する課題が背広組、制服組双方に指摘されている。",
-      "note": "プライバシー配慮のため、事件の詳細や関係者の特定につながる情報は含んでいません。",
+      "consensus": "北日本から西日本の日本海側を中心に、26日から27日にかけて大雪が予想されており、積雪の急増や交通障害、高波に警戒が必要である。",
+      "note": "プライバシー配慮のため、個別の被害状況や個人名は記載しない。",
+      "audit": {
+        "changed": true,
+        "issues": [
+          "facts[2]のspanを元テキストに合わせ修正しました。",
+          "facts[3]のspanを元テキストに合わせ修正しました。",
+          "facts[4]のspanを元テキストに合わせ修正しました。",
+          "facts[5]のspanを元テキストに合わせ修正しました。",
+          "positions[0]のactorを元テキストに合わせ具体的に修正しました。",
+          "fact spanが原文に無い→除去「島根県東部の山沿いでは、２６日昼過ぎ…」"
+        ]
+      }
+    },
+    {
+      "headline": "【地震速報】熊本県人吉市で震度3 津波の心配なし",
+      "slug": "地震速報熊本県人吉市で震度3津波の心配なし",
+      "independentSources": 2,
+      "sources": [
+        "NHK 主要ニュース",
+        "気象庁 地震・火山"
+      ],
+      "links": [
+        {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261225de97280"
+        },
+        {
+          "source": "気象庁 地震・火山",
+          "link": "https://www.data.jma.go.jp/developer/xml/data/20261225125246_0_VXSE53_270000.xml"
+        },
+        {
+          "source": "気象庁 地震・火山",
+          "link": "https://www.data.jma.go.jp/developer/xml/data/20261225125133_0_VXSE52_270000.xml"
+        },
+        {
+          "source": "気象庁 地震・火山",
+          "link": "https://www.data.jma.go.jp/developer/xml/data/20261225125037_0_VXSE51_010000.xml"
+        },
+        {
+          "source": "気象庁 地震・火山",
+          "link": "https://www.data.jma.go.jp/developer/xml/data/20261225081137_0_VXSE53_270000.xml"
+        }
+      ],
+      "issue": "熊本県球磨地方で発生した地震の震源・震度に関する情報か？",
+      "stasis": "事実",
+      "facts": [
+        {
+          "t": "25日午後9時49分ごろ、熊本県球磨地方を震源とするマグニチュード3.9の地震が発生した。震源の深さは10キロ。",
+          "span": "25日午後9時49分ごろ地震がありました。\nこの地震による津波の心配はありません。\n震源地は熊本県球磨地方で震源の深さは10キロ、地震の規模を示すマグニチュードは3.9と推定されます。",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "熊本県人吉市で震度3を観測した。",
+          "span": "熊本県人吉市で震度3",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "この地震による津波の心配はない。",
+          "span": "この地震による津波の心配はありません。",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "25日午後9時49分ごろ、地震が発生した。",
+          "span": "２５日２１時４９分ころ、地震がありました。",
+          "src": [
+            {
+              "ty": "op",
+              "l": "気象庁 地震・火山"
+            }
+          ]
+        },
+        {
+          "t": "25日午後9時49分ごろ、地震による強い揺れを感じた。",
+          "span": "２５日２１時４９分ころ、地震による強い揺れを感じました。",
+          "src": [
+            {
+              "ty": "op",
+              "l": "気象庁 地震・火山"
+            }
+          ]
+        },
+        {
+          "t": "震度3以上が観測された地域がある。",
+          "span": "震度３以上が観測された地域をお知らせします。",
+          "src": [
+            {
+              "ty": "op",
+              "l": "気象庁 地震・火山"
+            }
+          ]
+        },
+        {
+          "t": "25日午後5時09分ごろ、地震があった。",
+          "span": "２５日１７時０９分ころ、地震がありました。",
+          "src": [
+            {
+              "ty": "op",
+              "l": "気象庁 地震・火山"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "25日午後9時49分ごろ、熊本県球磨地方を震源とするマグニチュード3.9の地震が発生し、熊本県人吉市で震度3を観測したが、津波の心配はない。25日午後5時09分ごろにも地震があった。",
+      "note": "複数の出典から、発生時刻や震源地、震度に関する事実情報を抽出した。25日午後5時09分ごろの地震に関する詳細は、提供されたテキストからは不明。",
       "audit": {
         "changed": false,
         "issues": []
       }
     },
     {
-      "headline": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
-      "slug": "UFOtransparencyorpolitic",
+      "headline": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "slug": "AsBangladeshsoustedleade",
       "independentSources": 2,
       "sources": [
         "BBC World",
@@ -112,35 +263,27 @@
       "links": [
         {
           "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss"
         },
         {
           "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss"
-        },
-        {
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss"
         }
       ],
-      "issue": "ベルギーの政治危機は終結すべきか？",
-      "stasis": "政策",
+      "issue": "パキスタンとバングラデシュのニュースにおける事実関係と、バングラデシュの元首相の帰還に関する懸念は何か？",
+      "stasis": "事実",
       "facts": [
         {
-          "t": "ベルギー国王フィリップは、クリスマスメッセージで政治危機に終止符を打つよう呼びかけた。",
-          "span": "Belgium's king uses Christmas message to call for end to political crisis",
+          "t": "パキスタンの葬儀での自爆攻撃で少なくとも19人が死亡した。",
+          "span": "At least 19 people killed in suicide bombing at Pakistan funeral",
           "src": [
             {
               "ty": "press",
@@ -149,8 +292,8 @@
           ]
         },
         {
-          "t": "国王は、演説の中で「党利党略」が「公益」に優先していると非難した。",
-          "span": "\"partisan interests\" of prevailing over \"the common good\"",
+          "t": "パキスタンのハイバル・パシュトゥンクワ州での爆発による死者数はさらに増加する可能性があると地元メディアは報じている。",
+          "span": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further",
           "src": [
             {
               "ty": "press",
@@ -159,8 +302,8 @@
           ]
         },
         {
-          "t": "国王の演説は、辞任の後に行われた。",
-          "span": "in his speech following the resignation",
+          "t": "バングラデシュの追放された指導者シェイク・ハシナは、まもなく帰還すると主張している。",
+          "span": "As Bangladesh's ousted leader says she'll return any minute",
           "src": [
             {
               "ty": "press",
@@ -169,48 +312,8 @@
           ]
         },
         {
-          "t": "NASAは、ホリデーイブに「クリスマスツリー」星雲の画像を公開した。",
-          "span": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "この星は、ガスと塵の雲を通して輝いているのがチャンドラX線観測衛星によって検出された。",
-          "span": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra O",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "オーストラリア本土では20年ぶりにホワイトクリスマスとなる見込みである。",
-          "span": "Australian mainland set for first white Christmas in 20 years",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "ニューサウスウェールズ州の一部では夏の降雪があり、珍しい雪のクリスマスとなる可能性がある。",
-          "span": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "イラクの元カタイブ・ヒズボラ（Kataib Hezbollah）の拠点にドローン攻撃があり、車両が標的となった。",
-          "span": "Drone strikes hit vehicles in former Kataib Hezbollah stronghold in Iraq",
+          "t": "バングラデシュ当局は、追放された首相のインドからの帰還の可能性に備え、国境警備を強化している。",
+          "span": "Tensions mount as authorities reinforce border security over possible return of ousted PM from India",
           "src": [
             {
               "ty": "press",
@@ -219,38 +322,8 @@
           ]
         },
         {
-          "t": "イラク政府はジュルフ・アル・サカル（Jurf al-Sakhar）で「爆発」があったと報告している。",
-          "span": "Iraqi gov&#039;t reports &#039;explosion&#039; in Jurf al-Sakhar",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "治安筋によると、カタイブ・ヒズボラ（Kataib Hezbollah）のメンバーが殺害された。",
-          "span": "while security sources say Kataib Hezbollah members kil",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "トランプ政権は、UFO目撃情報の報告をふるいにかける基準を緩和したと批判されている。",
-          "span": "Critics say the Trump administration has dropped important standards on how to sift through reports of UFO sightings.",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "レバノンの首相は、クリスマスツリーが燃やされた後、暴力的な抗議活動参加者に対してより厳しい措置を求めた。",
-          "span": "Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched.",
+          "t": "2017年以降、130億ドルのルップル原子力プロジェクトに関連して、今年3人を含む51人のロシア人が死亡したと警察は述べている。",
+          "span": "Police say 51 Russians, including three this month, associated with $13bn Rooppur nuclear project have died since 2017",
           "src": [
             {
               "ty": "press",
@@ -260,16 +333,20 @@
         }
       ],
       "positions": [],
-      "consensus": "ベルギー国王は政治危機に終止符を打つよう呼びかけ、党利党略が公益に優先していると指摘した。NASAはクリスマスツリー星雲の画像を公開し、オーストラリア本土では20年ぶりのホワイトクリスマスが期待されている。イラクでは元カタイブ・ヒズボラ拠点でドローン攻撃が発生し、メンバーが殺害されたと報じられている。UFO情報の開示基準緩和について批判があり、レバノンでは首相が抗議活動参加者への厳罰を求めた。カタイブ・ヒズボラはクリスマスに合わせて抗議を一時停止した。",
-      "note": "プライバシー配慮のため、事件の被害者や容疑者の特定につながる情報は含んでいません。",
+      "consensus": "パキスタンでの自爆攻撃で少なくとも19人が死亡し、死者数は増加する可能性がある。バングラデシュの追放された指導者シェイク・ハシナは帰還を主張しており、当局は国境警備を強化している。また、2017年以降、バングラデシュの原子力プロジェクトに関連して多数のロシア人が死亡している。",
+      "note": "プライバシー配慮のため、バングラデシュの元首相の有罪判決の詳細は省略した。",
       "audit": {
-        "changed": false,
-        "issues": []
+        "changed": true,
+        "issues": [
+          "Fact 3のspanを短縮しました。元テキストの \"As Bangladesh's ousted leader says she'll return any minute, people fear violence。Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against\" から、評価や文脈情報（people fear violence, insists she will return, in spite of being sentenced to death after she was found guilty of crimes against）を除去し、事実のみを抽出しました。",
+          "Fact 3のtを修正しました。元の \"バングラデシュの追放された指導者シェイク・ハシナは、死刑判決を受けたにもかかわらず、まもなく帰還すると主張している\" から、 \"死刑判決を受けたにもかかわらず\" を削除し、事実のみを抽出しました。",
+          "Consensusから \"評価は割れる\" を削除しました。これは抽出エンジンの解釈であり、事実ではないためです。"
+        ]
       }
     },
     {
-      "headline": "民主改革、解党へ　離党１４人、所属「５人」割る",
-      "slug": "民主改革解党へ離党人所属人割る",
+      "headline": "中道改革連合の渡辺代表は来年分の政党交付金を受け取らず、２月までに解党すると表明した",
+      "slug": "中道改革連合の渡辺代表は来年分の政党交付金を受け",
       "independentSources": 2,
       "sources": [
         "Yahoo!ニュース 主要",
@@ -278,19 +355,23 @@
       "links": [
         {
           "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6607490?source=rss"
+          "link": "https://news.yahoo.co.jp/pickup/6607604?source=rss"
         },
         {
           "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026122400909&g=pol&m=rss"
+          "link": "https://www.jiji.com/jc/article?k=2026122500761&g=pol&m=rss"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026122500754&g=flash&m=rss"
         }
       ],
-      "issue": "民主改革の会は解党するか？",
+      "issue": "中道改革連合は来年2月までに解党するか？",
       "stasis": "事実",
       "facts": [
         {
-          "t": "民主改革の会で離党者が相次いでいる。",
-          "span": "離党者相次ぎ",
+          "t": "中道改革連合は来年2月までに解党する予定である。",
+          "span": "来年2月までに解散の予定",
           "src": [
             {
               "ty": "press",
@@ -299,8 +380,8 @@
           ]
         },
         {
-          "t": "民主改革の会から14人が離党した。",
-          "span": "離党１４人",
+          "t": "中道改革連合は来年分の政党交付金を受け取らない。",
+          "span": "来年分の政党交付金を受け取らず",
           "src": [
             {
               "ty": "press",
@@ -309,28 +390,8 @@
           ]
         },
         {
-          "t": "民主改革の会の所属者が5人未満になった。",
-          "span": "所属「５人」割る",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        },
-        {
-          "t": "民主改革の会は解党する方向である。",
-          "span": "解党へ",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Yahoo!ニュース 主要"
-            }
-          ]
-        },
-        {
-          "t": "民主改革の会は解党する方向である。",
-          "span": "解党へ",
+          "t": "中道改革連合は来年2月までに解党する。",
+          "span": "２月までに解党する",
           "src": [
             {
               "ty": "press",
@@ -340,99 +401,11 @@
         }
       ],
       "positions": [],
-      "consensus": "民主改革の会は離党者が相次ぎ、所属者が5人未満となったため、解党する方向である。",
-      "note": "本件は事実の記述のみであり、評価や対立する意見は含まれていないため、positions は空となります。",
+      "consensus": "中道改革連合は来年2月までに解党する予定であり、来年分の政党交付金は受け取らない。",
+      "note": "複数の記事で同じ事実が報じられているため、事実の重複は統合し、各事実のspanは最も短いものを採用した。渡辺代表の発言は事実の表明であり、特定の立場への賛否を示すものではないため、stanceはneutralとした。",
       "audit": {
         "changed": false,
         "issues": []
-      }
-    },
-    {
-      "headline": "【独自】２７年度予算案、１５１兆６６００億円　過去最大、税収９９兆７６００億円―２５日決定・政府",
-      "slug": "独自年度予算案兆億円過去最大税収兆億円日決定政府",
-      "independentSources": 2,
-      "sources": [
-        "NHK 主要ニュース",
-        "時事ドットコム"
-      ],
-      "links": [
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261224de97225"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026122400565&g=pol&m=rss"
-        }
-      ],
-      "issue": "来年度（2027年度）の予算案は過去最大となるか？",
-      "stasis": "事実",
-      "facts": [
-        {
-          "t": "政府は2027年度の予算案を25日に閣議決定する予定である。",
-          "span": "来年度（2027年度）の予算案を決定します",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            },
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        },
-        {
-          "t": "来年度（2027年度）の一般会計総額は151兆7000億円程度となる見込みである。",
-          "span": "一般会計の総額を過去最大の151兆7000億円程度とする",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "来年度（2027年度）の一般会計総額は151兆6600億円となる見込みである。",
-          "span": "１５１兆６６００億円",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        },
-        {
-          "t": "来年度（2027年度）の新たな国債発行額は39兆5000億円程度に抑えられる見込みである。",
-          "span": "新たな国債発行額は39兆5000億円程度に抑える",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "来年度（2027年度）の税収は99兆7600億円となる見込みである。",
-          "span": "税収９９兆７６００億円",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "来年度（2027年度）の予算案は25日に閣議決定される予定であり、一般会計総額は151兆円台後半、国債発行額は39兆円台半ばとなる見込みである。",
-      "note": "時事ドットコムの記事では「過去最大」という表現は直接的ではないが、NHKの記事で「過去最大の151兆7000億円程度」と明記されているため、事実として取り込む。両記事で予算総額の数値に若干の差異がある。",
-      "audit": {
-        "changed": true,
-        "issues": [
-          "consensus: \"評価は割れる\" を削除。元テキストに評価の割れる根拠となる記述がないため。",
-          "note: \"時事ドットコムの記事では「過去最大」という表現は直接的ではないが、NHKの記事で「過去最大の151兆7000億円程度」と明記されているため、事実として取り込む。\" を削除。これは検品係の判断ではなく、抽出エンジンの解釈であるため。事実の記載のみとする。",
-          "facts[1].t: \"過去最大の\" を削除。事実として客観的に記述するため。"
-        ]
       }
     }
   ]
