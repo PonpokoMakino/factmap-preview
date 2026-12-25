@@ -1,15 +1,14 @@
 {
-  "builtAt": "2026-12-25T13:06:26.063Z",
+  "builtAt": "2026-12-25T19:16:45.565Z",
   "note": "配信スニペット由来・本文非使用。事実はengineが自前の言葉で再表現。",
   "maps": [
     {
-      "headline": "強い冬型、日本海側中心に大雪　２７日まで交通障害警戒―気象庁",
-      "slug": "強い冬型日本海側中心に大雪日まで交通障害警戒気象",
-      "independentSources": 3,
+      "headline": "【大雪のおそれ】北～西日本の日本海側中心 すでに交通影響も",
+      "slug": "大雪のおそれ北西日本の日本海側中心すでに交通影響",
+      "independentSources": 2,
       "sources": [
         "NHK 主要ニュース",
-        "時事ドットコム",
-        "気象庁 気象警報・注意報"
+        "Yahoo!ニュース 主要"
       ],
       "links": [
         {
@@ -21,45 +20,25 @@
           "link": "https://news.web.nhk/newsweb/na/nd-20261225de97879"
         },
         {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026122500862&g=soc&m=rss"
-        },
-        {
-          "source": "気象庁 気象警報・注意報",
-          "link": "https://www.data.jma.go.jp/developer/xml/data/20261225130009_0_VPFJ51_320000.xml"
-        },
-        {
-          "source": "気象庁 気象警報・注意報",
-          "link": "https://www.data.jma.go.jp/developer/xml/data/20261225130009_0_VPFJ50_320000.xml"
-        },
-        {
-          "source": "気象庁 気象警報・注意報",
-          "link": "https://www.data.jma.go.jp/developer/xml/data/20261225125229_0_VPFJ50_310000.xml"
-        },
-        {
-          "source": "気象庁 気象警報・注意報",
-          "link": "https://www.data.jma.go.jp/developer/xml/data/20261225125229_0_VPFJ51_310000.xml"
+          "source": "Yahoo!ニュース 主要",
+          "link": "https://news.yahoo.co.jp/pickup/6607619?source=rss"
         }
       ],
-      "issue": "日本海側を中心に大雪が予想されるか？",
+      "issue": "年末年始にかけて、北日本から西日本の日本海側を中心に大雪となるか？",
       "stasis": "事実",
       "facts": [
         {
           "t": "強い冬型の気圧配置と寒気の影響で、26日から27日にかけて、北日本から西日本の日本海側を中心に広い範囲で大雪が予想されている。",
-          "span": "強い冬型の気圧配置と寒気の影響で、26日から27日にかけて、北日本から西日本の日本海側を中心に広い範囲で大雪が予想されています",
+          "span": "26日から27日にかけて、北日本から西日本の日本海側を中心に広い範囲で大雪が予想されています",
           "src": [
             {
               "ty": "press",
               "l": "NHK 主要ニュース"
-            },
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
             }
           ]
         },
         {
-          "t": "日本海側で積雪が急増するおそれがある。",
+          "t": "日本海側では積雪が急増するおそれがある。",
           "span": "日本海側で積雪が急増するおそれがある",
           "src": [
             {
@@ -69,113 +48,8 @@
           ]
         },
         {
-          "t": "島根県東部の山沿いでは、26日昼過ぎから夜遅くにかけて積雪や路面の凍結による交通障害に警戒が必要である。",
-          "span": "",
-          "src": [
-            {
-              "ty": "op",
-              "l": "気象庁 気象警報・注意報"
-            },
-            {
-              "ty": "op",
-              "l": "気象庁 気象警報・注意報"
-            }
-          ]
-        },
-        {
-          "t": "隠岐では、26日未明から昼前にかけてうねりを伴った高波に警戒が必要である。",
-          "span": "隠岐では、２６日未明から昼前にかけてうねりを伴った高波に警戒してください",
-          "src": [
-            {
-              "ty": "op",
-              "l": "気象庁 気象警報・注意報"
-            },
-            {
-              "ty": "op",
-              "l": "気象庁 気象警報・注意報"
-            }
-          ]
-        },
-        {
-          "t": "鳥取県の山地では、26日昼過ぎから27日午前中にかけて積雪や路面の凍結による交通障害に警戒が必要である。",
-          "span": "鳥取県の山地では、２６日昼過ぎから２７日午前中にかけて積雪や路面の凍結による交通障害に警戒してください",
-          "src": [
-            {
-              "ty": "op",
-              "l": "気象庁 気象警報・注意報"
-            },
-            {
-              "ty": "op",
-              "l": "気象庁 気象警報・注意報"
-            }
-          ]
-        },
-        {
-          "t": "鳥取県では、26日明け方から夕方にかけてうねりを伴った高波に十分注意が必要である。",
-          "span": "鳥取県では、２６日明け方から夕方にかけてうねりを伴った高波に十分注意してください",
-          "src": [
-            {
-              "ty": "op",
-              "l": "気象庁 気象警報・注意報"
-            },
-            {
-              "ty": "op",
-              "l": "気象庁 気象警報・注意報"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "北日本から西日本の日本海側を中心に、26日から27日にかけて大雪が予想されており、積雪の急増や交通障害、高波に警戒が必要である。",
-      "note": "プライバシー配慮のため、個別の被害状況や個人名は記載しない。",
-      "audit": {
-        "changed": true,
-        "issues": [
-          "facts[2]のspanを元テキストに合わせ修正しました。",
-          "facts[3]のspanを元テキストに合わせ修正しました。",
-          "facts[4]のspanを元テキストに合わせ修正しました。",
-          "facts[5]のspanを元テキストに合わせ修正しました。",
-          "positions[0]のactorを元テキストに合わせ具体的に修正しました。",
-          "fact spanが原文に無い→除去「島根県東部の山沿いでは、２６日昼過ぎ…」"
-        ]
-      }
-    },
-    {
-      "headline": "【地震速報】熊本県人吉市で震度3 津波の心配なし",
-      "slug": "地震速報熊本県人吉市で震度3津波の心配なし",
-      "independentSources": 2,
-      "sources": [
-        "NHK 主要ニュース",
-        "気象庁 地震・火山"
-      ],
-      "links": [
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261225de97280"
-        },
-        {
-          "source": "気象庁 地震・火山",
-          "link": "https://www.data.jma.go.jp/developer/xml/data/20261225125246_0_VXSE53_270000.xml"
-        },
-        {
-          "source": "気象庁 地震・火山",
-          "link": "https://www.data.jma.go.jp/developer/xml/data/20261225125133_0_VXSE52_270000.xml"
-        },
-        {
-          "source": "気象庁 地震・火山",
-          "link": "https://www.data.jma.go.jp/developer/xml/data/20261225125037_0_VXSE51_010000.xml"
-        },
-        {
-          "source": "気象庁 地震・火山",
-          "link": "https://www.data.jma.go.jp/developer/xml/data/20261225081137_0_VXSE53_270000.xml"
-        }
-      ],
-      "issue": "熊本県球磨地方で発生した地震の震源・震度に関する情報か？",
-      "stasis": "事実",
-      "facts": [
-        {
-          "t": "25日午後9時49分ごろ、熊本県球磨地方を震源とするマグニチュード3.9の地震が発生した。震源の深さは10キロ。",
-          "span": "25日午後9時49分ごろ地震がありました。\nこの地震による津波の心配はありません。\n震源地は熊本県球磨地方で震源の深さは10キロ、地震の規模を示すマグニチュードは3.9と推定されます。",
+          "t": "ふだんあまり雪が積もらない太平洋側でも雪が降る可能性がある。",
+          "span": "ふだんあまり雪が積もらない太平…",
           "src": [
             {
               "ty": "press",
@@ -184,194 +58,8 @@
           ]
         },
         {
-          "t": "熊本県人吉市で震度3を観測した。",
-          "span": "熊本県人吉市で震度3",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "この地震による津波の心配はない。",
-          "span": "この地震による津波の心配はありません。",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "25日午後9時49分ごろ、地震が発生した。",
-          "span": "２５日２１時４９分ころ、地震がありました。",
-          "src": [
-            {
-              "ty": "op",
-              "l": "気象庁 地震・火山"
-            }
-          ]
-        },
-        {
-          "t": "25日午後9時49分ごろ、地震による強い揺れを感じた。",
-          "span": "２５日２１時４９分ころ、地震による強い揺れを感じました。",
-          "src": [
-            {
-              "ty": "op",
-              "l": "気象庁 地震・火山"
-            }
-          ]
-        },
-        {
-          "t": "震度3以上が観測された地域がある。",
-          "span": "震度３以上が観測された地域をお知らせします。",
-          "src": [
-            {
-              "ty": "op",
-              "l": "気象庁 地震・火山"
-            }
-          ]
-        },
-        {
-          "t": "25日午後5時09分ごろ、地震があった。",
-          "span": "２５日１７時０９分ころ、地震がありました。",
-          "src": [
-            {
-              "ty": "op",
-              "l": "気象庁 地震・火山"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "25日午後9時49分ごろ、熊本県球磨地方を震源とするマグニチュード3.9の地震が発生し、熊本県人吉市で震度3を観測したが、津波の心配はない。25日午後5時09分ごろにも地震があった。",
-      "note": "複数の出典から、発生時刻や震源地、震度に関する事実情報を抽出した。25日午後5時09分ごろの地震に関する詳細は、提供されたテキストからは不明。",
-      "audit": {
-        "changed": false,
-        "issues": []
-      }
-    },
-    {
-      "headline": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-      "slug": "AsBangladeshsoustedleade",
-      "independentSources": 2,
-      "sources": [
-        "BBC World",
-        "Al Jazeera"
-      ],
-      "links": [
-        {
-          "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss"
-        },
-        {
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss"
-        }
-      ],
-      "issue": "パキスタンとバングラデシュのニュースにおける事実関係と、バングラデシュの元首相の帰還に関する懸念は何か？",
-      "stasis": "事実",
-      "facts": [
-        {
-          "t": "パキスタンの葬儀での自爆攻撃で少なくとも19人が死亡した。",
-          "span": "At least 19 people killed in suicide bombing at Pakistan funeral",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "パキスタンのハイバル・パシュトゥンクワ州での爆発による死者数はさらに増加する可能性があると地元メディアは報じている。",
-          "span": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "バングラデシュの追放された指導者シェイク・ハシナは、まもなく帰還すると主張している。",
-          "span": "As Bangladesh's ousted leader says she'll return any minute",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "バングラデシュ当局は、追放された首相のインドからの帰還の可能性に備え、国境警備を強化している。",
-          "span": "Tensions mount as authorities reinforce border security over possible return of ousted PM from India",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "2017年以降、130億ドルのルップル原子力プロジェクトに関連して、今年3人を含む51人のロシア人が死亡したと警察は述べている。",
-          "span": "Police say 51 Russians, including three this month, associated with $13bn Rooppur nuclear project have died since 2017",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "パキスタンでの自爆攻撃で少なくとも19人が死亡し、死者数は増加する可能性がある。バングラデシュの追放された指導者シェイク・ハシナは帰還を主張しており、当局は国境警備を強化している。また、2017年以降、バングラデシュの原子力プロジェクトに関連して多数のロシア人が死亡している。",
-      "note": "プライバシー配慮のため、バングラデシュの元首相の有罪判決の詳細は省略した。",
-      "audit": {
-        "changed": true,
-        "issues": [
-          "Fact 3のspanを短縮しました。元テキストの \"As Bangladesh's ousted leader says she'll return any minute, people fear violence。Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against\" から、評価や文脈情報（people fear violence, insists she will return, in spite of being sentenced to death after she was found guilty of crimes against）を除去し、事実のみを抽出しました。",
-          "Fact 3のtを修正しました。元の \"バングラデシュの追放された指導者シェイク・ハシナは、死刑判決を受けたにもかかわらず、まもなく帰還すると主張している\" から、 \"死刑判決を受けたにもかかわらず\" を削除し、事実のみを抽出しました。",
-          "Consensusから \"評価は割れる\" を削除しました。これは抽出エンジンの解釈であり、事実ではないためです。"
-        ]
-      }
-    },
-    {
-      "headline": "中道改革連合の渡辺代表は来年分の政党交付金を受け取らず、２月までに解党すると表明した",
-      "slug": "中道改革連合の渡辺代表は来年分の政党交付金を受け",
-      "independentSources": 2,
-      "sources": [
-        "Yahoo!ニュース 主要",
-        "時事ドットコム"
-      ],
-      "links": [
-        {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6607604?source=rss"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026122500761&g=pol&m=rss"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026122500754&g=flash&m=rss"
-        }
-      ],
-      "issue": "中道改革連合は来年2月までに解党するか？",
-      "stasis": "事実",
-      "facts": [
-        {
-          "t": "中道改革連合は来年2月までに解党する予定である。",
-          "span": "来年2月までに解散の予定",
+          "t": "26日から27日にかけて、日本海側で警報級の大雪となる可能性がある。",
+          "span": "26～27日 日本海側で警報級大雪か",
           "src": [
             {
               "ty": "press",
@@ -380,18 +68,72 @@
           ]
         },
         {
-          "t": "中道改革連合は来年分の政党交付金を受け取らない。",
-          "span": "来年分の政党交付金を受け取らず",
+          "t": "帰省ラッシュなど移動の多い時期に大雪が予想されている。",
+          "span": "帰省ラッシュなど移動の多い時期に予想されている大雪",
           "src": [
             {
               "ty": "press",
-              "l": "時事ドットコム"
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "26日から27日にかけて、北日本から西日本の日本海側を中心に広い範囲で大雪が予想されており、積雪の急増や警報級の大雪のおそれがある。帰省ラッシュなど移動の多い時期に予想されている。",
+      "note": "プライバシー配慮のため、個別の交通影響に関する具体的な情報は facts に含めていません。",
+      "audit": {
+        "changed": false,
+        "issues": []
+      }
+    },
+    {
+      "headline": "小泉氏、情報収集に積極性欠く　残虐行為報告されず、検証の余地―特別防衛監察、３尉死亡事件",
+      "slug": "小泉氏情報収集に積極性欠く残虐行為報告されず検証",
+      "independentSources": 2,
+      "sources": [
+        "NHK 主要ニュース",
+        "時事ドットコム"
+      ],
+      "links": [
+        {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261225de97817"
+        },
+        {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261225de97397"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026122500329&g=pol&m=rss"
+        }
+      ],
+      "issue": "陸上自衛隊員死亡事件における貸し会議室の利用と情報報告の検証は妥当か？",
+      "stasis": "policy",
+      "facts": [
+        {
+          "t": "陸上自衛隊の25歳の隊員が死亡した事件で、「私的な訓練」と称した集まりが終わった日の日中に、逮捕された自衛隊員のうち1人が貸し会議室を予約し、複数人が集まっていたことが分かった。",
+          "span": "「私的な訓練」と称した集まりが終わった日の日中に、逮捕された自衛隊員のうち1人が、貸し会議室を予約し複数人が集まっていたことが分かりました",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
             }
           ]
         },
         {
-          "t": "中道改革連合は来年2月までに解党する。",
-          "span": "２月までに解党する",
+          "t": "小泉防衛大臣は、防衛省と自衛隊の双方の報告の姿勢に検証の余地があるとした防衛省の特別防衛監察の最初の報告内容について、隊員死亡事案について直接報告を指示した。",
+          "span": "小泉防衛大臣は、防衛省と自衛隊の双方の報告の姿勢に検証の余地があるなどとした防衛省の特別防衛監察の最初の報告の内容の一",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "特別防衛監察は、3尉死亡事件に関して、小泉氏が情報収集に積極性を欠き、残虐行為が報告されず、検証の余地があると指摘した。",
+          "span": "小泉氏、情報収集に積極性欠く　残虐行為報告されず、検証の余地―特別防衛監察、３尉死亡事件",
           "src": [
             {
               "ty": "press",
@@ -401,8 +143,149 @@
         }
       ],
       "positions": [],
-      "consensus": "中道改革連合は来年2月までに解党する予定であり、来年分の政党交付金は受け取らない。",
-      "note": "複数の記事で同じ事実が報じられているため、事実の重複は統合し、各事実のspanは最も短いものを採用した。渡辺代表の発言は事実の表明であり、特定の立場への賛否を示すものではないため、stanceはneutralとした。",
+      "consensus": "陸上自衛隊員死亡事件に関連し、逮捕された自衛隊員のうち1人が「私的な訓練」後に貸し会議室を予約し複数人が集まっていたことが判明した。小泉防衛大臣は報告姿勢に検証の余地があるとし、特別防衛監察は小泉氏の情報収集の積極性や残虐行為の報告不足を指摘した。評価は割れる。",
+      "note": "プライバシーに配慮し、事件の詳細や関係者の特定につながる情報は最小限に留めた。",
+      "audit": {
+        "changed": false,
+        "issues": []
+      }
+    },
+    {
+      "headline": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "slug": "Wereonconstantcombataler",
+      "independentSources": 2,
+      "sources": [
+        "Yahoo!ニュース 主要",
+        "BBC World"
+      ],
+      "links": [
+        {
+          "source": "Yahoo!ニュース 主要",
+          "link": "https://news.yahoo.co.jp/pickup/6607614?source=rss"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "issue": "ロシアとウクライナはクリスマス停戦を互いに遵守したか？",
+      "stasis": "事実",
+      "facts": [
+        {
+          "t": "ロシアとウクライナは、クリスマス停戦期間中に互いに違反を主張した。",
+          "span": "互いに違反主張",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Yahoo!ニュース 主要"
+            }
+          ]
+        },
+        {
+          "t": "ロシアとウクライナは、クリスマス停戦期間中に互いに違反を主張した。",
+          "span": "Both sides accused each other of violations",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "停戦は3日間の短いもので、両国とも主要な攻撃は報告しなかった。",
+          "span": "but neither reported major strikes on the second of three short ceasefires.",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "ウクライナ兵は、ロシア軍が攻撃を準備しているように見えれば、行動をためらわないと述べている。",
+          "span": "they won't hesitate to act if Russian forces appear to be preparing to attack.",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "ロシアとウクライナはクリスマス停戦期間中に互いに違反を主張したが、主要な攻撃は報告されなかった。停戦の延長については、クレムリンは抵抗したと報じられている。",
+      "note": "プライバシー配慮のため、ウクライナ兵の発言は具体的な個人名ではなく「ウクライナ兵」としています。",
+      "audit": {
+        "changed": true,
+        "issues": [
+          "positions[0].claim: \"停戦の延長に抵抗した\" を \"停戦の延長に抵抗したと報じられている\" に修正。メタ記述の徹底（観点2）のため。",
+          "consensus: \"クレムリンは抵抗した\" を \"クレムリンは抵抗したと報じられている\" に修正。メタ記述の徹底（観点2）のため。"
+        ]
+      }
+    },
+    {
+      "headline": "Supply chain ‘chaos’: China warns US against signing export bill",
+      "slug": "SupplychainchaosChinawar",
+      "independentSources": 2,
+      "sources": [
+        "BBC World",
+        "Al Jazeera"
+      ],
+      "links": [
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss"
+        }
+      ],
+      "issue": "米国による半導体法案が世界経済に混乱をもたらすか？",
+      "stasis": "政策",
+      "facts": [
+        {
+          "t": "米国が半導体法案を制定した。",
+          "span": "the legislation",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "米国がイランの原油輸出を阻止していると主張している。",
+          "span": "",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "t": "イランが非公式ルートや輸出多様化を模索している。",
+          "span": "Tehran explores unofficial routes and diversifies expor",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "米国が制定した半導体法案や輸出管理法案について、中国やトランプ氏は世界経済やサプライチェーンに混乱をもたらすリスクがあると警告している。米国はイランの原油輸出を阻止していると主張しているが、イランは非公式ルートや輸出多様化を模索している。",
+      "note": "プライバシー配慮のため、個人名は公表されている範囲で記載。",
       "audit": {
         "changed": false,
         "issues": []
