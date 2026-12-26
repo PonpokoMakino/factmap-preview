@@ -1,35 +1,41 @@
 {
-  "builtAt": "2026-12-25T19:16:45.565Z",
+  "builtAt": "2026-12-26T03:16:23.968Z",
   "note": "配信スニペット由来・本文非使用。事実はengineが自前の言葉で再表現。",
   "maps": [
     {
-      "headline": "【大雪のおそれ】北～西日本の日本海側中心 すでに交通影響も",
-      "slug": "大雪のおそれ北西日本の日本海側中心すでに交通影響",
-      "independentSources": 2,
+      "headline": "北海道～中国地方 日本海側で雪強まる 立往生など交通影響警戒",
+      "slug": "北海道中国地方日本海側で雪強まる立往生など交通影",
+      "independentSources": 4,
       "sources": [
         "NHK 主要ニュース",
-        "Yahoo!ニュース 主要"
+        "Yahoo!ニュース 主要",
+        "時事ドットコム",
+        "気象庁 気象警報・注意報"
       ],
       "links": [
         {
           "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261225de97329"
-        },
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261225de97879"
+          "link": "https://news.web.nhk/newsweb/na/nd-20261226de97921"
         },
         {
           "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6607619?source=rss"
+          "link": "https://news.yahoo.co.jp/pickup/6607655?source=rss"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026122600120&g=soc&m=rss"
+        },
+        {
+          "source": "気象庁 気象警報・注意報",
+          "link": "https://www.data.jma.go.jp/developer/xml/data/20261226022648_0_VPFJ51_017000.xml"
         }
       ],
-      "issue": "年末年始にかけて、北日本から西日本の日本海側を中心に大雪となるか？",
+      "issue": "日本海側の大雪や暴風雪に対して厳重な警戒が必要か",
       "stasis": "事実",
       "facts": [
         {
-          "t": "強い冬型の気圧配置と寒気の影響で、26日から27日にかけて、北日本から西日本の日本海側を中心に広い範囲で大雪が予想されている。",
-          "span": "26日から27日にかけて、北日本から西日本の日本海側を中心に広い範囲で大雪が予想されています",
+          "t": "北海道から中国地方にかけての日本海側を中心に雪が強く降っている",
+          "span": "北海道から中国地方にかけての日本海側を中心に雪が強く降っているところがあります",
           "src": [
             {
               "ty": "press",
@@ -38,8 +44,8 @@
           ]
         },
         {
-          "t": "日本海側では積雪が急増するおそれがある。",
-          "span": "日本海側で積雪が急増するおそれがある",
+          "t": "27日にかけて今シーズン一番の寒気が流れ込み日本海側では積雪が急増するおそれがある",
+          "span": "27日にかけて今シーズン一番の寒気が流れ込み日本海側では積雪が急増するおそれ",
           "src": [
             {
               "ty": "press",
@@ -48,18 +54,8 @@
           ]
         },
         {
-          "t": "ふだんあまり雪が積もらない太平洋側でも雪が降る可能性がある。",
-          "span": "ふだんあまり雪が積もらない太平…",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "26日から27日にかけて、日本海側で警報級の大雪となる可能性がある。",
-          "span": "26～27日 日本海側で警報級大雪か",
+          "t": "日本海側を中心に平地でも大雪が予想されている",
+          "span": "日本海側中心に平地でも大雪 警戒",
           "src": [
             {
               "ty": "press",
@@ -68,8 +64,210 @@
           ]
         },
         {
-          "t": "帰省ラッシュなど移動の多い時期に大雪が予想されている。",
-          "span": "帰省ラッシュなど移動の多い時期に予想されている大雪",
+          "t": "強い冬型による大雪が続き交通障害が発生している",
+          "span": "強い冬型、大雪続く　交通障害に警戒",
+          "src": [
+            {
+              "ty": "wire",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "渡島・檜山地方では27日にかけてふぶきや吹きだまりによる交通障害、強風やなだれに注意が呼びかけられている",
+          "span": "渡島・檜山地方では、引き続き２７日にかけて、ふぶきや吹きだまりによる交通障害、強風やなだれに注意してください",
+          "src": [
+            {
+              "ty": "prim",
+              "l": "気象庁 気象警報・注意報"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "強い冬型の気圧配置と寒気の影響により、北海道から中国地方の日本海側を中心に雪が強まり、交通障害や積雪急増への警戒が呼びかけられている点について事実上の合意がある。",
+      "note": "事実合意型の気象情報のため positions は空配列",
+      "audit": {
+        "changed": true,
+        "issues": [
+          "factsの項目で「〜が呼びかけられている」と表現されていた部分について、気象庁等の公的発表に基づく客観的事実としての記述（「〜が予想されている」「〜に注意が呼びかけられている」）に整理しました。",
+          "consensusの表現を地の文の客観的トーンに調整しました。"
+        ]
+      }
+    },
+    {
+      "headline": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "slug": "Russialaunchesmissileatt",
+      "independentSources": 3,
+      "sources": [
+        "時事ドットコム",
+        "BBC World",
+        "Al Jazeera"
+      ],
+      "links": [
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026122600077&g=int&m=rss"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
+        }
+      ],
+      "issue": "クリスマス停戦終了後のウクライナ戦線の状況およびキエフへの攻撃について",
+      "stasis": "事実",
+      "facts": [
+        {
+          "t": "クリスマスを機とする停戦期間が終了した",
+          "span": "Christmas ceasefire expires",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "前線で違反があった",
+          "span": "前線で違反",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "大規模な攻撃はなかったと報じられている",
+          "span": "大規模攻撃なし",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "ロシアがクリスマス停戦の期限切れ後にキエフへミサイル攻撃を行った",
+          "span": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+          "src": [
+            {
+              "ty": "wire",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "市内で爆発が報告され、住民に避難が呼びかけられた",
+          "span": "explosions in the city, urging residents to shelter",
+          "src": [
+            {
+              "ty": "wire",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "サイバー攻撃の警告を受けてカナダで現金需要が急増した",
+          "span": "Demand for cash jumps in Canada after cyber-attack warning",
+          "src": [
+            {
+              "ty": "wire",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "オタワが住民に対して万が一に備え現金を少し手元に置いておくよう助言した",
+          "span": "Ottawa advised residents to keep some on hand in case a cyb",
+          "src": [
+            {
+              "ty": "wire",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "一部のカナダ人が現金の引き出しに関する問題を報告している",
+          "span": "Some Canadians have reported problems withdrawing cash",
+          "src": [
+            {
+              "ty": "wire",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "48時間の停戦期間が終了した後、弾道ミサイル攻撃がインフラ施設に命中した",
+          "span": "Ballistic missile attack hits infrastructure facility",
+          "src": [
+            {
+              "ty": "wire",
+              "l": "Al Jazeera"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "クリスマス停戦の終了やキエフへのミサイル攻撃、カナダでの現金需要の増加に関する複数の事実報道がなされているが、テキスト内に評価や政策方針をめぐる対立主体は存在しない。",
+      "note": "複数事案（ウクライナ情勢とカナダの現金需要）のニュースが混在している事実合意型の構成。issueを中立かつ賛否の対立を含まない形に修正し、factsおよびpositionsの表現をメタ記述や事実ベースに整えた。",
+      "audit": {
+        "changed": true,
+        "issues": [
+          "issueが「正当か、あるいは大規模なものか」と賛否を過剰に作り出していたため、中立的な問いに修正した。",
+          "factsの項目で「大規模な攻撃はなかった」を断定形から「と報じられている」に調整。",
+          "positionsのclaimを地の文の断定から「〜と報じられている／述べている」というメタ記述に修正。",
+          "position spanが原文に無い→除去「reporting explosio…」"
+        ]
+      }
+    },
+    {
+      "headline": "フィンランド大統領“領空侵入はロシア巡航ミサイルの可能性”",
+      "slug": "フィンランド大統領領空侵入はロシア巡航ミサイルの",
+      "independentSources": 3,
+      "sources": [
+        "NHK 主要ニュース",
+        "Yahoo!ニュース 主要",
+        "時事ドットコム"
+      ],
+      "links": [
+        {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261226de97945"
+        },
+        {
+          "source": "Yahoo!ニュース 主要",
+          "link": "https://news.yahoo.co.jp/pickup/6607639?source=rss"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026122500953&g=int&m=rss"
+        }
+      ],
+      "issue": "フィンランド領空に侵入し撃墜された飛行物体はロシアの巡航ミサイルか？",
+      "stasis": "事実",
+      "facts": [
+        {
+          "t": "フィンランドの領空に飛行物体が侵入し、軍によって撃墜された。",
+          "span": "フィンランドの領空に侵入し軍が撃墜した飛行物体",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "撃墜された飛行物体がロシアの巡航ミサイルであった可能性が非常に高いとフィンランド大統領が明らかにした。",
+          "span": "ロシアの巡航ミサイルだった可能性が非常に高いと明らかにし",
           "src": [
             {
               "ty": "press",
@@ -79,16 +277,20 @@
         }
       ],
       "positions": [],
-      "consensus": "26日から27日にかけて、北日本から西日本の日本海側を中心に広い範囲で大雪が予想されており、積雪の急増や警報級の大雪のおそれがある。帰省ラッシュなど移動の多い時期に予想されている。",
-      "note": "プライバシー配慮のため、個別の交通影響に関する具体的な情報は facts に含めていません。",
+      "consensus": "フィンランド領空に侵入し撃墜された飛行物体がロシアの巡航ミサイルである可能性について、フィンランド大統領は非常に高いとの見解を示し、NATOは警戒・連帯の姿勢を示している。評価は割れていない。",
+      "note": "複数の報道機関が同じ内容を報じているため、事実関係の合意は高いと判断される。",
       "audit": {
-        "changed": false,
-        "issues": []
+        "changed": true,
+        "issues": [
+          "positionsのclaimを「〜と述べている／〜と報じられている」のメタ記述に修正しました。",
+          "positionsのclaimを「〜と述べている」のメタ記述に修正しました。",
+          "positionsのclaimを「〜と述べている」のメタ記述に修正しました。"
+        ]
       }
     },
     {
-      "headline": "小泉氏、情報収集に積極性欠く　残虐行為報告されず、検証の余地―特別防衛監察、３尉死亡事件",
-      "slug": "小泉氏情報収集に積極性欠く残虐行為報告されず検証",
+      "headline": "京成線、一部区間で運転再開　２６日中の全線再開目指す―東京",
+      "slug": "京成線一部区間で運転再開日中の全線再開目指す東京",
       "independentSources": 2,
       "sources": [
         "NHK 主要ニュース",
@@ -97,198 +299,56 @@
       "links": [
         {
           "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261225de97817"
-        },
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261225de97397"
+          "link": "https://news.web.nhk/newsweb/na/nd-20261226de98011"
         },
         {
           "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026122500329&g=pol&m=rss"
+          "link": "https://www.jiji.com/jc/article?k=2026122600128&g=soc&m=rss"
         }
       ],
-      "issue": "陸上自衛隊員死亡事件における貸し会議室の利用と情報報告の検証は妥当か？",
-      "stasis": "policy",
-      "facts": [
-        {
-          "t": "陸上自衛隊の25歳の隊員が死亡した事件で、「私的な訓練」と称した集まりが終わった日の日中に、逮捕された自衛隊員のうち1人が貸し会議室を予約し、複数人が集まっていたことが分かった。",
-          "span": "「私的な訓練」と称した集まりが終わった日の日中に、逮捕された自衛隊員のうち1人が、貸し会議室を予約し複数人が集まっていたことが分かりました",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "小泉防衛大臣は、防衛省と自衛隊の双方の報告の姿勢に検証の余地があるとした防衛省の特別防衛監察の最初の報告内容について、隊員死亡事案について直接報告を指示した。",
-          "span": "小泉防衛大臣は、防衛省と自衛隊の双方の報告の姿勢に検証の余地があるなどとした防衛省の特別防衛監察の最初の報告の内容の一",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "特別防衛監察は、3尉死亡事件に関して、小泉氏が情報収集に積極性を欠き、残虐行為が報告されず、検証の余地があると指摘した。",
-          "span": "小泉氏、情報収集に積極性欠く　残虐行為報告されず、検証の余地―特別防衛監察、３尉死亡事件",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "陸上自衛隊員死亡事件に関連し、逮捕された自衛隊員のうち1人が「私的な訓練」後に貸し会議室を予約し複数人が集まっていたことが判明した。小泉防衛大臣は報告姿勢に検証の余地があるとし、特別防衛監察は小泉氏の情報収集の積極性や残虐行為の報告不足を指摘した。評価は割れる。",
-      "note": "プライバシーに配慮し、事件の詳細や関係者の特定につながる情報は最小限に留めた。",
-      "audit": {
-        "changed": false,
-        "issues": []
-      }
-    },
-    {
-      "headline": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "slug": "Wereonconstantcombataler",
-      "independentSources": 2,
-      "sources": [
-        "Yahoo!ニュース 主要",
-        "BBC World"
-      ],
-      "links": [
-        {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6607614?source=rss"
-        },
-        {
-          "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "issue": "ロシアとウクライナはクリスマス停戦を互いに遵守したか？",
+      "issue": "",
       "stasis": "事実",
       "facts": [
         {
-          "t": "ロシアとウクライナは、クリスマス停戦期間中に互いに違反を主張した。",
-          "span": "互いに違反主張",
+          "t": "京成電鉄押上線は脱線事故の影響で全線で運転を見合わせていた",
+          "span": "全線で運転を取りやめていましたが",
           "src": [
             {
               "ty": "press",
-              "l": "Yahoo!ニュース 主要"
+              "l": "NHK"
             }
           ]
         },
         {
-          "t": "ロシアとウクライナは、クリスマス停戦期間中に互いに違反を主張した。",
-          "span": "Both sides accused each other of violations",
+          "t": "26日朝、一部の区間で運転が再開された",
+          "span": "26日朝、一部の区間で運転を再開しました",
           "src": [
             {
               "ty": "press",
-              "l": "BBC World"
+              "l": "NHK"
             }
           ]
         },
         {
-          "t": "停戦は3日間の短いもので、両国とも主要な攻撃は報告しなかった。",
-          "span": "but neither reported major strikes on the second of three short ceasefires.",
+          "t": "残る区間でも復旧が進められており、26日中の運転再開を目指している",
+          "span": "残る区間でも復旧を進めていて、26日中の運転再開を目指す",
           "src": [
             {
               "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "ウクライナ兵は、ロシア軍が攻撃を準備しているように見えれば、行動をためらわないと述べている。",
-          "span": "they won't hesitate to act if Russian forces appear to be preparing to attack.",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
+              "l": "NHK"
             }
           ]
         }
       ],
       "positions": [],
-      "consensus": "ロシアとウクライナはクリスマス停戦期間中に互いに違反を主張したが、主要な攻撃は報告されなかった。停戦の延長については、クレムリンは抵抗したと報じられている。",
-      "note": "プライバシー配慮のため、ウクライナ兵の発言は具体的な個人名ではなく「ウクライナ兵」としています。",
+      "consensus": "京成電鉄押上線は脱線事故の影響で全線運休していたが、26日朝に一部区間で運転が再開され、残る区間の復旧と26日中の運転再開に向けた作業が進められている。",
+      "note": "事実合意型。実在の対立軸や評価が存在しないため、issueを空欄（事実合意型）に変更。",
       "audit": {
         "changed": true,
         "issues": [
-          "positions[0].claim: \"停戦の延長に抵抗した\" を \"停戦の延長に抵抗したと報じられている\" に修正。メタ記述の徹底（観点2）のため。",
-          "consensus: \"クレムリンは抵抗した\" を \"クレムリンは抵抗したと報じられている\" に修正。メタ記述の徹底（観点2）のため。"
+          "テキスト内に反対意見や対立が存在しないため、issueを立てずに事実合意型として整理するよう修正した。",
+          "factsの表現をテキストのニュアンスに合わせ、評価混入を防ぐ形に微修正した。"
         ]
-      }
-    },
-    {
-      "headline": "Supply chain ‘chaos’: China warns US against signing export bill",
-      "slug": "SupplychainchaosChinawar",
-      "independentSources": 2,
-      "sources": [
-        "BBC World",
-        "Al Jazeera"
-      ],
-      "links": [
-        {
-          "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss"
-        },
-        {
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss"
-        }
-      ],
-      "issue": "米国による半導体法案が世界経済に混乱をもたらすか？",
-      "stasis": "政策",
-      "facts": [
-        {
-          "t": "米国が半導体法案を制定した。",
-          "span": "the legislation",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "米国がイランの原油輸出を阻止していると主張している。",
-          "span": "",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "イランが非公式ルートや輸出多様化を模索している。",
-          "span": "Tehran explores unofficial routes and diversifies expor",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "米国が制定した半導体法案や輸出管理法案について、中国やトランプ氏は世界経済やサプライチェーンに混乱をもたらすリスクがあると警告している。米国はイランの原油輸出を阻止していると主張しているが、イランは非公式ルートや輸出多様化を模索している。",
-      "note": "プライバシー配慮のため、個人名は公表されている範囲で記載。",
-      "audit": {
-        "changed": false,
-        "issues": []
       }
     }
   ]
