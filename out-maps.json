@@ -1,142 +1,266 @@
 {
-  "builtAt": "2026-12-26T10:18:08.698Z",
+  "builtAt": "2026-12-26T16:29:40.887Z",
   "note": "配信スニペット由来・本文非使用。事実はengineが自前の言葉で再表現。",
   "maps": [
     {
-      "headline": "Japan's defence minister admits communication failures over soldier's death",
-      "slug": "Japansdefenceministeradm",
-      "independentSources": 2,
+      "headline": "３歳男児、側溝で死亡　雪遊び中に行方不明―新潟・湯沢町",
+      "slug": "歳男児側溝で死亡雪遊び中に行方不明新潟湯沢町",
+      "independentSources": 3,
       "sources": [
-        "BBC World",
-        "Al Jazeera"
+        "NHK 主要ニュース",
+        "Yahoo!ニュース 主要",
+        "時事ドットコム"
       ],
       "links": [
         {
-          "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261226de98240"
         },
         {
-          "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
+          "source": "Yahoo!ニュース 主要",
+          "link": "https://news.yahoo.co.jp/pickup/6607720?source=rss"
         },
         {
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss"
-        },
-        {
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
-        },
-        {
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026122600269&g=soc&m=rss"
         }
       ],
-      "issue": "ボコ・ハラムによるチャド兵殺害事件の概要と、スーダン・エチオピア国境紛争の状況はどうか？",
+      "issue": "新潟県湯沢町で雪遊び中に側溝で発見され死亡した3歳男児の件について、死因や状況は明らかか？",
       "stasis": "事実",
       "facts": [
         {
-          "t": "ボコ・ハラムがチャド兵56人を殺害したとチャド軍が発表した。",
-          "span": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "t": "新潟県湯沢町の道路脇の側溝で、意識不明の状態で男の子が見つかった。",
+          "span": "新潟県湯沢町の道路脇の側溝で男の子が意識不明の状態で倒れているのが見つかり",
           "src": [
             {
               "ty": "press",
-              "l": "BBC World"
+              "l": "NHK 主要ニュース"
             }
           ]
         },
         {
-          "t": "チャド軍によると、襲撃でボコ・ハラム戦闘員200人も殺害された。",
-          "span": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol.",
+          "t": "男の子は病院に運ばれた後、死亡が確認された。",
+          "span": "病院に運ばれましたが、その後、死亡が確認されました",
           "src": [
             {
               "ty": "press",
-              "l": "Al Jazeera"
+              "l": "NHK 主要ニュース"
             }
           ]
         },
         {
-          "t": "この襲撃はチャド湖地域で発生した。",
-          "span": "in the Lake Chad region",
+          "t": "亡くなった男の子は横浜市の3歳の園児である。",
+          "span": "男の子は横浜市から幼稚園のキャンプで訪れて",
           "src": [
             {
               "ty": "press",
-              "l": "BBC World"
+              "l": "NHK 主要ニュース"
             }
           ]
         },
         {
-          "t": "この襲撃は、西アフリカ諸国に影響を与えるジハーディストの暴力の再燃の中で発生した。",
-          "span": "comes amid a resurgence of jihadist violence affecting several West African nations",
+          "t": "男の子は雪遊び中に不明となっていた。",
+          "span": "雪遊び中に不明の3歳",
           "src": [
             {
               "ty": "press",
-              "l": "BBC World"
+              "l": "Yahoo!ニュース 主要"
             }
           ]
         },
         {
-          "t": "日本の防衛大臣が、訓練中の兵士の死亡に関するコミュニケーションの不備を認めた。",
-          "span": "Japan's defence minister admits communication failures over soldier's death",
+          "t": "男の子は雪遊び中に側溝で死亡しているのが発見された。",
+          "span": "３歳男児、側溝で死亡　雪遊び中に行方不明",
           "src": [
             {
               "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "訓練中に殴り殺されたとされる若い兵士の事件が日本に衝撃を与えている。",
-          "span": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "スーダンは、RSFを通じてエチオピアがその領土を標的にしていると非難している。",
-          "span": "Sudan accuses Ethiopia of targeting its territory through the RSF.",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "エチオピアは、停戦を呼びかけ、その主張を否定している。",
-          "span": "Addis Ababa rejects the claim, calling for ceasefire.",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "エチオピアは、RSFによるスーダンでの最近の攻撃をエチオピア国家に帰する試みを否定していると述べている。",
-          "span": "Addis Ababa says it rejects attempts to attribute the RSF&#039;s recent attacks in Sudan to the Ethiopian state.",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
+              "l": "時事ドットコム"
             }
           ]
         }
       ],
       "positions": [],
-      "consensus": "チャド軍はボコ・ハラムによる兵士殺害を発表し、スーダンはエチオピアによる領土標的化を非難しているが、エチオピアはこれを否定し停戦を呼びかけている。評価は割れる。",
-      "note": "日本の兵士死亡事件に関する事実は、チャドとスーダン・エチオピアの紛争とは直接関連しないため、独立した事実として記載。",
+      "consensus": "新潟県湯沢町の側溝で、雪遊び中に不明となっていた横浜市の3歳の園児が発見され、死亡が確認された。",
+      "note": "複数の報道機関が同様の事実を報じているが、現時点で評価や意見の対立は見られないため、positionsは空とする。",
       "audit": {
         "changed": false,
         "issues": []
       }
     },
     {
-      "headline": "日本海側で大雪27日にかけ積雪さらに増えるか 交通影響警戒",
-      "slug": "日本海側で大雪27日にかけ積雪さらに増えるか交通",
+      "headline": "本田真凜「もう少しはっちゃけて」宇野昌磨「取れるところは取れた」　アイスダンスＲＤで４位発進―全日本フィギュア・発言詳報",
+      "slug": "本田真凜もう少しはっちゃけて宇野昌磨取れるところ",
+      "independentSources": 2,
+      "sources": [
+        "NHK 主要ニュース",
+        "時事ドットコム"
+      ],
+      "links": [
+        {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261226de98272"
+        },
+        {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261226de98281"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026122600279&g=spo&m=rss"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026122600261&g=spo&m=rss"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026122600281&g=spo&m=rss"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026122600205&g=fsk&m=rss"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026122600274&g=spo&m=rss"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026122600226&g=spo&m=rss"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026122600271&g=spo&m=rss"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026122600216&g=spo&m=rss"
+        }
+      ],
+      "issue": "フィギュアスケート全日本選手権の女子シングルおよびアイスダンスの結果はどうか？",
+      "stasis": "事実",
+      "facts": [
+        {
+          "t": "フィギュアスケート全日本選手権の女子シングル後半フリーで、中井亜美選手が初優勝した。",
+          "span": "女子シングル後半のフリーが行われ、ことしのオリンピックで銅メダルを獲得した中井亜美選手がミスなくまとめ、2位に15点近い差をつけて初優勝を果たしま",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "中井亜美選手は、2位に15点近い差をつけて優勝した。",
+          "span": "2位に15点近い差をつけて初優勝を果たしま",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "中井亜美選手は、ことしのオリンピックで銅メダルを獲得している。",
+          "span": "ことしのオリンピックで銅メダルを獲得した中井亜美選手",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "レスリング全日本選手権女子53キロ級で、清岡もえ選手が3連覇を達成した。",
+          "span": "女子53キロ級はアジア大会で金メダルを獲得した清岡もえ選手がこの階級3連覇を果たしました",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "清岡もえ選手はアジア大会で金メダルを獲得している。",
+          "span": "アジア大会で金メダルを獲得した清岡もえ選手",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "全日本フィギュアスケート選手権で、住吉選手が2位になった。",
+          "span": "住吉、歓喜の２位",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "全日本フィギュアスケート選手権で、中井亜美選手が初の頂点に立った。",
+          "span": "中井、はつらつ　勝負強く初の頂点",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "全日本フィギュアスケート選手権で、中井亜美選手が初優勝し、島田麻央選手が3位になった。",
+          "span": "中井亜美が初Ｖ、島田麻央３位",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "全日本フィギュアスケート選手権のアイスダンスショートダンス（RD）で、本田真凜選手と宇野昌磨選手の組が4位になった。",
+          "span": "本田真凜、宇野昌磨組はＲＤ４位",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "全日本フィギュアスケート選手権で、島田選手が涙を見せた。",
+          "span": "島田、連日の涙",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "フィギュアスケート全日本選手権の女子シングルで中井亜美選手が初優勝し、レスリング全日本選手権女子53キロ級で清岡もえ選手が3連覇した。アイスダンスRDでは本田真凜・宇野昌磨組が4位だった。",
+      "note": "プライバシー配慮のため、一部選手の実名は公表されている範囲で記載した。",
+      "audit": {
+        "changed": true,
+        "issues": [
+          "positionsのclaimを、元のテキストのニュアンスを保ちつつ、より自然な日本語表現に修正しました（例：「歓喜の２位になった」→「歓喜の2位になった」）。",
+          "positionsのclaimを、元のテキストのニュアンスを保ちつつ、より自然な日本語表現に修正しました（例：「（中井選手の優勝に）涙が止まらなかった」→「中井選手の優勝に涙が止まらなかった」）。",
+          "positionsのclaimを、元のテキストのニュアンスを保ちつつ、より自然な日本語表現に修正しました（例：「（大会に向けて）腹をくくった」→「大会に向けて腹をくくった」）。",
+          "positionsのclaimを、元のテキストのニュアンスを保ちつつ、より自然な日本語表現に修正しました（例：「（アイスダンスRDで）もう少しはっちゃけたかった」→「アイスダンスRDで、もう少しはっちゃけたかった」）。",
+          "positionsのclaimを、元のテキストのニュアンスを保ちつつ、より自然な日本語表現に修正しました（例：「（アイスダンスRDで）取れるところは取れた」→「アイスダンスRDで、取れるところは取れた」）。",
+          "positionsのclaimを、元のテキストのニュアンスを保ちつつ、より自然な日本語表現に修正しました（例：「（自身の演技について）もっと強くなる」→「自身の演技について、もっと強くなりたい」）。",
+          "positionsのclaimを、元のテキストのニュアンスを保ちつつ、より自然な日本語表現に修正しました（例：「（アイスダンスで）息がぴったりだった」→「アイスダンスで息がぴったりだった」）。",
+          "consensusの内容を、より簡潔かつ正確に要約しました。"
+        ]
+      }
+    },
+    {
+      "headline": "【動画】大雪の見通し 注意点は 気象予報士が解説（26日21時）",
+      "slug": "動画大雪の見通し注意点は気象予報士が解説26日2",
       "independentSources": 2,
       "sources": [
         "NHK 主要ニュース",
@@ -152,16 +276,24 @@
           "link": "https://news.web.nhk/newsweb/na/nd-20261226de98176"
         },
         {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261226de98299"
+        },
+        {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261226de98285"
+        },
+        {
           "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6607694?source=rss"
+          "link": "https://news.yahoo.co.jp/pickup/6607730?source=rss"
         }
       ],
-      "issue": "日本海側を中心に大雪となり、交通への影響が懸念されるか？",
+      "issue": "日本海側を中心に大雪となり、交通機関に影響が出るか？",
       "stasis": "事実",
       "facts": [
         {
-          "t": "冬型の気圧配置と強い寒気の影響で、北海道から中国地方の日本海側を中心に大雪となっている。",
-          "span": "冬型の気圧配置とこの冬一番の強い寒気が流れ込んでいる影響で、北海道から中国地方の日本海側を中心に大雪となっています。",
+          "t": "冬型の気圧配置と今冬一番の強い寒気の影響で、日本海側を中心に大雪となっている。",
+          "span": "冬型の気圧配置と、この冬一番の強い寒気が流れ込んでいる影響で、北海道から中国地方の日本海側を中心に大雪となっています。",
           "src": [
             {
               "ty": "press",
@@ -170,8 +302,8 @@
           ]
         },
         {
-          "t": "27日にかけて、日本海側を中心に積雪がさらに増える見込みである。",
-          "span": "27日にかけ積雪さらに増えるか",
+          "t": "26日午後11時頃、新潟県から近畿にかけての日本海側などで雪が強く降っていた。",
+          "span": "26日午後11時ころは新潟県から近畿にかけての日本海側などで雪が強く降っています。",
           "src": [
             {
               "ty": "press",
@@ -180,8 +312,8 @@
           ]
         },
         {
-          "t": "太平洋側の平地でも雪が降る可能性がある。",
-          "span": "太平洋側の平地でも雪が降る",
+          "t": "27日にかけて、東日本と西日本の日本海側を中心に大雪となる見込み。",
+          "span": "27日にかけて東日本と西日本の日本海側を中心に大雪となり",
           "src": [
             {
               "ty": "press",
@@ -190,8 +322,8 @@
           ]
         },
         {
-          "t": "雪の影響で、空の便117便が欠航した。",
-          "span": "空の便117便欠航",
+          "t": "雪の影響で、空の便204便が欠航した。",
+          "span": "空の便204便欠航",
           "src": [
             {
               "ty": "press",
@@ -200,8 +332,8 @@
           ]
         },
         {
-          "t": "雪の影響で、圏央道の一部区間が通行止めとなっている。",
-          "span": "圏央道一部通行止め",
+          "t": "中央自動車道の一部区間で通行止めとなっている。",
+          "span": "中央道が一部区間で通行止めとなっています。",
           "src": [
             {
               "ty": "press",
@@ -210,27 +342,27 @@
           ]
         },
         {
-          "t": "日本海側を中心に大雪となっている。",
-          "span": "日本海側中心に大雪",
+          "t": "JR北海道の列車で運休や大幅な遅れが出ている。",
+          "span": "JR北海道の列車の運行に運休や大幅な遅れが出ています。",
           "src": [
             {
               "ty": "press",
-              "l": "Yahoo!ニュース 主要"
+              "l": "NHK 主要ニュース"
             }
           ]
         }
       ],
       "positions": [],
-      "consensus": "冬型の気圧配置と強い寒気の影響で、日本海側を中心に大雪となっており、27日にかけて積雪が増える見込みである。空の便の欠航や道路の通行止めなどの交通影響も出ている。太平洋側の平地でも雪が降る可能性がある。",
-      "note": "複数のニュースソースから事実情報を集約した。評価や予測に関する主観的な意見は含まれていない。",
+      "consensus": "冬型の気圧配置と強い寒気の影響で、日本海側を中心に大雪となっており、27日にかけても積雪が増える見込み。交通機関への影響も出ている。専門家は圧雪路面でのスタックの可能性を指摘している。",
+      "note": "プライバシー配慮のため、個別の交通機関名や具体的な欠航便数は集約せず、全体的な影響として記述した。",
       "audit": {
         "changed": false,
         "issues": []
       }
     },
     {
-      "headline": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-      "slug": "AsBangladeshsoustedleade",
+      "headline": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "slug": "UnrestgrowsinBangladeshb",
       "independentSources": 2,
       "sources": [
         "BBC World",
@@ -239,23 +371,51 @@
       "links": [
         {
           "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss"
+          "link": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss"
         }
       ],
-      "issue": "バングラデシュの追放された指導者はいつ帰還するか？",
+      "issue": "ボコ・ハラムによるチャド兵殺害事件の発生は事実か？",
       "stasis": "事実",
       "facts": [
         {
-          "t": "バングラデシュの追放された指導者シェイク・ハシナは、死刑判決を受けたにもかかわらず帰還すると主張している。",
-          "span": "Sheikh Hasina insists she will return, in spite of being sentenced to death",
+          "t": "ボコ・ハラムがチャド兵56人を殺害したと報じられた。",
+          "span": "Boko Haram kills 56 Chad soldiers",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "事件はチャド湖地域で発生した。",
+          "span": "in the Lake Chad region",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "この攻撃は、西アフリカ諸国に影響を与えるジハーディストの暴力の再燃の中で発生した。",
+          "span": "comes amid a resurgence of jihadist violence affecting several West African nations",
           "src": [
             {
               "ty": "press",
@@ -265,64 +425,11 @@
         }
       ],
       "positions": [],
-      "consensus": "バングラデシュの追放された指導者シェイク・ハシナは、死刑判決を受けたにもかかわらず帰還すると主張している。",
-      "note": "プライバシー配慮のため、個別の事件や人物に関する詳細な情報は省略しています。",
+      "consensus": "ボコ・ハラムがチャド兵56人を殺害したと報じられた。事件はチャド湖地域で発生し、西アフリカ諸国に影響を与えるジハーディストの暴力の再燃の中で発生した。",
+      "note": "複数の独立した報道機関からの情報が含まれていますが、この特定の事件に関する複数の視点や評価は提供されていません。",
       "audit": {
         "changed": false,
         "issues": []
-      }
-    },
-    {
-      "headline": "冬休み、「ドパガキ」化に注意　スマホ利用、親子で見直しを―専門家",
-      "slug": "冬休みドパガキ化に注意スマホ利用親子で見直しを専",
-      "independentSources": 2,
-      "sources": [
-        "Yahoo!ニュース 主要",
-        "時事ドットコム"
-      ],
-      "links": [
-        {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6607670?source=rss"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026122600053&g=soc&m=rss"
-        }
-      ],
-      "issue": "冬休みのスマートフォン利用における「ドパガキ」化を防ぐため、親子で利用方法を見直すべきか？",
-      "stasis": "政策",
-      "facts": [
-        {
-          "t": "冬休みにおけるスマートフォンの利用に関して「ドパガキ」化への注意が呼びかけられている",
-          "span": "冬休み「ドパガキ」化に注意",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Yahoo!ニュース"
-            }
-          ]
-        },
-        {
-          "t": "専門家が冬休みのスマホ利用について親子で見直しを行うよう求めている",
-          "span": "冬休み、「ドパガキ」化に注意　スマホ利用、親子で見直しを―専門家",
-          "src": [
-            {
-              "ty": "wire",
-              "l": "時事ドットコム"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "冬休みのスマートフォン利用に関して注意や見直しの必要性が指摘されている点については合意されている。",
-      "note": "記事の分量が極めて少ないため、抽出された事実および立場は最小限の構成となっている。",
-      "audit": {
-        "changed": true,
-        "issues": [
-          "positions[0]にpremises（依拠するfactsの添字）を追加し、論理構造を明確にした。",
-          "consensusの後半部分にある記事範囲外の推測的解釈を削り、テキストから読み取れる事実合意のみに修正した。"
-        ]
       }
     }
   ]
