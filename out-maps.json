@@ -1,74 +1,118 @@
 {
-  "builtAt": "2026-12-28T00:59:40.411Z",
+  "builtAt": "2026-12-29T09:25:43.091Z",
   "note": "配信スニペット由来・本文非使用。事実はengineが自前の言葉で再表現。",
   "maps": [
     {
-      "headline": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
-      "slug": "TrumprefusestosignUSCong",
-      "independentSources": 3,
+      "headline": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
+      "slug": "PhotosProtestseruptworld",
+      "independentSources": 4,
       "sources": [
-        "Yahoo!ニュース 主要",
+        "NHK 主要ニュース",
         "時事ドットコム",
+        "BBC World",
         "Al Jazeera"
       ],
       "links": [
         {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6607876?source=rss"
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261229de99268"
         },
         {
           "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026122800114&g=int&m=rss"
+          "link": "https://www.jiji.com/jc/article?k=2026122900549&g=int&m=rss"
         },
         {
           "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026122800128&g=flash&m=rss"
+          "link": "https://www.jiji.com/jc/article?k=2026122900274&g=int&m=rss"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss"
+          "link": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss"
         }
       ],
-      "issue": "米大統領による半導体輸出規制法案への署名拒否と成立容認をどう評価すべきか",
-      "stasis": "政策",
+      "issue": "アメリカによるキューバへの軍事行動は正当か、また今後の米・キューバ関係はどうなるか？",
+      "stasis": "評価・予測（割れる）",
       "facts": [
         {
-          "t": "米大統領が対中半導体輸出規制法案への署名を拒否する意向を示した",
-          "span": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+          "t": "アメリカのトランプ大統領は、カリブ海の社会主義国キューバを攻撃したと主張した。",
+          "span": "カリブ海の社会主義国キューバを攻撃したあと",
           "src": [
             {
-              "ty": "wire",
-              "l": "Al Jazeera"
+              "ty": "press",
+              "l": "NHK 主要ニュース"
             }
           ]
         },
         {
-          "t": "米大統領が法案の成立自体は容認する考えを示した",
-          "span": "成立は容認",
+          "t": "アメリカのトランプ大統領は、ルビオ国務長官とキューバ側の電話協議が、この日と翌日に予定されていると主張した。",
+          "span": "ルビオ国務長官とキューバ側の電話協議がこの日と翌日に予定されていると主張しました",
           "src": [
             {
-              "ty": "wire",
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "アメリカの民主党は、トランプ政権によるキューバへの攻撃について、政権を追及する方針である。",
+          "span": "政権追及",
+          "src": [
+            {
+              "ty": "press",
               "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "アメリカの民主党は、トランプ政権の説明に満足しておらず、戦争権限措置を推進している。",
+          "span": "Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to c",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "イスラエルによる攻撃でヒズボラの司令官が死亡した。",
+          "span": "Funeral held for Hezbollah commander killed in Israeli strike",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "イスラエルによるヒズボラへの攻撃は、ガディ・アイゼンコット氏が首相に就任して以来、最も重大なものとなった。",
+          "span": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
             }
           ]
         }
       ],
       "positions": [],
-      "consensus": "米大統領が半導体輸出規制法案への署名を拒否する一方で成立自体は容認していることについて事実関係はおおむね一致している。",
-      "note": "",
+      "consensus": "アメリカによるキューバへの軍事行動について、アメリカの民主党や各地のデモ参加者は批判的な立場をとっているが、アメリカ大統領は攻撃したと主張し、協議が予定されているとしている。評価は割れている。",
+      "note": "プライバシー配慮のため、個人名は公表されている範囲で記載。イスラエルとヒズボラの件は、文脈上関連性が低いと判断し、事実としてのみ記載。",
       "audit": {
-        "changed": true,
-        "issues": [
-          "positionsのclaimを「〜と述べている／と報じられている」というメタ記述の構造に修正した。",
-          "position 0のspanを元テキストの該当部分に差し替えた。",
-          "position 0のstanceをattackからagainstに修正した。",
-          "position spanが原文に無い→除去「The president accu…」"
-        ]
+        "changed": false,
+        "issues": []
       }
     },
     {
-      "headline": "宮崎県知事選 東国原英夫氏が当選 16年ぶり復帰へ",
-      "slug": "宮崎県知事選東国原英夫氏が当選16年ぶり復帰へ",
+      "headline": "1997年の大阪夫婦強盗殺人事件 84歳の死刑囚が死亡",
+      "slug": "1997年の大阪夫婦強盗殺人事件84歳の死刑囚が",
       "independentSources": 3,
       "sources": [
         "NHK 主要ニュース",
@@ -78,27 +122,23 @@
       "links": [
         {
           "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261227de98479"
+          "link": "https://news.web.nhk/newsweb/na/nd-20261229de99249"
         },
         {
           "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6607846?source=rss"
+          "link": "https://news.yahoo.co.jp/pickup/6608048?source=rss"
         },
         {
           "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026122700271&g=pol&m=rss"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026122700291&g=pol&m=rss"
+          "link": "https://www.jiji.com/jc/article?k=2026122900548&g=soc&m=rss"
         }
       ],
-      "issue": "宮崎県知事選挙で東国原英夫氏は当選したか？",
+      "issue": "1997年の大阪夫婦強盗殺人事件で死刑が確定していた死刑囚は死亡したか？",
       "stasis": "事実",
       "facts": [
         {
-          "t": "宮崎県知事選挙で、元知事の東国原英夫氏が当選した。",
-          "span": "元知事の東国原英夫氏が、5期目を目指した現職らを抑え、2回目の当選を果たしました。",
+          "t": "1997年に大阪・堺市で発生した夫婦強盗殺人事件で死刑が確定していた84歳の死刑囚が、29日朝に死亡した。",
+          "span": "1997年の大阪夫婦強盗殺人事件 84歳の死刑囚が死亡",
           "src": [
             {
               "ty": "press",
@@ -107,29 +147,13 @@
           ]
         },
         {
-          "t": "東国原英夫氏は16年ぶりに宮崎県知事に復帰する。",
-          "span": "東国原氏は、16年ぶりに知事に復帰することになります。",
+          "t": "死刑囚は江東恒という氏名であった。",
+          "span": "江東恒死刑囚",
           "src": [
             {
               "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "宮崎県知事選挙は27日に投票が行われた。",
-          "span": "27日に投票が行われた宮崎県知事選挙は、",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "東国原英夫氏は現職知事を破って当選した。",
-          "span": "現職破り、１６年ぶり",
-          "src": [
+              "l": "Yahoo!ニュース 主要"
+            },
             {
               "ty": "press",
               "l": "時事ドットコム"
@@ -137,8 +161,28 @@
           ]
         },
         {
-          "t": "東国原英夫氏は「感無量」と述べた。",
-          "span": "４年越し勝利に「感無量」",
+          "t": "死刑囚は慢性心不全で死亡した。",
+          "span": "慢性心不全",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Yahoo!ニュース 主要"
+            }
+          ]
+        },
+        {
+          "t": "死刑囚は、1997年に大阪・堺市で知り合いの夫婦を殺害して現金を奪った罪で強盗殺人などの罪に問われ、死刑が確定していた。",
+          "span": "1997年に大阪・堺市で知り合いの夫婦を殺害して現金を奪ったとして強盗殺人などの罪に問われ死刑が確定していた",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "死刑囚の死亡は法務省によって確認された。",
+          "span": "堺市の夫婦強盗殺人―法務省",
           "src": [
             {
               "ty": "press",
@@ -148,20 +192,71 @@
         }
       ],
       "positions": [],
-      "consensus": "宮崎県知事選挙で東国原英夫氏が当選し、16年ぶりに知事に復帰する。投票は27日に行われた。東国原氏は現職知事を破った。",
-      "note": "プライバシー配慮のため、現職知事の名前は記載しない。",
+      "consensus": "1997年の大阪夫婦強盗殺人事件で死刑が確定していた84歳の死刑囚（氏名：江東恒）が、29日朝、慢性心不全により死亡したことが報じられている。",
+      "note": "本件は事実の報道であり、評価や意見の対立は見られないため、positions は空となります。",
+      "audit": {
+        "changed": false,
+        "issues": []
+      }
+    },
+    {
+      "headline": "Putin admits Russian cruise missile entered Finnish airspace",
+      "slug": "PutinadmitsRussiancruise",
+      "independentSources": 3,
+      "sources": [
+        "NHK 主要ニュース",
+        "時事ドットコム",
+        "BBC World"
+      ],
+      "links": [
+        {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261229de99160"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026122900239&g=int&m=rss"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "issue": "ロシアのミサイルがフィンランド領空を侵犯した原因は技術的な不具合か？",
+      "stasis": "因果の解釈（割れる）",
+      "facts": [
+        {
+          "t": "ロシアの巡航ミサイルがフィンランドの領空を侵犯した。",
+          "span": "ロシアの巡航ミサイルが領空を侵犯した",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            },
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            },
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        }
+      ],
+      "positions": [],
+      "consensus": "ロシアのミサイルがフィンランド領空を侵犯したことは確認されているが、その原因についてのプーチン大統領の説明は「技術的な不具合」である。",
+      "note": "複数の報道機関が同様の内容を報じているが、プーチン大統領の説明に対する第三者の評価や反論は、提示されたテキストからは確認できないため、positions はプーチン大統領の発言のみとする。",
       "audit": {
         "changed": true,
         "issues": [
-          "fact 5: \"東国原英夫氏は4年越しの勝利に「感無量」と述べた\" → \"東国原英夫氏は「感無量」と述べた\" に修正。4年越しの勝利は事実のtに含めず、発言内容に絞った。",
-          "position 1: \"「どげんかせんと」という姿勢で臨むことを示唆した\" → \"「どげんかせんと」という姿勢で臨むと述べた\" に修正。示唆は解釈が入るため断定的な表現に修正。",
-          "consensus: \"評価は割れる\" を削除。元テキストに評価が割れる根拠がないため。"
+          "positions[0].claim: \"ミサイルは技術的な不具合によってフィンランドの領空に入った\" を \"ミサイルは技術的な不具合によってフィンランドの領空に入ったと説明した\" に修正。メタ記述の徹底（述べている／説明した）を適用。"
         ]
       }
     },
     {
-      "headline": "Serbia’s student-backed Saicic declares victory in presidential election",
-      "slug": "SerbiasstudentbackedSaic",
+      "headline": "Serbia's student-led movement declares victory in presidential election",
+      "slug": "Serbiasstudentledmovemen",
       "independentSources": 2,
       "sources": [
         "BBC World",
@@ -174,18 +269,14 @@
         },
         {
           "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss"
-        },
-        {
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss"
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss"
         }
       ],
-      "issue": "セルビア大統領選挙でRadomir Saičić氏は勝利したか？",
+      "issue": "セルビア大統領選挙で学生主導の運動は勝利を宣言したか？",
       "stasis": "事実",
       "facts": [
         {
-          "t": "Student List候補のRadomir Saičić氏が、暫定データによると投票の83.7%を獲得した。",
+          "t": "セルビア大統領選挙において、学生主導の運動の候補者であるラドミル・サイチッチ氏が、暫定データによると投票の83.7%を獲得した。",
           "span": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
           "src": [
             {
@@ -195,28 +286,8 @@
           ]
         },
         {
-          "t": "Radomir Saičić氏は、セルビアの学生主導の抗議運動に支持された大学教授である。",
-          "span": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "Radomir Saičić氏は勝利を宣言した。",
-          "span": "has declared victory",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Al Jazeera"
-            }
-          ]
-        },
-        {
-          "t": "日曜日の勝利は、10月の選挙で議会過半数を獲得したStudent List運動の成果を確固たるものにする。",
-          "span": "Sunday&#039;s victory cements gains by Student List movement, which won a parliamentary majority in October elections.",
+          "t": "南スーダン大統領サルバ・キール氏は、15年以上の政権を担当した後、次期任期を目指して選挙キャンペーンを開始した。",
+          "span": "South Sudan President Salva Kiir has launched his campaign for another term after more than 15 years in power.",
           "src": [
             {
               "ty": "press",
@@ -226,64 +297,8 @@
         }
       ],
       "positions": [],
-      "consensus": "Radomir Saičić氏が暫定データで83.7%の票を獲得し、勝利を宣言した。この勝利はStudent List運動の成果を確固たるものにする。",
-      "note": "プライバシー配慮のため、一般市民や被害者の実名は伏せています。",
-      "audit": {
-        "changed": true,
-        "issues": [
-          "positionsのclaimを「〜と述べている／〜と報じられている」のメタ記述に修正しました。元のclaimは断定的な表現でした。"
-        ]
-      }
-    },
-    {
-      "headline": "相模原殺傷事件の植松聖死刑囚ら2人 死刑執行",
-      "slug": "相模原殺傷事件の植松聖死刑囚ら2人死刑執行",
-      "independentSources": 2,
-      "sources": [
-        "NHK 主要ニュース",
-        "Yahoo!ニュース 主要"
-      ],
-      "links": [
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261228de98730"
-        },
-        {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6607885?source=rss"
-        }
-      ],
-      "issue": "植松聖死刑囚ら2人の死刑は執行されたか？",
-      "stasis": "事実",
-      "facts": [
-        {
-          "t": "2016年に相模原市の知的障害者施設で入所者19人を殺害した罪などで死刑が確定した植松聖死刑囚ら2人の死刑囚に、28日午前、刑が執行された。",
-          "span": "28日午前、刑が執行されました",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            },
-            {
-              "ty": "press",
-              "l": "Yahoo!ニュース 主要"
-            }
-          ]
-        },
-        {
-          "t": "植松聖死刑囚は、2016年に相模原市の知的障害者施設で入所者19人を殺害した罪などで死刑が確定していた。",
-          "span": "2016年に相模原市の知的障害者施設で入所者19人を殺害した罪などで死刑が確定した植松聖死刑囚",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "植松聖死刑囚ら2人の死刑が28日午前に執行されたという事実は、複数の報道機関によって確認されている。",
-      "note": "プライバシーに配慮し、事件の詳細な被害者数や加害者の氏名は、公表されている範囲で記載しています。",
+      "consensus": "セルビア大統領選挙の暫定データでは、学生主導の運動の候補者が83.7%の票を獲得した。南スーダン大統領は15年以上の政権後、次期任期を目指しキャンペーンを開始した。",
+      "note": "",
       "audit": {
         "changed": false,
         "issues": []
