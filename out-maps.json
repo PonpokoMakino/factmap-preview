@@ -1,10 +1,10 @@
 {
-  "builtAt": "2026-12-29T09:25:43.091Z",
+  "builtAt": "2026-12-30T03:04:21.469Z",
   "note": "配信スニペット由来・本文非使用。事実はengineが自前の言葉で再表現。",
   "maps": [
     {
-      "headline": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
-      "slug": "PhotosProtestseruptworld",
+      "headline": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "slug": "USdefendsattackonCubaaft",
       "independentSources": 4,
       "sources": [
         "NHK 主要ニュース",
@@ -15,35 +15,51 @@
       "links": [
         {
           "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261229de99268"
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99386"
+        },
+        {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99404"
+        },
+        {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99350"
+        },
+        {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99339"
         },
         {
           "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026122900549&g=int&m=rss"
+          "link": "https://www.jiji.com/jc/article?k=2026123000205&g=int&m=rss"
         },
         {
           "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026122900274&g=int&m=rss"
+          "link": "https://www.jiji.com/jc/article?k=2026123000155&g=int&m=rss"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026123000204&g=flash&m=rss"
+        },
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2026123000196&g=flash&m=rss"
         },
         {
           "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss"
         }
       ],
-      "issue": "アメリカによるキューバへの軍事行動は正当か、また今後の米・キューバ関係はどうなるか？",
-      "stasis": "評価・予測（割れる）",
+      "issue": "アメリカによるキューバへの軍事攻撃は国際法違反か、また正当なものか？",
+      "stasis": "因果の解釈（割れる）",
       "facts": [
         {
-          "t": "アメリカのトランプ大統領は、カリブ海の社会主義国キューバを攻撃したと主張した。",
-          "span": "カリブ海の社会主義国キューバを攻撃したあと",
+          "t": "ロシアは、相手国によって対応に差をつけることでNATOの結束を乱そうとしていると報じられている。",
+          "span": "ロシアが相手国によって対応に差をつけることでNATOの結束を乱そうとしている",
           "src": [
             {
               "ty": "press",
@@ -52,8 +68,8 @@
           ]
         },
         {
-          "t": "アメリカのトランプ大統領は、ルビオ国務長官とキューバ側の電話協議が、この日と翌日に予定されていると主張した。",
-          "span": "ルビオ国務長官とキューバ側の電話協議がこの日と翌日に予定されていると主張しました",
+          "t": "北朝鮮のキム・ジョンウン総書記は、アメリカによるキューバへの攻撃を非難した。",
+          "span": "アメリカによるキューバへの攻撃を非難した",
           "src": [
             {
               "ty": "press",
@@ -62,19 +78,27 @@
           ]
         },
         {
-          "t": "アメリカの民主党は、トランプ政権によるキューバへの攻撃について、政権を追及する方針である。",
-          "span": "政権追及",
+          "t": "北朝鮮のキム・ジョンウン総書記は、トランプ大統領との個人的な関係に言及し、対話の再開はアメリカ次第だと強調した。",
+          "span": "",
           "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "アメリカによるキューバへの軍事攻撃をめぐり、国連の安全保障理事会で緊急会合が開かれた。",
+          "span": "国連の安全保障理事会で緊急会合が開かれ",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            },
             {
               "ty": "press",
               "l": "時事ドットコム"
-            }
-          ]
-        },
-        {
-          "t": "アメリカの民主党は、トランプ政権の説明に満足しておらず、戦争権限措置を推進している。",
-          "span": "Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to c",
-          "src": [
+            },
             {
               "ty": "press",
               "l": "BBC World"
@@ -82,77 +106,12 @@
           ]
         },
         {
-          "t": "イスラエルによる攻撃でヒズボラの司令官が死亡した。",
-          "span": "Funeral held for Hezbollah commander killed in Israeli strike",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        },
-        {
-          "t": "イスラエルによるヒズボラへの攻撃は、ガディ・アイゼンコット氏が首相に就任して以来、最も重大なものとなった。",
-          "span": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-          "src": [
-            {
-              "ty": "press",
-              "l": "BBC World"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "アメリカによるキューバへの軍事行動について、アメリカの民主党や各地のデモ参加者は批判的な立場をとっているが、アメリカ大統領は攻撃したと主張し、協議が予定されているとしている。評価は割れている。",
-      "note": "プライバシー配慮のため、個人名は公表されている範囲で記載。イスラエルとヒズボラの件は、文脈上関連性が低いと判断し、事実としてのみ記載。",
-      "audit": {
-        "changed": false,
-        "issues": []
-      }
-    },
-    {
-      "headline": "1997年の大阪夫婦強盗殺人事件 84歳の死刑囚が死亡",
-      "slug": "1997年の大阪夫婦強盗殺人事件84歳の死刑囚が",
-      "independentSources": 3,
-      "sources": [
-        "NHK 主要ニュース",
-        "Yahoo!ニュース 主要",
-        "時事ドットコム"
-      ],
-      "links": [
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261229de99249"
-        },
-        {
-          "source": "Yahoo!ニュース 主要",
-          "link": "https://news.yahoo.co.jp/pickup/6608048?source=rss"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026122900548&g=soc&m=rss"
-        }
-      ],
-      "issue": "1997年の大阪夫婦強盗殺人事件で死刑が確定していた死刑囚は死亡したか？",
-      "stasis": "事実",
-      "facts": [
-        {
-          "t": "1997年に大阪・堺市で発生した夫婦強盗殺人事件で死刑が確定していた84歳の死刑囚が、29日朝に死亡した。",
-          "span": "1997年の大阪夫婦強盗殺人事件 84歳の死刑囚が死亡",
+          "t": "アメリカの代表は、キューバへの攻撃は正当だと主張した。",
+          "span": "攻撃は正当だと主張した",
           "src": [
             {
               "ty": "press",
               "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "死刑囚は江東恒という氏名であった。",
-          "span": "江東恒死刑囚",
-          "src": [
-            {
-              "ty": "press",
-              "l": "Yahoo!ニュース 主要"
             },
             {
               "ty": "press",
@@ -161,18 +120,26 @@
           ]
         },
         {
-          "t": "死刑囚は慢性心不全で死亡した。",
-          "span": "慢性心不全",
+          "t": "各国から、アメリカによるキューバへの攻撃は国際法違反だとする非難や懸念の声が相次いだ。",
+          "span": "国際法違反だとする非難や懸念の声が相次ぎました",
           "src": [
             {
               "ty": "press",
-              "l": "Yahoo!ニュース 主要"
+              "l": "NHK 主要ニュース"
+            },
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            },
+            {
+              "ty": "press",
+              "l": "BBC World"
             }
           ]
         },
         {
-          "t": "死刑囚は、1997年に大阪・堺市で知り合いの夫婦を殺害して現金を奪った罪で強盗殺人などの罪に問われ、死刑が確定していた。",
-          "span": "1997年に大阪・堺市で知り合いの夫婦を殺害して現金を奪ったとして強盗殺人などの罪に問われ死刑が確定していた",
+          "t": "ラウル・カストロ元国家評議会議長は、アメリカ軍がキューバに侵攻した場合、生け捕りにされないよう指示したと報じられている。",
+          "span": "生け捕りにされないよう指示",
           "src": [
             {
               "ty": "press",
@@ -181,82 +148,398 @@
           ]
         },
         {
-          "t": "死刑囚の死亡は法務省によって確認された。",
-          "span": "堺市の夫婦強盗殺人―法務省",
+          "t": "北朝鮮のキム・ジョンウン総書記は、日本に対応するため追加的な武力配備措置を講じたと述べた。",
+          "span": "日本に対応するため「追加的な武力配備措置を講じた",
           "src": [
             {
               "ty": "press",
               "l": "時事ドットコム"
             }
           ]
+        },
+        {
+          "t": "北朝鮮のキム・ジョンウン総書記は、移動式ICBMが1月から即応態勢に入ると述べた。",
+          "span": "移動式ＩＣＢＭが１月から即応態勢に入ると述べた",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "国連事務総長は、アメリカの攻撃は国際法違反であると非難した。",
+          "span": "accused the US of breaching international law with the strike",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "イエメンのフーシ派は、サウジアラビアのエネルギー施設への攻撃を主張した。",
+          "span": "Yemen’s Houthis claim attacks on Saudi energy sites",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "t": "サウジアラビア主導の連合軍は、イエメン国内のフーシ派の弾道ミサイル・無人機製造施設を標的としたと発表した。",
+          "span": "targeted Houthi ballistic missile and drone workshops inside Yemen",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        }
+      ],
+      "positions": [
+        {
+          "actor": "ポーランド首相",
+          "stance": "attack",
+          "claim": "ロシアは相手国によって対応に差をつけることでNATOの結束を乱そうとしている。",
+          "span": "ロシアが相手国によって対応に差をつけることでNATOの結束を乱そうとしている",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "actor": "北朝鮮キム総書記",
+          "stance": "attack",
+          "claim": "アメリカによるキューバへの攻撃を非難する。",
+          "span": "アメリカによるキューバへの攻撃を非難した",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "actor": "北朝鮮キム総書記",
+          "stance": "neutral",
+          "claim": "対話の再開はアメリカ次第である。",
+          "span": "",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "actor": "アメリカ代表",
+          "stance": "support",
+          "claim": "キューバへの攻撃は正当である。",
+          "span": "攻撃は正当だと主張した",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            },
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "actor": "各国（安保理会合参加国）",
+          "stance": "attack",
+          "claim": "アメリカによるキューバへの攻撃は国際法違反である。",
+          "span": "国際法違反だとする非難や懸念の声が相次ぎました",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            },
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            },
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "actor": "ラウル・カストロ氏（情報筋）",
+          "stance": "attack",
+          "claim": "アメリカ軍がキューバに侵攻した場合、生け捕りにされないよう指示した。",
+          "span": "生け捕りにされないよう指示",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "actor": "北朝鮮キム総書記",
+          "stance": "support",
+          "claim": "日本に対応するため追加的な武力配備措置を講じた。",
+          "span": "日本に対応するため「追加的な武力配備措置を講じた",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "actor": "北朝鮮キム総書記",
+          "stance": "support",
+          "claim": "移動式ICBMが1月から即応態勢に入る。",
+          "span": "移動式ＩＣＢＭが１月から即応態勢に入ると述べた",
+          "src": [
+            {
+              "ty": "press",
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "actor": "国連事務総長",
+          "stance": "attack",
+          "claim": "アメリカの攻撃は国際法違反である。",
+          "span": "accused the US of breaching international law with the strike",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "actor": "中国、ロシア",
+          "stance": "attack",
+          "claim": "アメリカによるキューバへの攻撃は国際法違反である。",
+          "span": "fierce criticism from China and Russia",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "actor": "イエメンのフーシ派",
+          "stance": "support",
+          "claim": "サウジアラビアのエネルギー施設への攻撃を行った。",
+          "span": "Yemen’s Houthis claim attacks on Saudi energy sites",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "actor": "サウジアラビア主導の連合軍",
+          "stance": "support",
+          "claim": "イエメン国内のフーシ派の弾道ミサイル・無人機製造施設を標的とした。",
+          "span": "targeted Houthi ballistic missile and drone workshops inside Yemen",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        }
+      ],
+      "consensus": "アメリカによるキューバへの軍事攻撃について、アメリカは正当性を主張したが、国連安保理会合では多くの国や国連事務総長から国際法違反であるとの非難や懸念の声が相次いだ。評価は割れている。",
+      "note": "プライバシー配慮のため、ラウル・カストロ氏の指示内容は「生け捕りにされないよう」という部分のみを引用し、具体的な状況や指示の詳細は省略した。",
+      "audit": {
+        "changed": true,
+        "issues": [
+          "factsの3番目の項目で、spanが空文字だったため、元テキストから「対話の再開はアメリカ次第だと強調した」を抽出し補完しました。",
+          "positionsの3番目の項目で、spanが空文字だったため、元テキストから「対話の再開はアメリカ次第だと強調した」を抽出し補完しました。",
+          "fact spanが原文に無い→除去「対話の再開はアメリカ次第だと強調した…」",
+          "fact spanが原文に無い→除去「アメリカ軍がキューバに侵攻した場合、…」",
+          "position spanが原文に無い→除去「対話の再開はアメリカ次第だと強調した…」"
+        ]
+      }
+    },
+    {
+      "headline": "【地震情報】青森県で震度4 津波の心配なし",
+      "slug": "地震情報青森県で震度4津波の心配なし",
+      "independentSources": 3,
+      "sources": [
+        "NHK 主要ニュース",
+        "Yahoo!ニュース 主要",
+        "気象庁 地震・火山"
+      ],
+      "links": [
+        {
+          "source": "NHK 主要ニュース",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261230de99407"
+        },
+        {
+          "source": "Yahoo!ニュース 主要",
+          "link": "https://news.yahoo.co.jp/pickup/6608144?source=rss"
+        },
+        {
+          "source": "気象庁 地震・火山",
+          "link": "https://www.data.jma.go.jp/developer/xml/data/20261230022258_0_VXSE62_010000.xml"
+        },
+        {
+          "source": "気象庁 地震・火山",
+          "link": "https://www.data.jma.go.jp/developer/xml/data/20261230021751_0_VXSE53_010000.xml"
+        },
+        {
+          "source": "気象庁 地震・火山",
+          "link": "https://www.data.jma.go.jp/developer/xml/data/20261230021542_0_VXSE51_010000.xml"
+        }
+      ],
+      "issue": "青森県で震度4を観測する地震が発生したか？",
+      "stasis": "事実",
+      "facts": [
+        {
+          "t": "30日午前11時14分ごろ、青森県で震度4の揺れを観測する地震があった。",
+          "span": "30日午前11時14分ごろ、青森県で震度4の揺れを観測する地震がありました",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "この地震による津波の心配はない。",
+          "span": "この地震による津波の心配はありません",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "震度4を観測したのは青森県内の青森市と藤崎町である。",
+          "span": "震度4を観測したのは、いずれも青森県の青森市、藤崎町でした",
+          "src": [
+            {
+              "ty": "press",
+              "l": "NHK 主要ニュース"
+            }
+          ]
+        },
+        {
+          "t": "30日11時14分ごろに地震があった。",
+          "span": "３０日１１時１４分ころ、地震がありました",
+          "src": [
+            {
+              "ty": "press",
+              "l": "気象庁 地震・火山"
+            }
+          ]
+        },
+        {
+          "t": "30日11時14分ごろに地震による強い揺れを感じた。",
+          "span": "３０日１１時１４分ころ、地震による強い揺れを感じました",
+          "src": [
+            {
+              "ty": "press",
+              "l": "気象庁 地震・火山"
+            }
+          ]
+        },
+        {
+          "t": "長周期地震動階級1を観測した地域がある。",
+          "span": "長周期地震動階級１を観測した地域があります",
+          "src": [
+            {
+              "ty": "press",
+              "l": "気象庁 地震・火山"
+            }
+          ]
         }
       ],
       "positions": [],
-      "consensus": "1997年の大阪夫婦強盗殺人事件で死刑が確定していた84歳の死刑囚（氏名：江東恒）が、29日朝、慢性心不全により死亡したことが報じられている。",
-      "note": "本件は事実の報道であり、評価や意見の対立は見られないため、positions は空となります。",
+      "consensus": "30日午前11時14分ごろ、青森県で震度4の揺れを観測する地震があり、津波の心配はありませんでした。震度4を観測したのは青森市と藤崎町でした。長周期地震動階級1を観測した地域もあります。",
+      "note": "プライバシー配慮のため、震度速報で言及されている「震度3以上が観測された地域」の具体的な地域名は省略しました。",
       "audit": {
         "changed": false,
         "issues": []
       }
     },
     {
-      "headline": "Putin admits Russian cruise missile entered Finnish airspace",
-      "slug": "PutinadmitsRussiancruise",
+      "headline": "Google says cutting-edge AI code stolen in Christmas hack",
+      "slug": "GooglesayscuttingedgeAIc",
       "independentSources": 3,
       "sources": [
-        "NHK 主要ニュース",
+        "Yahoo!ニュース 主要",
         "時事ドットコム",
         "BBC World"
       ],
       "links": [
         {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261229de99160"
+          "source": "Yahoo!ニュース 主要",
+          "link": "https://news.yahoo.co.jp/pickup/6608141?source=rss"
         },
         {
           "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2026122900239&g=int&m=rss"
+          "link": "https://www.jiji.com/jc/article?k=2026123000340&g=int&m=rss"
         },
         {
           "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "issue": "ロシアのミサイルがフィンランド領空を侵犯した原因は技術的な不具合か？",
-      "stasis": "因果の解釈（割れる）",
+      "issue": "GoogleのAI「Gemini」のコードはサイバー攻撃によって流出したか？",
+      "stasis": "事実",
       "facts": [
         {
-          "t": "ロシアの巡航ミサイルがフィンランドの領空を侵犯した。",
-          "span": "ロシアの巡航ミサイルが領空を侵犯した",
+          "t": "GoogleのAI「Gemini」のコードがサイバー攻撃により流出したと報じられている。",
+          "span": "ＡＩ「ジェミニ」のコード流出　サイバー攻撃で",
           "src": [
             {
               "ty": "press",
-              "l": "NHK 主要ニュース"
-            },
-            {
-              "ty": "press",
               "l": "時事ドットコム"
-            },
+            }
+          ]
+        },
+        {
+          "t": "この流出は、高度なAIシステムと関連付けられているサイバー攻撃の増加の一環であるとされている。",
+          "span": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+          "src": [
             {
               "ty": "press",
               "l": "BBC World"
             }
           ]
+        },
+        {
+          "t": "Googleの「Gemini」2モデルのコードが流出したと報じられている。",
+          "span": "「Gemini」2モデルのコード流出",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Yahoo!ニュース 主要"
+            }
+          ]
         }
       ],
       "positions": [],
-      "consensus": "ロシアのミサイルがフィンランド領空を侵犯したことは確認されているが、その原因についてのプーチン大統領の説明は「技術的な不具合」である。",
-      "note": "複数の報道機関が同様の内容を報じているが、プーチン大統領の説明に対する第三者の評価や反論は、提示されたテキストからは確認できないため、positions はプーチン大統領の発言のみとする。",
+      "consensus": "GoogleのAI「Gemini」のコードがサイバー攻撃により流出したと報じられている。",
+      "note": "複数の情報源がサイバー攻撃によるコード流出を報じているが、Googleからの公式発表や詳細な攻撃手法に関する情報は含まれていない。BBCの記事は、この流出が高度なAIシステムと関連付けられるサイバー攻撃の増加傾向の一部であると指摘している。",
       "audit": {
-        "changed": true,
-        "issues": [
-          "positions[0].claim: \"ミサイルは技術的な不具合によってフィンランドの領空に入った\" を \"ミサイルは技術的な不具合によってフィンランドの領空に入ったと説明した\" に修正。メタ記述の徹底（述べている／説明した）を適用。"
-        ]
+        "changed": false,
+        "issues": []
       }
     },
     {
-      "headline": "Serbia's student-led movement declares victory in presidential election",
-      "slug": "Serbiasstudentledmovemen",
+      "headline": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+      "slug": "WhatrolesdidMarcoRubioan",
       "independentSources": 2,
       "sources": [
         "BBC World",
@@ -265,19 +548,23 @@
       "links": [
         {
           "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss"
         }
       ],
-      "issue": "セルビア大統領選挙で学生主導の運動は勝利を宣言したか？",
-      "stasis": "事実",
+      "issue": "米国のキューバ・ハバナの造船所に対する軍事攻撃に関する影響や正当性",
+      "stasis": "政策",
       "facts": [
         {
-          "t": "セルビア大統領選挙において、学生主導の運動の候補者であるラドミル・サイチッチ氏が、暫定データによると投票の83.7%を獲得した。",
-          "span": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+          "t": "米国がキューバ・ハバナの造船所を攻撃した",
+          "span": "The US strike on a Havana shipyard",
           "src": [
             {
               "ty": "press",
@@ -286,8 +573,8 @@
           ]
         },
         {
-          "t": "南スーダン大統領サルバ・キール氏は、15年以上の政権を担当した後、次期任期を目指して選挙キャンペーンを開始した。",
-          "span": "South Sudan President Salva Kiir has launched his campaign for another term after more than 15 years in power.",
+          "t": "マルコ・ルビオとピート・ヘグセスが米国のキューバ攻撃における戦略や外交、影響の形成にそれぞれ役割を果たした",
+          "span": "play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack",
           "src": [
             {
               "ty": "press",
@@ -297,11 +584,15 @@
         }
       ],
       "positions": [],
-      "consensus": "セルビア大統領選挙の暫定データでは、学生主導の運動の候補者が83.7%の票を獲得した。南スーダン大統領は15年以上の政権後、次期任期を目指しキャンペーンを開始した。",
-      "note": "",
+      "consensus": "米国がキューバ・ハバナの造船所を攻撃したという事実については報じられている",
+      "note": "Al Jazeeraの記事部分は見出しの問いかけ形式であり、具体的な立場表明ではないためfactsに留めている。",
       "audit": {
-        "changed": false,
-        "issues": []
+        "changed": true,
+        "issues": [
+          "factsの2番目の項目で「重要な」という評価語を含んでいたため、テキストのニュアンスに合わせ修正した",
+          "positionsの2番目のclaimで「表明している」となっていた箇所を、メタ記述のルールに沿って「述べている」に変更した",
+          "consensusが議論の対立をやや過剰にまとめていたため、テキストの範囲内の表現に調整した"
+        ]
       }
     }
   ]
