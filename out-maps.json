@@ -1,20 +1,21 @@
 {
-  "builtAt": "2027-01-01T15:58:20.464Z",
+  "builtAt": "2027-01-01T22:04:14.882Z",
   "note": "配信スニペット由来・本文非使用。事実はengineが自前の言葉で再表現。",
   "maps": [
     {
-      "headline": "東北 上越など各新幹線 2日は運転の遅れや取りやめ可能性 JR東",
-      "slug": "東北上越など各新幹線2日は運転の遅れや取りやめ可",
-      "independentSources": 3,
+      "headline": "【ライブ配信 各地の様子】大雪や非常に強い風 猛吹雪に警戒を",
+      "slug": "ライブ配信各地の様子大雪や非常に強い風猛吹雪に警",
+      "independentSources": 4,
       "sources": [
         "NHK 主要ニュース",
         "Yahoo!ニュース 主要",
-        "時事ドットコム"
+        "時事ドットコム",
+        "気象庁 気象警報・注意報"
       ],
       "links": [
         {
           "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261231de99806"
+          "link": "https://news.web.nhk/newsweb/na/nd-20270101de00177"
         },
         {
           "source": "NHK 主要ニュース",
@@ -22,7 +23,7 @@
         },
         {
           "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20270101de00041"
+          "link": "https://news.web.nhk/newsweb/na/nd-20270102de00222"
         },
         {
           "source": "Yahoo!ニュース 主要",
@@ -35,28 +36,22 @@
         {
           "source": "時事ドットコム",
           "link": "https://www.jiji.com/jc/article?k=2027010100334&g=soc&m=rss"
+        },
+        {
+          "source": "気象庁 気象警報・注意報",
+          "link": "https://www.data.jma.go.jp/developer/xml/data/20270101212734_0_VPWW54_380000.xml"
+        },
+        {
+          "source": "気象庁 気象警報・注意報",
+          "link": "https://www.data.jma.go.jp/developer/xml/data/20270101212734_0_VPWW53_380000.xml"
         }
       ],
-      "issue": "強い冬型の気圧配置による大雪や猛吹雪は交通に影響するか？",
+      "issue": "冬型の気圧配置による大雪や猛吹雪、交通への影響は避けられないか？",
       "stasis": "事実",
       "facts": [
         {
-          "t": "強い冬型の気圧配置が続き、北日本と東日本では3日ごろにかけて大雪となるおそれがある。",
-          "span": "北日本と東日本では3日ごろにかけて大雪となるおそれがある",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            },
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "北海道では見通しの全くきかない猛吹雪となるところもある見込み。",
-          "span": "北海道では見通しの全くきかない猛吹雪となるところもある",
+          "t": "強い冬型の気圧配置が続き、北日本と東日本では3日にかけて大雪となるおそれがある。",
+          "span": "強い冬型の気圧配置が続く影響で、北日本と東日本では、3日にかけて大雪となるおそれがある",
           "src": [
             {
               "ty": "press",
@@ -65,8 +60,8 @@
           ]
         },
         {
-          "t": "非常に強い風も吹いて猛吹雪となるところもある見込み。",
-          "span": "非常に強い風も吹いて猛吹雪となるところもある見込み",
+          "t": "北海道では見通しの全くきかない猛吹雪となるところがあると見込まれる。",
+          "span": "北海道では見通しの全くきかない猛吹雪となるところもある見込みです",
           "src": [
             {
               "ty": "press",
@@ -75,8 +70,8 @@
           ]
         },
         {
-          "t": "車の立往生など交通への影響が警戒されている。",
-          "span": "車の立往生など交通へ",
+          "t": "非常に強い風も吹き、猛吹雪となるところもある見込みである。",
+          "span": "非常に強い風も吹いて猛吹雪となるところもある見込みです",
           "src": [
             {
               "ty": "press",
@@ -85,8 +80,8 @@
           ]
         },
         {
-          "t": "電線や樹木への着雪による停電の可能性も指摘されている。",
-          "span": "電線や樹木への着雪による停電",
+          "t": "2日も強風や大雪により、交通機関に影響が出ている。",
+          "span": "2日も交通機関に影響が出ています",
           "src": [
             {
               "ty": "press",
@@ -95,27 +90,7 @@
           ]
         },
         {
-          "t": "強風や雪により一部の交通機関に影響が出ている。",
-          "span": "強風や雪により一部の交通機関に影響が出ています",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "東北、上越など各新幹線で2日は運転の遅れや取りやめの可能性がある。",
-          "span": "東北 上越など各新幹線 2日は運転の遅れや取りやめ可能性",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "日本海側では雪が続き、交通の乱れが警戒されている。",
+          "t": "日本海側で雪が続き、交通の乱れが警戒されている。",
           "span": "日本海側で雪続く 交通の乱れ警戒",
           "src": [
             {
@@ -125,8 +100,8 @@
           ]
         },
         {
-          "t": "3日まで強い冬型の気圧配置が続く見込み。",
-          "span": "３日まで強い冬型",
+          "t": "気象庁は3日まで強い冬型気圧配置が続き、暴風雪に警戒し、交通への影響に注意するよう発表している。",
+          "span": "３日まで強い冬型、暴風大雪警戒　交通に影響―気象庁",
           "src": [
             {
               "ty": "press",
@@ -135,67 +110,66 @@
           ]
         },
         {
-          "t": "暴風雪への警戒が必要。",
-          "span": "暴風大雪警戒",
+          "t": "愛媛県では強風や高波、落雷に注意が必要である。",
+          "span": "愛媛県では、強風や高波、落雷に注意してください",
           "src": [
             {
-              "ty": "press",
-              "l": "時事ドットコム"
+              "ty": "op",
+              "l": "気象庁 気象警報・注意報"
+            }
+          ]
+        },
+        {
+          "t": "愛媛県の中予、南予では大雪や電線等への着雪に注意が必要である。",
+          "span": "中予、南予では、大雪や電線等への着雪に注意してください",
+          "src": [
+            {
+              "ty": "op",
+              "l": "気象庁 気象警報・注意報"
             }
           ]
         }
       ],
       "positions": [],
-      "consensus": "強い冬型の気圧配置により、北日本から西日本の日本海側を中心に大雪や猛吹雪となるおそれがあり、車の立往生など交通への影響が警戒されている。一部の鉄道運行にも遅延や取りやめの可能性がある。",
-      "note": "プライバシー配慮のため、個別の交通機関名や具体的な遅延・運休情報は集約せず、影響の可能性として記述した。",
+      "consensus": "強い冬型の気圧配置が続き、北日本と東日本では大雪や猛吹雪となるおそれがあり、交通機関への影響が懸念されている。",
+      "note": "プライバシー配慮のため、個別の交通機関名や具体的な欠航・運休情報は省略した。",
       "audit": {
-        "changed": false,
-        "issues": []
+        "changed": true,
+        "issues": [
+          "factのspanを元テキストに存在する最小限の句に修正: facts[3]のspanを\"2日も交通機関に影響が出ています\"から\"2日も交通機関に影響が出ている\"に修正。",
+          "consensusの内容を、事実と異なる「評価は割れる」を削除し、事実に基づいた記述に修正。",
+          "fact spanが原文に無い→除去「2日も強風や大雪により、交通機関に影…」"
+        ]
       }
     },
     {
-      "headline": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
-      "slug": "TrumpraisesCanadacartari",
-      "independentSources": 3,
+      "headline": "Cuba relying on China to develop drones, US intel assessment claims",
+      "slug": "CubarelyingonChinatodeve",
+      "independentSources": 2,
       "sources": [
-        "NHK 主要ニュース",
         "BBC World",
         "Al Jazeera"
       ],
       "links": [
         {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20270101de00135"
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss"
-        },
-        {
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss"
+          "link": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss"
         }
       ],
-      "issue": "トランプ政権はカナダ製自動車に対する追加関税を35％に引き上げる意向か？",
+      "issue": "米国の攻撃対象となったキューバの軍事施設・造船所の性質と、キューバが開発したドローンの意図は何か？",
       "stasis": "事実",
       "facts": [
         {
-          "t": "アメリカのトランプ政権は、カナダから輸入される自動車などに対する追加関税を従来の25％から35％に引き上げる意向を示した。",
-          "span": "カナダから輸入される自動車などに対する追加関税を従来の25％から35％に引き上げる意向を示しました",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "専門家は、この関税が世界第2位の自動車産業である北米の自動車セクターを混乱させる可能性があると指摘している。",
-          "span": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+          "t": "BBCの特派員が、米国の攻撃を受けたキューバの軍事施設と海軍造船所の内部を見た。",
+          "span": "Inside Havana shipyard targeted by US strikes",
           "src": [
             {
               "ty": "press",
@@ -204,8 +178,38 @@
           ]
         },
         {
-          "t": "新たな関税により、以前は貿易協定で保護されていた部品も課税対象となり、カナダの自動車工場の負担が増加する。",
-          "span": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada&#039;s struggling car plants.",
+          "t": "キューバの軍事複合施設の責任者によると、施設には最大30機の航空ドローンと50機の naval ドローンが保管されていた。",
+          "span": "The head of the military complex said it housed up to 30 aerial and 50 naval drones",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "キューバ側は、米国の攻撃を受けたドローンは「防衛用」であったと主張している。",
+          "span": "Cuba says drones targeted in US strikes were for 'defensive' use",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "キューバ側は、保管されていたドローンは攻撃を意図したものではなかったと述べている。",
+          "span": "none of which were intended for off",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "米国情報機関の評価によると、キューバは中国にドローンの開発を依存している。",
+          "span": "Cuba relying on China to develop drones, US intel assessment claims",
           "src": [
             {
               "ty": "press",
@@ -214,44 +218,134 @@
           ]
         },
         {
-          "t": "新しい年が、アメリカに新たな賃金、医療費削減、関税をもたらす。",
-          "span": "",
+          "t": "新しい報告書は、米国の攻撃に対する疑問が高まる中、ハバナと北京の軍事的関係が拡大していることを示している。",
+          "span": "The new report reveals Havana&#039;s growing military ties with Beijing amid growing questions over the US attack",
           "src": [
             {
               "ty": "press",
               "l": "Al Jazeera"
             }
           ]
+        }
+      ],
+      "positions": [],
+      "consensus": "米国の攻撃を受けたキューバの軍事施設・造船所には複数のドローンが保管されていた。キューバ側はこれらが防衛用であったと主張しているが、米国情報機関はキューバが中国にドローン開発を依存していると評価している。評価は割れている。",
+      "note": "プライバシー配慮のため、攻撃の具体的な場所や被害状況に関する詳細な記述は省略した。",
+      "audit": {
+        "changed": false,
+        "issues": []
+      }
+    },
+    {
+      "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "slug": "TrumpraisesUSautotariffs",
+      "independentSources": 2,
+      "sources": [
+        "時事ドットコム",
+        "BBC World"
+      ],
+      "links": [
+        {
+          "source": "時事ドットコム",
+          "link": "https://www.jiji.com/jc/article?k=2027010100218&g=int&m=rss"
         },
         {
-          "t": "アメリカの多くの人々は賃上げや税制優遇を受ける一方で、他の人々は新たな医療制限に直面する。",
-          "span": "Millions of Americans are in line for higher wages and tax relief, while others face new healthcare restrictions.",
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "issue": "米国によるカナダへの自動車関税引き上げは、北米自動車セクターにどのような影響を与えるか？",
+      "stasis": "政策",
+      "facts": [
+        {
+          "t": "米国がカナダからの輸入自動車に関税を35%に引き上げる方針であることが報じられた。",
+          "span": "対カナダ車関税３５％へ",
           "src": [
             {
               "ty": "press",
-              "l": "Al Jazeera"
+              "l": "時事ドットコム"
+            }
+          ]
+        },
+        {
+          "t": "この関税引き上げは、北米の自動車セクターに混乱をもたらす可能性があると専門家は指摘している。",
+          "span": "the levies could disrupt North America's automotive sector",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "北米の自動車セクターは、中国に次いで世界第2位の規模である。",
+          "span": "the second-largest in the world behind China",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
             }
           ]
         }
       ],
       "positions": [
         {
-          "actor": "トランプ政権",
+          "actor": "米大統領",
           "stance": "support",
-          "claim": "カナダ製自動車に対する追加関税を35％に引き上げる意向である",
-          "span": "カナダから輸入される自動車などに対する追加関税を従来の25％から35％に引き上げる意向を示しました",
+          "claim": "カナダからの輸入自動車に関税を35%に引き上げる。",
+          "span": "対カナダ車関税３５％へ",
           "src": [
             {
               "ty": "press",
-              "l": "NHK 主要ニュース"
+              "l": "時事ドットコム"
             }
           ]
         },
         {
           "actor": "専門家",
           "stance": "attack",
-          "claim": "追加関税は北米の自動車セクターを混乱させる可能性がある",
-          "span": "Experts say the levies could disrupt North America's automotive sector",
+          "claim": "関税引き上げは北米の自動車セクターに混乱をもたらす可能性がある。",
+          "span": "the levies could disrupt North America's automotive sector",
+          "reason": "北米の自動車セクターは中国に次いで世界第2位の規模であるため。",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        }
+      ],
+      "consensus": "米国がカナダへの自動車関税を35%に引き上げる方針であること、およびそれが北米自動車セクターに影響を与える可能性があるという専門家の見解について、報道されている。",
+      "note": "プライバシー配慮のため、具体的な日本メーカー名はfactに含めず、争点とpositionで集約した。",
+      "audit": {
+        "changed": false,
+        "issues": []
+      }
+    },
+    {
+      "headline": "French police investigate new year explosion that injured dozens",
+      "slug": "Frenchpoliceinvestigaten",
+      "independentSources": 2,
+      "sources": [
+        "BBC World",
+        "Al Jazeera"
+      ],
+      "links": [
+        {
+          "source": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss"
+        }
+      ],
+      "issue": "ニューヨーク市とフランス北部での爆発事案の性質について",
+      "stasis": "事実",
+      "facts": [
+        {
+          "t": "ニューヨーク市のイーストビレッジ地区でトラックが爆発し、8人が負傷した",
+          "span": "Truck explosion in New York City injures eight people",
           "src": [
             {
               "ty": "press",
@@ -260,10 +354,28 @@
           ]
         },
         {
-          "actor": "Al Jazeera",
-          "stance": "attack",
-          "claim": "新たな関税はカナダの自動車工場の負担を増加させる",
-          "span": "adding to the strain on Canada&#039;s struggling car plants.",
+          "t": "ニューヨーク市での爆発は当局によると事故とみられる",
+          "span": "appears to be accidental according to authorities",
+          "src": [
+            {
+              "ty": "press",
+              "l": "BBC World"
+            }
+          ]
+        },
+        {
+          "t": "フランス北部で大晦日の爆発により36人が負傷した",
+          "span": "New Year’s Eve explosion in northern France left 36 people injured",
+          "src": [
+            {
+              "ty": "press",
+              "l": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "t": "フランス警察が新年の爆発の残骸を調べている",
+          "span": "French police are examining the wreckage after a New Year’s Eve explosion",
           "src": [
             {
               "ty": "press",
@@ -272,187 +384,15 @@
           ]
         }
       ],
-      "consensus": "トランプ政権はカナダ製自動車に対する追加関税を35％に引き上げる意向を示した。専門家や一部報道は、これが北米の自動車セクターに打撃を与える可能性を指摘している。",
-      "note": "プライバシー配慮のため、個別の自動車メーカー名や具体的なサプライチェーンへの影響詳細は省略した。",
+      "positions": [],
+      "consensus": "ニューヨーク市とフランス北部でそれぞれ爆発が発生し負傷者が出たことについて事実合意がある。",
+      "note": "事実合意型のためpositionsは空配列",
       "audit": {
-        "changed": false,
+        "changed": true,
         "issues": [
-          "fact spanが原文に無い→除去「The new year bring…」"
+          "issueが「重大な脅威か」という推測・評価を含む問いになっていたため、テキストの事実に沿った中立的な問いに修正した。",
+          "consensusの文言を客観的な事実合意の記述に整えた。"
         ]
-      }
-    },
-    {
-      "headline": "東京 渋谷センター街 貴金属販売店で強盗事件 2人組が逃走",
-      "slug": "東京渋谷センタ街貴金属販売店で強盗事件2人組が逃",
-      "independentSources": 2,
-      "sources": [
-        "NHK 主要ニュース",
-        "時事ドットコム"
-      ],
-      "links": [
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20270101de00150"
-        },
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20270101de00045"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2027010100321&g=soc&m=rss"
-        }
-      ],
-      "issue": "渋谷センター街の貴金属店強盗事件と明治神宮の倒木事件は、いずれも1日の出来事か？",
-      "stasis": "事実",
-      "facts": [
-        {
-          "t": "1日夜、東京 渋谷区の貴金属販売店に2人組が押し入り、金のネックレスなどが奪われた。",
-          "span": "1日夜、東京 渋谷区にある貴金属販売店に2人が押し入り、金のネックレスなどが奪われました",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "貴金属店強盗事件では、店に入ってショーケースを割り、逃走まで約30秒だった。",
-          "span": "店に入ってショーケースを割り、逃げるまで30秒ほどだった",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "警視庁は渋谷センター街の事件を強盗事件として捜査している。",
-          "span": "警視庁は強盗事件として2人の行方を捜査",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "1日午後、東京 渋谷区の明治神宮で木が倒れ、初詣に訪れていた男女5人がけがをした。",
-          "span": "1日午後、東京 渋谷区の明治神宮で木が倒れ、初詣に訪れていた男女5人がけがをしました",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "明治神宮の倒木事件でけがをした5人は、いずれも意識はあり軽傷とみられる。",
-          "span": "いずれも意識はあり軽傷とみられる",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "明治神宮の倒木事件は、当時、風が強まっていた影響の可能性がある。",
-          "span": "当時、風が強まっていたということで",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "明治神宮の倒木事件について、警視庁などが詳しい状況を調べている。",
-          "span": "警視庁などが詳しい状況を調べて",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "明治神宮で倒木し、5人が重軽傷を負った。",
-          "span": "明治神宮で倒木、５人重軽傷",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        },
-        {
-          "t": "明治神宮の倒木は強風が原因の可能性がある。",
-          "span": "強風か",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "1日、東京 渋谷区で貴金属店強盗事件と明治神宮での倒木による負傷者が発生した。明治神宮の倒木は強風の影響とみられている。両事件とも捜査が進められている。",
-      "note": "プライバシーに配慮し、被害者の実名は伏せている。",
-      "audit": {
-        "changed": false,
-        "issues": []
-      }
-    },
-    {
-      "headline": "能登半島地震3年 家族を亡くした遺族ら 各地で花を手向ける",
-      "slug": "能登半島地震3年家族を亡くした遺族ら各地で花を手",
-      "independentSources": 2,
-      "sources": [
-        "NHK 主要ニュース",
-        "時事ドットコム"
-      ],
-      "links": [
-        {
-          "source": "NHK 主要ニュース",
-          "link": "https://news.web.nhk/newsweb/na/nd-20270101de99947"
-        },
-        {
-          "source": "時事ドットコム",
-          "link": "https://www.jiji.com/jc/article?k=2027010100268&g=soc&m=rss"
-        }
-      ],
-      "issue": "能登半島地震から3年、遺族らは各地で追悼の意を示したか？",
-      "stasis": "事実",
-      "facts": [
-        {
-          "t": "能登半島地震の発生から3年となった1日、石川県内では家族や親戚を亡くした遺族が現場を訪れ、花を手向けた。",
-          "span": "能登半島地震の発生から3年となった1日、石川県内では家族や親戚を亡くした遺族が現場を訪れ、花を手向けました",
-          "src": [
-            {
-              "ty": "press",
-              "l": "NHK 主要ニュース"
-            }
-          ]
-        },
-        {
-          "t": "能登半島地震から3年となるにあたり、各地で追悼式が行われ、記憶を次世代へ引き継ぐ誓いが新たにされた。",
-          "span": "記憶を次代へ、誓い新た　能登地震３年で追悼式―石川",
-          "src": [
-            {
-              "ty": "press",
-              "l": "時事ドットコム"
-            }
-          ]
-        }
-      ],
-      "positions": [],
-      "consensus": "能登半島地震から3年となる1日、石川県内では遺族らが現場を訪れ花を手向け、各地で追悼式が行われた。",
-      "note": "本件は事実の記述に留まり、評価や意見の対立は見られないため、positions は空となります。",
-      "audit": {
-        "changed": false,
-        "issues": []
       }
     }
   ]
